@@ -18,6 +18,13 @@ aside: false
 | 一个钢镚儿 2                               | 北京燕山出版社          | 巫哲                      |  校园  | [978-7-5402-5424-7] |
 | 一个钢镚儿 3 {data-corner=完}              | 北京燕山出版社          | 巫哲                      |  校园  | [978-7-5402-6152-8] |
 | 青春奇妙物语 4 {data-corner=补}            | 长江出版社              | 两色风景                  |  校园  | [978-7-5492-4293-1] |
+| 青春奇妙物语 1                             | 中国致公出版社          | 两色风景                  |  校园  | [978-7-5145-1382-0] |
+| 青春奇妙物语 2                             | 中国致公出版社          | 两色风景                  |  校园  | [978-7-5145-1381-3] |
+| 青春奇妙物语 3                             | 中国致公出版社          | 两色风景                  |  校园  | [978-7-5145-1542-8] |
+| 青春奇妙物语 4                             | 中国致公出版社          | 两色风景                  |  校园  | [978-7-5145-1867-2] |
+| 青春奇妙物语 5                             | 中国致公出版社          | 两色风景                  |  校园  | [978-7-5145-1537-4] |
+| 青春奇妙物语 6                             | 中国致公出版社          | 两色风景                  |  校园  | [978-7-5145-1493-3] |
+| 青春奇妙物语 7                             | 中国致公出版社          | 两色风景                  |  校园  | [978-7-5145-1897-9] |
 | 时生                                       | 南海出版公司            | [日] 东野圭吾             |  小说  | [978-7-5442-7772-3] |
 | 湖畔　レイクサイド                         | 化学工业出版社          | [日] 东野圭吾             |  小说  | [978-7-122-25015-5] |
 | 天堂收音机                                 | 江苏凤凰文艺出版社      | [日] 伊藤正幸             |  小说  | [978-7-5594-1626-1] |
@@ -53,6 +60,13 @@ aside: false
 [978-7-5402-5424-7]: https://pdc.capub.cn/search.html#/quick?type=isbn,&search=978-7-5402-5424-7
 [978-7-5402-6152-8]: https://pdc.capub.cn/search.html#/quick?type=isbn,&search=978-7-5402-6152-8
 [978-7-5492-4293-1]: https://pdc.capub.cn/search.html#/quick?type=isbn,&search=978-7-5492-4293-1
+[978-7-5145-1382-0]: https://pdc.capub.cn/search.html#/quick?type=isbn,&search=978-7-5145-1382-0
+[978-7-5145-1381-3]: https://pdc.capub.cn/search.html#/quick?type=isbn,&search=978-7-5145-1381-3
+[978-7-5145-1542-8]: https://pdc.capub.cn/search.html#/quick?type=isbn,&search=978-7-5145-1542-8
+[978-7-5145-1867-2]: https://pdc.capub.cn/search.html#/quick?type=isbn,&search=978-7-5145-1867-2
+[978-7-5145-1537-4]: https://pdc.capub.cn/search.html#/quick?type=isbn,&search=978-7-5145-1537-4
+[978-7-5145-1493-3]: https://pdc.capub.cn/search.html#/quick?type=isbn,&search=978-7-5145-1493-3
+[978-7-5145-1897-9]: https://pdc.capub.cn/search.html#/quick?type=isbn,&search=978-7-5145-1897-9
 [978-7-5442-7772-3]: https://pdc.capub.cn/search.html#/quick?type=isbn,&search=978-7-5442-7772-3
 [978-7-122-25015-5]: https://pdc.capub.cn/search.html#/quick?type=isbn,&search=978-7-122-25015-5
 [978-7-5594-1626-1]: https://pdc.capub.cn/search.html#/quick?type=isbn,&search=978-7-5594-1626-1
@@ -135,6 +149,7 @@ aside: false
 | ミモザの告白 3                                                 |           小学館            |  C0193   | 日本小説 | [978-4-09-453104-6] |
 | ミモザの告白 4                                                 |           小学館            |  C0193   | 日本小説 | [978-4-09-453139-8] |
 | ~~ミモザの告白 5~~ {data-corner=补}                            |           小学館            |  C0193   | 日本小説 | [978-4-09-453192-3] |
+| 北平 100 °C                                                    |          KADOKAWA           |  C0093   | 日本小説 | [978-4-04-116792-2] |
 | 日本国紀                                                       |           幻冬舎            |  C0095   | 日本歴史 | [978-4-344-03385-6] |
 | 命ある限り                                                     |           星雲社            |  C0795   | 日本歴史 |  978-4-434-19662-1  |
 | 異体字の世界　最新版　旧字・俗字・略字の漢字百科               |        河出書房新社         |  C0195   | 日本文字 | [978-4-309-41244-3] |
@@ -206,6 +221,7 @@ aside: false
 [978-4-09-453104-6]: https://shogakukan.co.jp/books/09453104
 [978-4-09-453139-8]: https://shogakukan.co.jp/books/09453139
 [978-4-09-453192-3]: https://shogakukan.co.jp/books/09453192
+[978-4-04-116792-2]: https://kadokawa.co.jp/product/322507000963
 [978-4-344-03385-6]: https://gentosha.co.jp/book/detail/9784344033856
 [978-4-309-41244-3]: https://www.kawade.co.jp/np/isbn/9784309412443
 [978-4-16-630510-0]: https://books.bunshun.jp/ud/book/num/9784167908201
