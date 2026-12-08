@@ -18,5 +18,5 @@
     "docs:preview": "vitepress preview docs"
   },
   "type": "module",
-  "packageManager": "pnpm@12.21.0"
+  "packageManager": "pnpm@12.26.0"
 }
