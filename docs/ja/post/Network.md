@@ -160,9 +160,9 @@ Dual band 統合、別名 dual band 優先選択は、~~即時~~同時 dual band
 
 ## Network 相互接続
 
-ここで先に一点説明しておくと、network 設定は実に難しく、上記の参考情報だけでもかなりの紙幅を占めており、関連する computer network の知識もここには列挙していない。そして、構想は多くの場合単なる構想であり、実際に操作しようとすると、やはり多くの問題に遭遇する。現在の僕の家の network 設定に関して言えば、これは深く考え抜かれた結果ではなく、解決困難な問題 —— 例えば壁内埋め込み線の規格問題 —— も一時的に保留するしかなく、将来能力と財力がある時に再び解決することになる。
+ここで先に一点説明しておくと、network 設定は実に難しく、上記の参考情報だけでもかなりの紙幅を占めており、関連する computer network の知識もここには列挙していない。そして、構想は多くの場合単なる構想であり、実際に操作しようとすると、やはり多くの問題に遭遇する。現在の僕の家の network 設定に関して言えば、これは深く考え抜かれた結果ではなく、解決困難な問題 —— 例えば壁内埋め込み線の規格問題 —— も一時的に保留するしかなく、将来、能力と財力が付いてから解決することになる。
 
-僕は今、家で 1000 Mb/s の光回線を契約している。屋外の光 fiber 線を融着し、pigtail 接続後に ONU に接続し、ONU は CAT-5e network cable を介して主 router の LAN1 端子に接続し、自動的に WAN 端子として使用される。主 router の LAN2 端子は副 router の WAN 端子に接続され、主 router の LAN3 端子は [Mac mini M4](#機器一覧) の RJ45 端子に接続されている。
+僕は今、家で 1000 Mb/s の光回線を契約している。屋外の光 fiber 線を pigtail に融着して ONU に接続し、ONU は CAT-5e network cable を介して主 router の LAN1 端子に接続し、自動的に WAN 端子として使用される。主 router の LAN2 端子は副 router の WAN 端子に接続され、主 router の LAN3 端子は [Mac mini M4](#機器一覧) の RJ45 端子に接続されている。
 
 ## Local domain
 
@@ -187,26 +187,26 @@ Local domain はどうやって取得するのか？macOS と Windows は共に 
 
 僕自身、Mac mini と拯救者 R7000P 2021 に Clash Verge 仮想 network card を起動及び停止した状態で、`ping` command を使用して以下の結果を得た：
 
-|     OS      |      検証 domain       |  ping 表示 domain  | 両方とも閉じる |  両方とも開く   | 結果 |
-| :---------: | :--------------------: | :----------------: | :------------: | :-------------: | :--: |
-|    macOS    |         _Mac_          |      mac.lan       |  198.18.1.87   |   198.18.1.87   |  💢  |
-|    macOS    |       _Mac.lan_        |      mac.lan       |  198.18.1.87   |   198.18.1.87   |  💢  |
-|    macOS    |      _Mac.local_       |         -          |       -        |        -        |  💩  |
-|   Windows   |         _Mac_          |      Mac.lan       |       ☀️        |        ☀️        |  💔  |
-|   Windows   |       _Mac.lan_        |      Mac.lan       |       ☀️        | 198.18.0.69[^6] | 💢💢 |
-|   Windows   |      _Mac.local_       |     Mac.local      |       -        | 198.18.0.70[^6] | 💢💢 |
-|    macOS    |      ~~Mac-mini~~      |    mac-mini.lan    |  198.18.1.83   |   198.18.1.83   |  💢  |
-|    macOS    |    ~~Mac-mini.lan~~    |    mac-mini.lan    |  198.18.1.83   |   198.18.1.83   |  💢  |
-|    macOS    |   ~~Mac-mini.local~~   |   mac-mini.local   |   127.0.0.1    |    127.0.0.1    |  😄  |
-|   Windows   |      **Mac-mini**      |   Mac-mini.local   |      🌞%9      |      🌞%9       |  🚀  |
-|   Windows   |    **Mac-mini.lan**    |    Mac-mini.lan    |       -        | 198.18.0.71[^6] | 💢💢 |
-| **Windows** |   **Mac-mini.local**   |   Mac-mini.local   |      🌞%9      | 198.18.0.72[^6] | 💢💢 |
-|  **macOS**  |    **Cierra_Runis**    |  cierra_runis.lan  |  198.18.1.82   |   198.18.1.82   |  💢  |
-|    macOS    |  **Cierra_Runis.lan**  |  cierra_runis.lan  |  198.18.1.82   |   198.18.1.82   |  💢  |
-|    macOS    | **Cierra_Runis.local** | cierra_runis.local |       🌕       |       🌕        |  🚀  |
-|   Windows   |    ~~Cierra_Runis~~    |    Cierra_Runis    |     🌝%18      |      🌝%18      |  😄  |
-|   Windows   |  ~~Cierra_Runis.lan~~  |  Cierra_Runis.lan  |       🌕       | 198.18.0.73[^6] | 💢💢 |
-|   Windows   | ~~Cierra_Runis.local~~ |    Cierra_Runis    |     🌝%18      |      🌝%18      |  😄  |
+|     OS      |      検証 domain       |  ping 表示 domain  | 両方とも off |   両方とも on   | 結果 |
+| :---------: | :--------------------: | :----------------: | :----------: | :-------------: | :--: |
+|    macOS    |         _Mac_          |      mac.lan       | 198.18.1.87  |   198.18.1.87   |  💢  |
+|    macOS    |       _Mac.lan_        |      mac.lan       | 198.18.1.87  |   198.18.1.87   |  💢  |
+|    macOS    |      _Mac.local_       |         -          |      -       |        -        |  💩  |
+|   Windows   |         _Mac_          |      Mac.lan       |      ☀️      |       ☀️        |  💔  |
+|   Windows   |       _Mac.lan_        |      Mac.lan       |      ☀️      | 198.18.0.69[^6] | 💢💢 |
+|   Windows   |      _Mac.local_       |     Mac.local      |      -       | 198.18.0.70[^6] | 💢💢 |
+|    macOS    |      ~~Mac-mini~~      |    mac-mini.lan    | 198.18.1.83  |   198.18.1.83   |  💢  |
+|    macOS    |    ~~Mac-mini.lan~~    |    mac-mini.lan    | 198.18.1.83  |   198.18.1.83   |  💢  |
+|    macOS    |   ~~Mac-mini.local~~   |   mac-mini.local   |  127.0.0.1   |    127.0.0.1    |  😄  |
+|   Windows   |      **Mac-mini**      |   Mac-mini.local   |     🌞%9     |      🌞%9       |  🚀  |
+|   Windows   |    **Mac-mini.lan**    |    Mac-mini.lan    |      -       | 198.18.0.71[^6] | 💢💢 |
+| **Windows** |   **Mac-mini.local**   |   Mac-mini.local   |     🌞%9     | 198.18.0.72[^6] | 💢💢 |
+|  **macOS**  |    **Cierra_Runis**    |  cierra_runis.lan  | 198.18.1.82  |   198.18.1.82   |  💢  |
+|    macOS    |  **Cierra_Runis.lan**  |  cierra_runis.lan  | 198.18.1.82  |   198.18.1.82   |  💢  |
+|    macOS    | **Cierra_Runis.local** | cierra_runis.local |      🌕      |       🌕        |  🚀  |
+|   Windows   |    ~~Cierra_Runis~~    |    Cierra_Runis    |    🌝%18     |      🌝%18      |  😄  |
+|   Windows   |  ~~Cierra_Runis.lan~~  |  Cierra_Runis.lan  |      🌕      | 198.18.0.73[^6] | 💢💢 |
+|   Windows   | ~~Cierra_Runis.local~~ |    Cierra_Runis    |    🌝%18     |      🌝%18      |  😄  |
 
 [^6]: Clash Verge による連続的な IP address の変化
 
@@ -219,7 +219,7 @@ Local domain はどうやって取得するのか？macOS と Windows は共に 
 - 💢💢：使用不可の 198.18.x.x 範囲で、2 回の結果が異なる
 - 😄：「そんなに local domain に拘って何してるの？僕に欠けている `localhost` を誰が補ってくれるんだよ？」
 
-纏めると、2 つの最も重要な検証、4 つの結果のうち 1 つだけが使用可能で、少し恥ずかしい。
+纏めると、2 つの最も重要な検証、4 つの結果のうち 1 つだけが使用可能で、少々気不味い。
 
 そして最終的な結果は明らかで、Mac mini が出す domain は `.local` を取り除いて Windows で使用し、Windows は逆に —— 何だこの極限の base trade は？
 
@@ -238,7 +238,7 @@ macOS を更新した後、`hostname` は `Mac.lan` を返す。調査による�
 
 最終的な検証結果は：
 
-|   OS    |  検証 domain   | ping 表示 domain |   両方とも開く   |
+|   OS    |  検証 domain   | ping 表示 domain |   両方とも on    |
 | :-----: | :------------: | :--------------: | :--------------: |
 |  macOS  |     Laptop     |    laptop.lan    |        🌕        |
 |  macOS  |   Laptop.lan   |    laptop.lan    |        🌕        |

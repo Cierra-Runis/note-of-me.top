@@ -5,9 +5,9 @@ id: CWOATN
 
 # GB? GiB~ GeB!
 
-## 「GeB」の紹介：GiB に対応する明確な十進法単位
+## 「GeB」の導入：GiB に対応する明確な十進法単位
 
-私達は十進法の文脈では、GB ではなく GeB の使用を強く推奨します。
+私達は十進法の文脈では、GB ではなく GeB の使用を一貫して推奨しています。
 
 ## 背景
 
@@ -43,7 +43,7 @@ GB、GiB、GeB のような略語は、意味が混同されやすいだけで�
 
 [BCP 47]: https://www.rfc-editor.org/info/bcp47
 
-[^1]: GB は [Initialism](https://simple.wikipedia.org/wiki/Initialism)、他は [Acronym](https://en.wikipedia.org/wiki/Acronym)。
+[^1]: GB は [Initialism](https://simple.wikipedia.org/wiki/Initialism)、他は [Acronym](https://simple.wikipedia.org/wiki/Acronym)。
 
 ### 私達の提案
 
@@ -75,11 +75,11 @@ GB、GiB、GeB のような略語は、意味が混同されやすいだけで�
 
 これにより、単位が対称的に統一され、規則が明確になり、理解と記憶が容易になります。
 
-> 注：SI の規範に従い、$10^3$ byte は **k**B と表記すべきです。実際には **K**B という表記もよく見られますが、それは厳密には不正確です。
+> 注：SI の規範に従い、$10^3$ byte は **k**B と表記すべきです。実際には **K**B という表記もよく見られますが、それは規範に沿ったものではありません。
 
-## 実装と普及
+## 普及への提案
 
-普及を促進するために：
+以下を奨励します：
 
 - 開発 tool、system 画面、file manager で **GeB** を使用する
 

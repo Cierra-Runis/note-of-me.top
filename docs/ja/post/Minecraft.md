@@ -17,7 +17,7 @@ PC では「麦块我的世界盒子」という名前の software を使って�
 
 今は [HMCL](https://github.com/HMCL-dev/HMCL) と [PCL2](https://github.com/Hex-Dragon/PCL2) という 2 つの launcher が人気で、麦块と同じようなものだが、麦块には掲示板のような要素もあって、確か関連動画も見られたはずだ。
 
-実際、Minecraft は有料 game だが、公式は海賊版に対して寛容な態度を取っており、取り締まりを行っていない。これが僕のような game を買うお金のない子供達が遊べる理由だった。海賊版行為については、今後記事を書いて議論したいと思う。当時の僕は本当に正規版 account が欲しかった。何故なら、海賊版 account には skin がなく、既定は Steve だったし、一部の server は「正規版認証」を有効にしていて、正規版 account を持つ player しか参加できなかったからだ。
+実際、Minecraft は有料 game だが、公式は海賊版に対して寛容な態度を取っており、取り締まりを行っていない。そのお陰で、僕のような game を買うお金のない子供達も数多く遊ぶことができた。海賊版行為については、今後記事を書いて議論したいと思う。当時の僕は本当に正規版 account が欲しかった。何故なら、海賊版 account には skin がなく、既定は Steve だったし、一部の server は「正規版認証」を有効にしていて、正規版 account を持つ player しか参加できなかったからだ。
 
 当時の価格は 165 人民元で、僕にはそんな大金を手に入れることは絶対に不可能だったし、更に通販も障壁だった。中学 3 年生の後になって漸く通販ができるようになった。そして 2022 年 5 月 13 日、Minecraft で Bedrock Edition を買うと Java Edition も付いてきて、しかも価格が非常にお得だったので、漸く正規版を購入し、長年の付き合いへの感謝とした。
 
@@ -39,7 +39,7 @@ PC では「麦块我的世界盒子」という名前の software を使って�
 
 その後、自分で server を構築し始めた。初めて `bat` file を書いて、真っ黒な `cmd` と大量の log に直面して、本当に頭を抱えた。
 
-当初選んだのは [Sponge](https://spongepowered.org) server だった —— 公式 site によると今年で 10 周年だそうで、これは 2014 年以降のことだったようだ —— tutorial は McBBS に従った。今見ると Sponge server は微妙な感じで、今の僕ならもうこの server は選ばないだろう —— いや、分からないな、いつか気が向いたら全ての server を体験してみるかもしれない。
+当初選んだのは [Sponge](https://spongepowered.org) server だった —— 公式 site によると今年で 10 周年だそうで、これは 2014 年以降のことだったようだ —— tutorial は McBBS に従った。今見ると Sponge server の人気は今一つで、今の僕ならもうこの server は選ばないだろう —— いや、分からないな、いつか気が向いたら全ての server を体験してみるかもしれない。
 
 Sponge server は従来の mod ではなく plugin を使う。当初は `mods` folder に入れていたはずだが、今は `plugins` folder だ。これが Sponge を比較的特殊な server にしている。
 

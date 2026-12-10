@@ -9,7 +9,7 @@ id: NIBYKQ
 
 皆さんが初めて command line を使ったり、terminal を見たりしたのはいつでしょうか？大半は初めて C 言語 program を書いた時でしょうね。
 
-僕は小学生の時に `bat` file で Minecraft server を立ち上げた時に触れました。その時は「この画面、本当に醜いな。真っ黒だし」と思っていました —— でも今は違います。思う存分弄っていますよ。
+僕は小学生の時に `bat` file で Minecraft server を立ち上げた時に触れました。その時は「この画面、本当に醜いな。真っ黒だし」と思っていました —— でも今は違います。思う存分美しく飾っちゃうにゃ。
 
 Terminal は shell を表示する window で、shell といえば、Windows には [cmd](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/cmd)、[PowerShell](https://github.com/PowerShell/PowerShell)、[Windows PowerShell](https://learn.microsoft.com/en-us/powershell/scripting/what-is-windows-powershell) があり、macOS や Linux には [Bash](https://www.gnu.org/software/bash) があり、Android では [Termux](https://github.com/termux/termux-app) が使えます —— これも Linux みたいなものですね。Termux の設定については [Termux 高級 terminal の install・使用・設定 tutorial](https://www.sqlsec.com/2018/05/termux.html) を参照してください。
 

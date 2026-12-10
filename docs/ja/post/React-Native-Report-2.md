@@ -57,7 +57,7 @@ Lint の提示は正直あまり良くない。幾つかの属性名は元の CS
 
 僕は VS Code と React Native CLI で開発していて、Microsoft が開発した plugin も使っている。
 
-先ず嫌なところは起動だ。<kbd>F5</kbd> で起動できない（というか設定方法が分からない）。<KbdGroup><kbd>Ctrl</kbd><span>+</span><kbd>Shift</kbd><span>+</span><kbd>P</kbd></KbdGroup> で panel から選択しなければならない。これはまだいいとして、次に僕は困惑した。VS Code が debug mode に入らない —— つまり下の status bar が黄色にならない。これは VS Code debugger がないということだ。これは？（丁度 VS Code debugger を使える plugin があるという [記事](https://blog.logrocket.com/debugging-react-native-vs-code) を見つけた。使ってみてから補足する）
+先ず嫌なところは起動だ。<kbd>F5</kbd> で起動できない（というか設定方法が分からない）。<KbdGroup><kbd>Ctrl</kbd><span>+</span><kbd>Shift</kbd><span>+</span><kbd>P</kbd></KbdGroup> で panel から選択しなければならない。これはまだいいとして、次に僕は困惑した。VS Code が debug mode に入らない —— つまり下の status bar が黄色にならない。これは VS Code debugger がないということだ。嘘だろ？（丁度 VS Code debugger を使える plugin があるという [記事](https://blog.logrocket.com/debugging-react-native-vs-code) を見つけた。使ってみてから補足する）
 
 Error が出ても具体的にどこで error が起きているのか分からない。Mouse が自動的に問題のある code に移動してくれない。
 

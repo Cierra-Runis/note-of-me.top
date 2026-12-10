@@ -18,7 +18,7 @@ id: HZKMCH
 |            [Vue]            |                Web 開発 framework                 |        [Vite]        |                Build tool                |
 |      [Android Studio]       |                   Android 開発                    |       [Xcode]        |          Apple 生態系向けの IDE          |
 |       [DevEco Studio]       |                 HarmonyOS app IDE                 |       [Unity]        |               Game engine                |
-|         [団結引擎]          |                   Unity 中国版                    |         [Qt]         |    C++ cross-platform 開発 framework     |
+|         [团结引擎]          |                   Unity 中国版                    |         [Qt]         |    C++ cross-platform 開発 framework     |
 |         [Electron]          |     Web 基盤の cross-platform 開発 framework      |       [Tauri]        | Web 基盤の cross-platform 開発 framework |
 |           [React]           |            Web 開発 JavaScript library            |       [Cocos]        |            中国産 game engine            |
 |       [Unreal Engine]       |                    Game engine                    |        [.NET]        |    .NET cross-platform 開発 framework    |
@@ -28,7 +28,7 @@ id: HZKMCH
 |        [微信小程序]         |                WeChat mini program                |      [Chromium]      |        Open source browser engine        |
 | [Firefox Developer Edition] |             Firefox browser 開発者版              |       [NervJS]       |  JD.com の React 風 web 開発 framework   |
 |           [Taro]            | React/Vue/Nerv などに対応した mini program 開発用 |      [Reqable]       |         Postman 風 API debug app         |
-|           [Gitee]           |  諧謔的な中国産 GitHub 風 code hosting platform   |      [Flutter]       |  Dart cross-platform app 開発 framework  |
+|           [Gitee]           | 失笑ものの中国産 GitHub 風 code hosting platform  |      [Flutter]       |  Dart cross-platform app 開発 framework  |
 |            [npm]            |        Node package manager、依存関係管理         |      [Firebase]      |      Google の一括 backend service       |
 |          [Gradle]           |        Java/Kotlin/Android 向け build tool        |      [CODEPEN]       |     Web frontend code 設計共有 site      |
 |          [eclipse]          |         もうあまり使い勝手の良くない IDE          |                      |                                          |
@@ -47,7 +47,7 @@ id: HZKMCH
 [Xcode]: https://developer.apple.com/xcode/
 [DevEco Studio]: https://developer.huawei.com/consumer/cn/deveco-studio/
 [Unity]: https://unity.com/
-[団結引擎]: https://unity.cn/tuanjie/tuanjieyinqing
+[团结引擎]: https://unity.cn/tuanjie/tuanjieyinqing
 [Qt]: https://www.qt.io/
 [Electron]: https://www.electronjs.org/
 [Tauri]: https://tauri.app/

@@ -27,7 +27,7 @@ Next.js の大きな利点は、file system に基づく routing だ。React が
 
 Next.js は React の framework で、React 向けに開発された全ての UI library が Next.js で使える（某 React Native とは違って（指差し.jpg））。
 
-以前、謝さんと大会に参加した時は [MUI](https://mui.com) 傘下の [Joy UI](https://mui.com/joy-ui/getting-started) を使っていたけど、React の生態系はあまりにも広大で、Joy UI に限定されない。自分は [NextUI](https://nextui.org/docs/components/avatar) と [Ant Design](https://ant.design/components/overview-cn) に乗り換えた。前者は Next.js を開発している Vercel 社とは何の関係もないけど、UI が凄く似ているし、後者は Ant Group が開発している。
+以前、謝大先生と大会に参加した時は [MUI](https://mui.com) 傘下の [Joy UI](https://mui.com/joy-ui/getting-started) を使っていたけど、React の生態系はあまりにも広大で、Joy UI に限定されない。自分は [NextUI](https://nextui.org/docs/components/avatar) と [Ant Design](https://ant.design/components/overview-cn) に乗り換えた。前者は Next.js を開発している Vercel 社とは何の関係もないけど、UI が凄く似ているし、後者は Ant Group が開発している。
 
 他人の component を使うのは、基本的に彼らの文書通りにやればいい。彼らが提供する属性は一般的に十分だ。
 
@@ -57,7 +57,7 @@ React 自体が [状態管理](https://react.dev/learn/passing-data-deeply-with-
 
 Flutter に community の状態管理手法があるように、React にも他の状態管理手法がある —— [Redux](https://redux.js.org)（実際 Flutter community にも [同名 package](https://pub.dev/packages/redux) がある）けど、僕は使えない。
 
-それに謝さんによるとこれは複雑すぎるらしく、[zustand](https://github.com/pmndrs/zustand) を勧めてくれた。その時が来たら色々学んでみるつもりだ。
+それに謝大先生によるとこれは複雑すぎるらしく、[zustand](https://github.com/pmndrs/zustand) を勧めてくれた。その時が来たら色々学んでみるつもりだ。
 
 Hooks に関しては、`useEffect` が何のために使われるのかあまり理解していない。`useState` だけで十分な気がする —— `useEffect` の network request への応用を見たけど、明らかにもっと凄い Hooks を見つけた —— [useSWR](https://swr.vercel.app/ja/docs/getting-started)、これも Next.js の背後にいる同じ開発陣によって作られたものだ。
 

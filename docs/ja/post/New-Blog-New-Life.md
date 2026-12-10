@@ -5,13 +5,13 @@ id: QGHCIF
 
 # 新しいホームページ、新しい気分
 
-## 開発の歴史
+## これまでの歩み
 
 最初の blog は GitHub Pages を土台に構築され、[Hexo](https://hexo.io) framework を使用していたが、theme は覚えていない。「元の theme は長い間実質的な更新がなく、手を加える際にあちこちで壁にぶつかったので、他の blog theme を探し始めた。」次の theme は [Butterfly](https://butterfly.js.org) で、確かにとても良い。
 
 新しい版の blog の theme は遥かに見栄えが良く、多くの場所を自由に変更できるようになった。僕は少しお金を掛けて [阿里云](https://www.aliyun.com) で domain を購入した。当時は GitHub に host されていたため、website は [https://cierra-runis.github.io/](https://cierra-runis.github.io) と [https://www.note-of-me.top](https://www.note-of-me.top) の両方から access でき、どちらも [https://note-of-me.top](https://note-of-me.top) に redirect されていた。
 
-更に、当時は [去不图床](https://7bu.top) を website の画像 hosting service として使用しており、価格も特に手頃で、中国本土の利用者にとって速度が一定程度向上している。
+更に、当時は [去不图床](https://7bu.top) を website の画像 hosting service として使用しており、価格も特に手頃で、中国本土の利用者にとって速度が或る程度向上した。
 
 その後、Hexo と Butterfly はどちらもあまり面白く感じられなくなり、その当時は Next.js を学ぶためだったと思うが、blog を [refactoring](https://github.com/Cierra-Runis/note-of-me.top/commit/5ae42b8f8fd08ad89c71b6fb1bfdac6709a58c87) した。とても使いやすく、しかも Vercel に deploy もできて、非常に素晴らしいと感じた。
 

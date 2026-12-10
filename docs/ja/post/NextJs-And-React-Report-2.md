@@ -5,7 +5,7 @@ id: PTXJTS
 
 # Next.js と React 使用報告（二）
 
-さて、この blog は既に Next.js に移行したことで、Next.js framework の先進性を十分に証明している（自画自賛）。
+えへん、この blog は既に Next.js に移行したことで、Next.js framework の先進性を十分に証明している（自画自賛）。
 
 残念なことに、今日に至るまで Vue に興味を持てなかったので、今回の使用報告にはそういった比較は含まれないが、それでも他の内容はあるよ。
 
@@ -15,7 +15,7 @@ id: PTXJTS
 
 今回 [Vercel](https://vercel.com) に移行したのは、単純に Next.js への対応が素晴らしいからだ —— 何故なら、Vercel は Next.js を作っている人達が作ったものだからね。
 
-GitHub Pages と比べて遊びの幅が格段に広く、元の [Hexo framework](https://hexo.io) や [Butterfly theme](https://butterfly.js.org) に縛られることもなく、どこでも自分で設計できる。
+GitHub Pages と比べて遊びの幅が格段に広く、元の [Hexo framework](https://hexo.io) や [Butterfly theme](https://butterfly.js.org) に縛られることもなく、どの部分でも自分で設計できる。
 
 Vercel は [Analytics](https://vercel.com/docs/analytics) と [Speed Insight](https://vercel.com/docs/speed-insights) 機能も提供しており、web page の状態を確認できて、直ぐに使える非常に便利なものだ。
 
@@ -35,7 +35,7 @@ Vercel は [Analytics](https://vercel.com/docs/analytics) と [Speed Insight](ht
 
 先ほどの国際化も同様に一つの問題をもたらす。Font をどのように国際化するか。知っての通り、漢字は国や地域によって異なる字形を持つ……
 
-兎に角一旦保留だ。優先度が低い issue はいつもこうで、無視され、先延ばしにされる……
+兎に角、今は怠けておく。優先度が低い issue はいつもこうで、無視され、先延ばしにされる……
 
 ## NextUI
 

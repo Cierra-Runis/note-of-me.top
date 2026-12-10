@@ -22,7 +22,7 @@ Apple の購入詳細 mail を参考にした：
 - Web 版 Gmail も同様で、更に背景が強制的に白色表示され、dark mode を有効にしても変わらない
 - iPad 標準の `メール` app も同様。更に `設定 > メール > プライバシー保護` の `"メール"のアクティビティを保護` が off になっておらず、下の `すべてのリモートコンテンツをブロック` も off になっていない場合、既定で画像が表示されない
 - QQ mobile 版の `QQ メール通知` 内の mail は独自 font に非対応。`QQ サイドバー設定 > 一般 > モード選択` で `体験モード` を選択すると、背景が強制的に白色表示される。逆に `普通モード` を選択すると、夜間 mode で背景が黒色表示される
-- WeChat mobile 版の `QQ メール通知` 内の mail が最悪。Mail address を自動的に link として認識せず、独自 font にも非対応。Link の色が一律青色に変更され、page 全体で dark mode 対応が全くされていない。上の `送信者` の見た目もダサすぎる。「小而美」と鑑定
+- WeChat mobile 版の `QQ メール通知` 内の mail が最悪。Mail address を自動的に link として認識せず、独自 font にも非対応。Link の色が一律青色に変更され、page 全体で dark mode 対応が全くされていない。上の `送信者` の見た目もダサすぎる。「小而美」（「小さくて美しい」という皮肉）と鑑定
 
 > [!TIP] 2025-01-05 21:44:39 補足
 >
@@ -32,8 +32,8 @@ Apple の購入詳細 mail を参考にした：
 
 ## Python package
 
-結論から言うと、国内の資料が少なすぎた。取り敢えず package [listener_email](https://github.com/Cierra-Runis/listener_email) を upload して使うことにした。
+結論から言うと、中国国内の資料が少なすぎた。取り敢えず package [listener_email](https://github.com/Cierra-Runis/listener_email) を upload して使うことにした。
 
 でも、一般的に package って `import listener_email{:py}` してから `listener_email.sent_email(){:py}` で関数を使うものだと思うんだけど、`from listener_email import sent_email, ListenerEmail{:py}` してから `sent_email(){:py}` で関数を使うものじゃないと思うんだけど……
 
-よく分からない。取り敢えずこれで手を打った ——
+よく分からない。取り敢えず面倒なので放っておく ——

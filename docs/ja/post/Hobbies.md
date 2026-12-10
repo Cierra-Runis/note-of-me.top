@@ -15,7 +15,7 @@ id: FDPJMN
 
 ## Game
 
-主に分類別で、以下に一部を挙げます。その他の game は [僕の Steam library](https://steamcommunity.com/profiles/76561199185279596/games?tab=all)（友達申請歓迎にゃん、friend code「1225013868」）を見てくださいね。
+何を遊ぶかは主に分類次第で、以下に挙げるのはその一部だけです。その他の game は [僕の Steam library](https://steamcommunity.com/profiles/76561199185279596/games?tab=all)（友達申請歓迎にゃん、friend code「1225013868」）を見てくださいね。
 
 ::: details ここを click して game 一覧を表示
 
@@ -102,6 +102,8 @@ id: FDPJMN
 ### 音楽 game
 
 最初に遊んだ音楽 game は多分 [Rhythm Master](https://da.qq.com/) だったと思います。その後 [Piano Tiles 2](https://play.google.com/store/apps/details?id=com.kooapps.pianotiles2gp) も遊びましたが、これらはまだ娯楽向けで、比較的一般的な game でした。
+
+自分で書いた日記によると、
 
 ## 技術
 

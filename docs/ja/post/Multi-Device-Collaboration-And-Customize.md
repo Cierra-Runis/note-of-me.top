@@ -1,5 +1,5 @@
 ---
-date: '2025-03-25T01:45:57+08:00'
+date: "2025-03-25T01:45:57+08:00"
 id: EBGSQV
 ---
 
@@ -38,17 +38,17 @@ id: EBGSQV
 
 ### 自作 PC
 
-|    部品     |                     型番                     |
-| :---------: | :------------------------------------------: |
-|     CPU     |                 AMD 9800X3D                  |
-| Motherboard |        华硕 TUF GAMING X870-PLUS WIFI        |
-| CPU cooler  |             瓦尔基里 B360-GT VK              |
-|   Memory    | 阿斯加特 16 GB×2 女武神瓦尔基里 II 代 极夜黑 |
-|  記憶装置   |    西部数据 M.2 接口 SN7100 PCIe 4.0 1TB     |
-|     GPU     |      华硕 TUF GAMING [RTX 5070Ti] O16G       |
-|    筐体     |             先马 境界 Lite 黒色              |
-|    電源     |           华硕 ATS850G 巨齿鲨金牌            |
-|  筐体 fan   |    橘击手 棱镜 4 代 PRO MAX 黒色 三反一正    |
+|    部品     |                           型番                           |
+| :---------: | :------------------------------------------------------: |
+|     CPU     |                       AMD 9800X3D                        |
+| Motherboard |              华硕 TUF GAMING X870-PLUS WIFI              |
+| CPU cooler  |                   瓦尔基里 B360-GT VK                    |
+|   Memory    |       阿斯加特 16 GB×2 女武神瓦尔基里 II 代 极夜黑       |
+|  記憶装置   |          西部数据 M.2 接口 SN7100 PCIe 4.0 1TB           |
+|     GPU     |            华硕 TUF GAMING [RTX 5070Ti] O16G             |
+|    筐体     |                   先马 境界 Lite 黒色                    |
+|    電源     |                 华硕 ATS850G 巨齿鲨金牌                  |
+|  筐体 fan   | 橘击手 棱镜 4 代 PRO MAX 黒色 逆羽根 3 基・通常羽根 1 基 |
 
 [RTX 5070Ti]: https://www.nvidia.com/ja-jp/geforce/graphics-cards/compare/#compare-50
 
@@ -106,7 +106,7 @@ Mac mini M4 に買い替えた後、以前の HDMI 2.0 端子が HDMI 2.1 にな
 
 そう、この cable で note PC を接続した場合、display は 4K@144 mode で映像を表示できず、4K@120 までしか対応できません。どうやら [DSC display stream 圧縮技術](https://en.wikipedia.org/wiki/Display_Stream_Compression) が機能していないようです…… まあ、これもかなり高い更新頻度ではありますが、僕は 144 Hz を最大限に使いたいので、note PC と display は USB-C to DP cable で接続するしかありません。
 
-更に、display は入力元を切り替える際に「upstream 権限を奪う」ようなことはせず、display は各入力元ごとに upstream 端子を記憶します。Note PC は USB-B を upstream として使用し、Mac mini は USB-C を upstream として使用します —— ここで注意すべき点は、Mac mini に接続するこの両端 USB-C cable は充電専用でなければならず、data cable ではいけません。そうでないと、Mac mini は HDMI 2.1 端子から映像信号を出力すると同時に、USB-C 端子からも映像信号を出力してしまい、かなり面白いことになります。
+更に、display は入力元を切り替える際に「upstream 権限を奪う」ようなことはせず、display は各入力元ごとに upstream 端子を記憶します。Note PC は USB-B を upstream として使用し、Mac mini は USB-C を upstream として使用します —— ここで注意すべき点は、Mac mini に接続するこの両端 USB-C cable は充電専用でなければならず、data cable ではいけません。そうでないと、Mac mini は HDMI 2.1 端子から映像信号を出力すると同時に、USB-C 端子からも映像信号を出力してしまい、何とも滑稽なことになります。
 
 ### 音声の共有
 
@@ -126,11 +126,11 @@ Bluetooth earphone に関してもう一つ。僕が AirPods Pro を使い始め
 
 ### File 転送
 
-[LocalSend](https://github.com/localsend/localsend) を強くお勧めします！これは Flutter で開発された cross-platform の file 転送 software で、同じ LAN 内の機器同士で file をやり取りできます。
+[LocalSend](https://github.com/localsend/localsend) は超お勧めですにゃ！これは Flutter で開発された cross-platform の file 転送 software で、同じ LAN 内の機器同士で file をやり取りできます。
 
 じゃあ何故 [SMB](https://en.wikipedia.org/wiki/Server_Message_Block) や [FTP](https://en.wikipedia.org/wiki/File_Transfer_Protocol) を使わないのかって？面倒すぎるからです。IP address は network 環境によって変わるし、host 名、利用者名、domain、password のどれがどれに対応するのか分からないし、各機器に統一された操作方法がなく、学習の負担が大きいんです。
 
-勿論、どうしても FTP を使いたいなら [MaterialFiles](https://github.com/zhanghai/MaterialFiles) という software をお勧めします。これは以前 [クラウドドライブ同期および Obsidian 関連](./Cloud-Drive-Sync-And-Obsidian-Related) で紹介したもので、Android 機器で FTP server を起動できます。
+勿論、どうしても FTP を使いたいなら [MaterialFiles](https://github.com/zhanghai/MaterialFiles) という software をお勧めします。これは以前 [Cloud drive の同期と Obsidian 関連](./Cloud-Drive-Sync-And-Obsidian-Related) で紹介したもので、Android 機器で FTP server を起動できます。
 
 > [!TIP] 2025-01-05T19:11:42+08:00 追記
 >
@@ -138,13 +138,13 @@ Bluetooth earphone に関してもう一つ。僕が AirPods Pro を使い始め
 
 ### Android 画面を PC に mirroring
 
-[scrcpy](https://github.com/Genymobile/scrcpy) を強くお勧めします！これは特に優れた mirroring software で、有線接続に対応しています —— 無線もできるかも？初めて使った時に [ADB](https://developer.android.com/tools/adb) に似ているなと感じたので —— mouse 操作、高更新頻度……
+[scrcpy](https://github.com/Genymobile/scrcpy) は超お勧めですにゃ！これは特に優れた mirroring software で、有線接続に対応しています —— 無線もできるかも？初めて使った時に [ADB](https://developer.android.com/tools/adb) に似ているなと感じたので —— mouse 操作、高更新頻度……
 
 詳しくは多くは語りませんが、少し敷居が高いのは GUI のない software だという点です。勿論、誰かが GUI で包んだものを探すこともできます。
 
 ## その他
 
-Windows の拡張性は macOS よりもずっと高いです。[Wallpaper Engine](https://store.steampowered.com/app/431960/Wallpaper_Engine) が macOS 版だったら、僕は夢で笑っちゃいますよ。次は殆ど Windows 関連のことを話します。
+Windows の弄り甲斐は macOS よりもずっとあります。[Wallpaper Engine](https://store.steampowered.com/app/431960/Wallpaper_Engine) に macOS 版があれば、僕は嬉しさのあまり笑って目を覚ましますよ。次は殆ど Windows 関連のことを話します。
 
 ### Dock
 
@@ -160,7 +160,7 @@ Logicool mouse は button macro programming に対応しており、つまり ke
 
 |      App       | 設定                                                                                                                                      |
 | :------------: | ----------------------------------------------------------------------------------------------------------------------------------------- |
-| Microsoft Edge | Wheel 左右傾倒で `タブを戻る` と `タブを進む`、つまり browser 履歴の移動；親指 button 上下で `タブを再開` と `タブを閉じる`               |
+| Microsoft Edge | Wheel 左右傾倒で `タブを戻る` と `タブを進む`、つまり browser 履歴の移動；親指 button 上下で `閉じたタブを再び開く` と `タブを閉じる`     |
 |   Minecraft    | G Shift key で一定間隔の攻撃、mob 罠での AFK に便利                                                                                       |
 |    VS Code     | G Shift key を F5 に割り当て、debug に便利；親指 button 上下で `前の位置へジャンプ` と `次の位置へジャンプ`、つまり cursor 位置履歴の移動 |
 
@@ -182,18 +182,18 @@ Quick launcher を呼び出す shortcut key は何を使うか？Windows では 
 
 そうそう、[Everything](https://www.voidtools.com/support/everything) について話しましょう。これは Windows 上の非常に強力な全体検索 software で、瞬時に結果を検索でき、正規表現にも対応しています。
 
-最新版 `1.5a (1.5.0.1366a)` では dark mode にも対応し、純粋に鑑賞作品です！
+最新版 `1.5a (1.5.0.1366a)` では dark mode にも対応し、紛れもない名作です！
 
 ### より良い Windows 11
 
 より良い Windows 11 とは Windows 10 のことです。Windows 11 の一部は本当に Windows 10 に及びません。そこで [ExplorerPatcher](https://github.com/valinet/ExplorerPatcher) という tool があり、Windows 11 をより Windows 10 らしく改造します。一部の機能は以下の通り：
 
-- Win 10 と Win 11 の taskbar を自由に切り替え、tab 結合、機能表示などを設定可能。
+- Win 10 と Win 11 の taskbar を自由に切り替え、taskbar button の結合、機能表示などを設定可能。
 - Win 10 の右 click menu と file explorer の command bar を復元。
 - Start menu の version 切り替え、推奨を無効化、「すべてのアプリ」の page を自動的に開く。
 - App switcher を調整、Win 11、Win 10、Win NT などの様式を選択可能。
 
-😤 Microsoft、開発者がどうやって仕事をするか、よく見て学びなさい 😤
+😤 Microsoft、開発者が仕事のやり方を教えてくれてるんだから、よく見とけ 😤
 
 ### その他
 
@@ -210,7 +210,7 @@ flowchart TD
 
     A("AirPods Pro II")
     D("泰坦军団 P2SA2V 4K@144")
-    K("狼蛛カスタムフラッグシップ F99")
+    K("狼蛛 custom flagship F99")
     M("Logicool G502 HERO")
 
     L -- "USB-C to DP" --> D
@@ -219,7 +219,7 @@ flowchart TD
     M4 -- "HDMI 2.1" --> D
     M4 -- "USB-C" --> D
 
-    D -. "USB-A 2.4G レシーバー" .-> K
+    D -. "USB-A 2.4G 受信機" .-> K
     D -- "USB-A" --> M
 
     P & T & L & M4 -. "Bluetooth" .-> A

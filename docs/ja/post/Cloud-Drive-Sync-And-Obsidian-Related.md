@@ -3,7 +3,7 @@ date: "2023-01-02T23:58:49+08:00"
 id: TPUGYY
 ---
 
-# クラウドドライブの同期と Obsidian 関連
+# Cloud drive の同期と Obsidian 関連
 
 以前、とある配信で誰かが新しそうな tool で Markdown を書いているのを見て、とても気になって [Obsidian](https://obsidian.md) を download してみた。公式の同期 service の価格が滅茶苦茶高いのを見て配信で愚痴ったところ、自前で同期できるという情報を得て、iCloud を活用することにした～
 
@@ -17,11 +17,11 @@ id: TPUGYY
 >
 > 現在は Google Drive に移行し、Obsidian の使用をやめた
 
-あ、元々は自分の「private file」も upload して便利にしようと思っていたけど、**頭上三尺に神明あり** で、鉄拳が <ruby>雲上貴州<rt>中国の data center</rt></ruby> に届く可能性もあるから、他の cloud に移行したんだ。
+あ、元々は自分の「private file」も upload して便利にしようと思っていたけど、**頭上三尺に神明あり** で、鉄拳が <ruby>雲上貴州<rt>中国の iCloud の運営会社</rt></ruby> に届く可能性もあるから、他の cloud に移行したんだ。
 
 ## Google Drive
 
-Google Drive はよく知られた理由で直接 access できないから、ここなら「private file」を安全に保存できる。そもそも僕がこういうものを鑑賞する時は、同時に技術的手段で Wikipedia を調べたり、iPad の凄く便利な GoodNotes で note を取ったりするから、GoodNotes の backup 先も Google Drive に設定した～
+Google Drive は分かる人には分かる理由で直接 access できないから、ここなら「private file」を安全に保存できる。そもそも僕がこういうものを鑑賞する時は、同時に技術的手段で Wikipedia を調べたり、iPad の凄く便利な GoodNotes で note を取ったりするから、GoodNotes の backup 先も Google Drive に設定した～
 
 ## OneDrive と MaterialFiles と FolderSync
 
