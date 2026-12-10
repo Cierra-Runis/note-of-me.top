@@ -10,7 +10,6 @@ export default withSidebar({
     nav: [
       { text: 'Post', link: '/en/post/Nuxt-And-Vue-Report' },
       { text: 'Spec', link: '/en/spec/' },
-      { text: 'Friend', link: '/en/friend' },
       { text: 'Minecraft', link: '/en/Minecraft' },
       { text: 'App', link: 'https://app.note-of-me.top' },
     ],

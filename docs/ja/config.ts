@@ -10,7 +10,6 @@ export default withSidebar({
     nav: [
       { text: 'ポスト', link: '/ja/post/Nuxt-And-Vue-Report' },
       { text: '仕様', link: '/ja/spec/' },
-      { text: '友だち', link: '/ja/friend' },
       { text: 'Minecraft', link: '/ja/Minecraft' },
       { text: 'アプリ', link: 'https://app.note-of-me.top' },
     ],
