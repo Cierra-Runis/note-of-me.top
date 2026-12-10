@@ -8,7 +8,7 @@ export default withSidebar({
 
   themeConfig: {
     nav: [
-      { text: 'Post', link: '/en/post/Nuxt-And-Vue-Report' },
+      { text: 'Post', link: '/en/post/Nuxt-And-VueJs-Report' },
       { text: 'Spec', link: '/en/spec/' },
       { text: 'Minecraft', link: '/en/Minecraft' },
       { text: 'App', link: 'https://app.note-of-me.top' },
