@@ -1,13 +1,13 @@
 ---
-date: '2026-05-31T17:34:56+09:00'
+date: "2026-05-31T17:34:56+09:00"
 id: AEBGAK
 ---
 
-# Nuxt と Vue 使用報告
+# Nuxt と Vue.js 使用報告
 
 使用報告シリーズ、ついに [Nuxt](https://nuxt.com) と [Vue.js](https://vuejs.org) に到達したぞ。ちょっと使い心地と [Next.js と React](./NextJs-And-React-Report.md) との比較について話してみる。
 
-## Vue
+## Vue.js
 
 Vue はコード部分を `<template>{:vue}` と `<script>{:vue}` に分ける。React の JSX/TSX のように、すべてを JavaScript/TypeScript ファイルの中に直接書く形とは違う。この書き方を実現するために、Vue は `.vue` という独自のファイル形式を作った。
 

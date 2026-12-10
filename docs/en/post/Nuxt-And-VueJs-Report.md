@@ -1,13 +1,13 @@
 ---
-date: '2026-05-31T17:34:56+09:00'
+date: "2026-05-31T17:34:56+09:00"
 id: AEBGAK
 ---
 
-# Nuxt and Vue Usage Report
+# Nuxt and Vue.js Usage Report
 
 The usage report series has reached [Nuxt](https://nuxt.com) and [Vue.js](https://vuejs.org) at last! Let me talk a little about my experience and how it compares with [Next.js and React](./NextJs-And-React-Report.md).
 
-## Vue
+## Vue.js
 
 Vue separates the code into `<template>{:vue}` and `<script>{:vue}`, unlike React's JSX/TSX approach, where everything is written directly inside JavaScript/TypeScript files. To support this style, Vue created the separate `.vue` file format.
 

@@ -1,13 +1,13 @@
 ---
-date: '2026-05-31T17:34:56+09:00'
+date: "2026-05-31T17:34:56+09:00"
 id: AEBGAK
 ---
 
-# Nuxt 和 Vue 使用报告
+# Nuxt 和 Vue.js 使用报告
 
 使用报告系列来到 [Nuxt](https://nuxt.com) 和 [Vue.js](https://vuejs.org) 啦！稍微谈谈使用感受和与 [Next.js 和 React](./NextJs-And-React-Report.md) 的对比。
 
-## Vue
+## Vue.js
 
 Vue 将代码部分 `<template>{:vue}` 和 `<script>{:vue}` 分开，这一点与 React 的 JSX/TSX 不同，完全写在 JavaScript/TypeScript 文件里，而 Vue 为了实现这种写法，单独创立了 `.vue` 文件格式。
 
