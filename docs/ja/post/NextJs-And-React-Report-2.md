@@ -39,7 +39,7 @@ Vercel は [Analytics](https://vercel.com/docs/analytics) と [Speed Insight](ht
 
 ## NextUI
 
-僕は [NextUI](https://nextui.org) という UI library がとても気に入っている。更新頻度もかなり高い。残念なことに、今回 blog を書き直す時機が少し良くなかったみたいで、Next.js が 14 から 15 へ、[Tailwind CSS](https://tailwindcss.com) が v3 から v4 へ、NextUI が v2.6 版に更新、ESLint が v8.x 版の保守を終了する、この時機に挟まれてしまった。Internet で見つかる多くの tutorial はまだ旧版本に基づいているので、不便なことも多い。
+僕は [NextUI](https://nextui.org) という UI library がとても気に入っている。更新頻度もかなり高い。残念なことに、今回 blog を書き直す時機が少し良くなかったみたいで、Next.js が 14 から 15 へ、[Tailwind CSS](https://tailwindcss.com) が v3 から v4 へ、NextUI が v2.6 版に更新、ESLint が v8.x 版の保守を終了する、この時機に挟まれてしまった。Internet で見つかる多くの tutorial はまだ旧版に基づいているので、不便なことも多い。
 
 少し話が逸れてしまったけど、UI の話に戻そう。
 

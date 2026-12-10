@@ -13,6 +13,6 @@ id: RAZSBR
 
 検索 engine や community の資料、例えば Stack Overflow、GitHub などを積極的に使って、解決策や着想を探そう。Open source project に参加するのもとてもいい学習方法で、本物の code や project 構造に触れることができる。
 
-そうそう、必ず「network の円滑さ」を確保してほしい。Programming 言語を学ぶのに、科学的な tool がないなんてありえないでしょう？
+そうそう、必ず「network の円滑さ」を確保してほしい。Programming 言語を学ぶのに、「壁」を越える道具の一つもないなんてありえないでしょう？
 
-最後に、必ず版本管理 system（例えば Git）の使い方を学んでほしい。Code の変更を管理し、project の進捗を記録し、問題に遭遇した時には簡単に以前の版本に戻すことができる —— [計算機教育に欠けている一課](./Missing-Semester)、というか第零課と言うべきか、そこでも触れられている。
+最後に、必ず version 管理 system（例えば Git）の使い方を学んでほしい。Code の変更を管理し、project の進捗を記録し、問題に遭遇した時には簡単に以前の version に戻すことができる —— [計算機教育に欠けている一課](./Missing-Semester)、というか第零課と言うべきか、そこでも触れられている。

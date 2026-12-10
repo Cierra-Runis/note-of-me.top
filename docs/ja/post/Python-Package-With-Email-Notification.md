@@ -34,6 +34,6 @@ Apple の購入詳細 mail を参考にした：
 
 結論から言うと、国内の資料が少なすぎた。取り敢えず package [listener_email](https://github.com/Cierra-Runis/listener_email) を upload して使うことにした。
 
-でも、一般的に package って `import listener_email{:py}` してから `listener_email.sent_email(){:py}` で関数を使うものだと思うんだけど、`from listener_email import sent_email, ListenerEmail{:py}` してから `sent_email(){:py}` で関数を使うのとは違うのかな……
+でも、一般的に package って `import listener_email{:py}` してから `listener_email.sent_email(){:py}` で関数を使うものだと思うんだけど、`from listener_email import sent_email, ListenerEmail{:py}` してから `sent_email(){:py}` で関数を使うものじゃないと思うんだけど……
 
 よく分からない。取り敢えずこれで手を打った ——

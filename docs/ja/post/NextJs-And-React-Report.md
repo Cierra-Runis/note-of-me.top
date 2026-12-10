@@ -5,7 +5,7 @@ id: DZXTHU
 
 # Next.js と React 使用報告
 
-使用報告連載の新しい穴を掘ったぞ。今日話すのは [Next.js](https://nextjs.org/docs) 14 だ。何故 14 なのかって？僕が 14 から学んだからだよ、文句言うなよ。
+使用報告連載、また新しいのを始めたぞ。今日話すのは [Next.js](https://nextjs.org/docs) 14 だ。何故 14 なのかって？僕が 14 から学んだからだよ、文句言うなよ。
 
 先ず紹介しようか、最新の Next.js 公式 site では自分自身を「The React Framework for the Web」と称している。以前は「本番環境向け」という肩書きが付いていた記憶があるけど、兎に角、これは framework で、開発のあらゆる面を親切に考えてくれているんだ。
 

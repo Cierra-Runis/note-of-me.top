@@ -7,7 +7,7 @@ id: XGMTLY
 
 本記事は MIT の講義「計算機教育に欠けている一課」を受けた僕の note と個人的な感想を纏めたもので、講義の代替となるものではありません。
 
-ここに [中国語の講義資料](https://missing-semester-cn.github.io) と [bilibili 熟肉](https://www.bilibili.com/video/BV1b2421M7v3) を添付しておきます。
+ここに [中国語の講義資料](https://missing-semester-cn.github.io) と [bilibili の中国語字幕付き動画](https://www.bilibili.com/video/BV1b2421M7v3) を添付しておきます。
 
 ## Path
 
@@ -33,7 +33,7 @@ Bash は Unix system の既定の shell で、その script file は `.sh` で�
 >
 > 先ず、Windows には PowerShell が内蔵されているし、Linux や macOS には Bash が内蔵されています。System 元々のものを使えば依存が一つ減りますよね。勿論問題もあって、`.ps1` と `.sh` の二つの script file を用意する必要があります（実際多くの repository がこうしています）。
 >
-> それから Python script に必要な Python の版本が、system に既存の版本と衝突する **可能性** があるし、一部の依存関係も既存の環境を汚染する **可能性** があります。勿論、uv を使ってにゃん、uv を使って有難うにゃん。でも uv も download して使う必要があるわけで、project が実際にこの tool を推せるかどうか、推す気があるかどうか次第です。
+> それから Python script に必要な Python の version が、system に既存の version と衝突する **可能性** があるし、一部の依存関係も既存の環境を汚染する **可能性** があります。勿論、uv を使ってにゃん、uv を使って有難うにゃん。でも uv も download して使う必要があるわけで、project が実際にこの tool を推せるかどうか、推す気があるかどうか次第です。
 >
 > 最後に、project 自体が多言語開発で Python が含まれているなら、それは仕方ないですね。
 
@@ -89,7 +89,7 @@ Mouse を捨てるのはまだ現実的ではないですが、確かに自分�
 
 Semantic versioning については [この link](https://semver.org) を参照してください。
 
-僕が最初に版本番号を意識したのは、Minecraft の版本番号でした。`1.7.2` のような奴です。但し Minecraft はこの規範に完全には従っておらず、snapshot 版本では別の版本番号形式も見られます：`24w06a`。ここで `24` は 2024 年、`w06` は 6 週目、`a` はその週の最初の snapshot 版本を表しています。
+僕が最初に version 番号を意識したのは、Minecraft の version 番号でした。`1.7.2` のような奴です。但し Minecraft はこの規範に完全には従っておらず、snapshot version では別の version 番号形式も見られます：`24w06a`。ここで `24` は 2024 年、`w06` は 6 週目、`a` はその週の最初の snapshot version を表しています。
 
 その具体的な形式については [この link](https://minecraft.wiki/w/Version_formats) を参照してください。
 

@@ -37,9 +37,9 @@ React と React Native は両方とも巨大な `node_modules` folder を作り�
 
 そして React Native で僕が不快に感じる点は、その `core` component が少なすぎることだ。Navigation のようなものさえ package を import する必要がある。以前は `core` に含まれていたが、後に分離されたと聞いた…… うーん……
 
-次に Flutter の package 管理について話そう。外部の package manager などはなく、`flutter pub add <パッケージ名>` の一文で解決するか、自分で `pubspec.yaml` file に `<パッケージ名>: <バージョン番号>` の一行を追加するだけだ。版本番号を記入しなくても、colon だけを残しておけば、Flutter 自身が最新で互換性のある package を取得してくれる。一手に引き受けてくれる感じが最高だ。
+次に Flutter の package 管理について話そう。外部の package manager などはなく、`flutter pub add <パッケージ名>` の一文で解決するか、自分で `pubspec.yaml` file に `<パッケージ名>: <バージョン番号>` の一行を追加するだけだ。Version 番号を記入しなくても、colon だけを残しておけば、Flutter 自身が最新で互換性のある package を取得してくれる。一手に引き受けてくれる感じが最高だ。
 
-では Flutter の package はどこに置かれるのか？Windows を使用している場合、`%LOCALAPPDATA%\Pub\Cache\hosted` の下にある。取得元ごとに複数の folder に分かれており、一般的には `pub.dev` folder と `pub.flutter-io.cn` folder だ。`pub.dev` folder に入ると、多くの package の異なる版本の folder が見られるが、統計してみても 2 GB にも満たない。
+では Flutter の package はどこに置かれるのか？Windows を使用している場合、`%LOCALAPPDATA%\Pub\Cache\hosted` の下にある。取得元ごとに複数の folder に分かれており、一般的には `pub.dev` folder と `pub.flutter-io.cn` folder だ。`pub.dev` folder に入ると、多くの package の異なる version の folder が見られるが、統計してみても 2 GB にも満たない。
 
 ```PowerShell
 PS > "{0} MB" -f [math]::round((Get-ChildItem -Path "$env:LOCALAPPDATA\Pub\" -Recurse | Measure-Object -Property Length -Sum).Sum / 1MB, 2)
@@ -66,9 +66,9 @@ Flutter は `StatelessWidget` と `StatefulWidget` に分かれている。前�
 
 それに対して、Flutter の component の設定はより快適で、constructor に設定の属性を入力するだけだ。しかも lint は constructor の引数と引数の型を表示し、[dart doc](https://dart.dev/tools/dart-doc) で使用例も表示される。それに加えて、全体的な theme 設定も可能で、例えば `MaterialApp` には `theme` 属性があり、その子 component tree に適用できる。
 
-### 複数 platform での component の表現
+### 複数 platform での component の挙動
 
-React Native は 1 つの code で複数の platform で動作すると言っているが、僕はその表現は期待に応えていないと思う。複数 platform 間の表現の差が大きすぎる。円形読み込み component を例に挙げると、size 属性値が Android でのみ有効というのはどういうことだ？
+React Native は 1 つの code で複数の platform で動作すると言っているが、僕はその出来は期待に応えていないと思う。複数 platform 間の挙動の差が大きすぎる。円形読み込み component を例に挙げると、size 属性値が Android でのみ有効というのはどういうことだ？
 
 これは native component の制約によるもので、iOS には size 属性値がない……
 

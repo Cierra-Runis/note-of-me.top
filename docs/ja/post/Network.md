@@ -113,7 +113,7 @@ Wi-Fi 6 と Wi-Fi 7 を例にすると、その最大速度の計算は以下の
 
 Dual band 統合、別名 dual band 優先選択は、~~即時~~同時 dual band RSDB 又は並行 dual band SDB に対応する機器が必要で、router が 2.4 GHz と 5 GHz の両方の周波数帯を同時に開き、機器自身に接続する周波数帯を選択させることを指す。
 
-兎に角糞なので使わないこと。しかも彼らの表現はいつも混在している。具体的にはこの [知乎の回答](https://www.zhihu.com/question/355416265/answer/891769324) を見てほしい。理解できなくても問題ない。
+兎に角糞なので使わないこと。しかもそれらの用語はいつも混ぜこぜに使われている。具体的にはこの [知乎の回答](https://www.zhihu.com/question/355416265/answer/891769324) を見てほしい。理解できなくても問題ない。
 
 ### Ethernet
 
@@ -172,7 +172,7 @@ Dual band 統合、別名 dual band 優先選択は、~~即時~~同時 dual band
 
 Local domain はどうやって取得するのか？macOS と Windows は共に `hostname` command を使えばよく、結果は其々 `Mac-mini.local` と `Cierra_Runis` だ。
 
-勿論、ここで [予約 IP address](https://zh.wikipedia.org/zh-cn/%E4%BF%9D%E7%95%99IP%E5%9C%B0%E5%9D%80) と [IPv6 address 割り当て状況](http://comeround.cn/article/ipv6-address.html) の link を提供しておくので、自分で確認してほしい。[安全上の理由](http://hello.fe80.cn/pages/ipv6/i6.html) から、予約 IP address 以外の address を公開しないでください —— IPv6 の割り当ては厳密に管理されているため、機器の位置を調べることができる。僕自身が調べると県単位まで正確だ。
+勿論、ここで [予約 IP address](https://zh.wikipedia.org/zh-cn/%E4%BF%9D%E7%95%99IP%E5%9C%B0%E5%9D%80) と [IPv6 address 割り当て状況](http://comeround.cn/article/ipv6-address.html) の link を提供しておくので、自分で確認してほしい。[安全上の理由](http://hello.fe80.cn/pages/ipv6/i6.html) から、予約 IP address 以外の address を公開しないでください —— IPv6 の割り当ては厳密に管理されているため、機器の位置を調べることができる。僕自身が調べると中国の県級（日本の市区町村に相当）まで正確に分かる。
 
 下表は `ifconfig` と `ipconfig /all` command から引用：
 
@@ -221,13 +221,13 @@ Local domain はどうやって取得するのか？macOS と Windows は共に 
 
 纏めると、2 つの最も重要な検証、4 つの結果のうち 1 つだけが使用可能で、少し恥ずかしい。
 
-そして最終的な結果は明らかで、Mac mini が出す domain は `.local` を取り除いて Windows で使用し、Windows は逆に —— なんて極限の home switch？
+そして最終的な結果は明らかで、Mac mini が出す domain は `.local` を取り除いて Windows で使用し、Windows は逆に —— 何だこの極限の base trade は？
 
 ### Windows と macOS における local domain の違い
 
 Windows では、`hostname` command で得られる結果は機器名で、これは `設定 > システム` で確認・変更できる —— ここでは `Laptop` に変更した。
 
-Mac の版本を更新後、`hostname` は `Mac.lan` を返す。調査によると、以下の表がある：
+macOS を更新した後、`hostname` は `Mac.lan` を返す。調査によると、以下の表がある：
 
 |           Command            |        出力         |                            備考                            |
 | :--------------------------: | :-----------------: | :--------------------------------------------------------: |
@@ -522,7 +522,7 @@ iperf Done.
 ```mermaid
 graph TD
     P(Redmi K70)
-    T(iPad Pro 2021 11 inch)
+    T("iPad Pro 11-inch (M5)")
     L(拯救者 R7000P 2021)
     M4(Mac mini M4)
 

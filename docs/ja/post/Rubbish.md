@@ -20,7 +20,7 @@ id: HZKMCH
 |       [DevEco Studio]       |                 HarmonyOS app IDE                 |       [Unity]        |               Game engine                |
 |         [団結引擎]          |                   Unity 中国版                    |         [Qt]         |    C++ cross-platform 開発 framework     |
 |         [Electron]          |     Web 基盤の cross-platform 開発 framework      |       [Tauri]        | Web 基盤の cross-platform 開発 framework |
-|           [React]           |            Web 開発 JavaScript library            |       [Cocos]        |             国産 game engine             |
+|           [React]           |            Web 開発 JavaScript library            |       [Cocos]        |            中国産 game engine            |
 |       [Unreal Engine]       |                    Game engine                    |        [.NET]        |    .NET cross-platform 開発 framework    |
 |          [七牛云]           |        Cloud 保存、cloud computing service        |      [Codeberg]      |          Code hosting platform           |
 |      [Stack Overflow]       |                 開発質問支援 site                 |      [Node.js]       |         JavaScript backend 技術          |
@@ -28,10 +28,10 @@ id: HZKMCH
 |        [微信小程序]         |                WeChat mini program                |      [Chromium]      |        Open source browser engine        |
 | [Firefox Developer Edition] |             Firefox browser 開発者版              |       [NervJS]       |  JD.com の React 風 web 開発 framework   |
 |           [Taro]            | React/Vue/Nerv などに対応した mini program 開発用 |      [Reqable]       |         Postman 風 API debug app         |
-|           [Gitee]           |   諧謔的な国産 GitHub 風 code hosting platform    |      [Flutter]       |  Dart cross-platform app 開発 framework  |
+|           [Gitee]           |  諧謔的な中国産 GitHub 風 code hosting platform   |      [Flutter]       |  Dart cross-platform app 開発 framework  |
 |            [npm]            |        Node package manager、依存関係管理         |      [Firebase]      |      Google の一括 backend service       |
 |          [Gradle]           |        Java/Kotlin/Android 向け build tool        |      [CODEPEN]       |     Web frontend code 設計共有 site      |
-|          [eclipse]          |          もうあまり使われなくなった IDE           |                      |                                          |
+|          [eclipse]          |         もうあまり使い勝手の良くない IDE          |                      |                                          |
 
 [GitLab]: https://about.gitlab.com/
 [JetBrains 全家桶]: https://www.jetbrains.com/ides/

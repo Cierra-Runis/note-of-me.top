@@ -13,19 +13,19 @@ id: EBGSQV
 
 ## 機器一覧
 
-|        機器        |             型番              |                                                    簡単な備考                                                     |
-| :----------------: | :---------------------------: | :---------------------------------------------------------------------------------------------------------------: |
-|        携帯        |          [Redmi K70]          |                                              USB-C×1；Bluetooth 5.4                                               |
-|        携帯        |      [iPhone 16 Pro Max]      |                                          USB-C 10 Gb/s×1；Bluetooth 5.3                                           |
-|     ~~Tablet~~     | ~~[iPad Pro 11-inch (3rd)]~~  |                                 ~~Thunderbolt 4×1（DP 1.4 対応）；Bluetooth 5.0~~                                 |
-|       Tablet       |    [iPad Pro 11-inch (M5)]    |                                    Thunderbolt 4×1（DP 1.4 対応）；Bluetooth 6                                    |
-|      ~~Mac~~       |       ~~[Mac mini M2]~~       |                      ~~Thunderbolt 4×2（DP 1.4 対応）；USB-A×2；HDMI 2.0×1；Bluetooth 5.3~~                       |
-|        Mac         |         [Mac mini M4]         |               正面 USB-C 10 Gb/s×2；背面 Thunderbolt 4×3（DP 1.4 対応）；HDMI 2.1×1；Bluetooth 5.3                |
-|      Note PC       |  [Lenovo Legion R7000P 2021]  |       HDMI 2.1×1；USB-C 10 Gb/s×2（DP 1.4 対応、うち 1 つは PD 100 W 対応）；USB-A 5 Gb/s×4；Bluetooth 5.1        |
-| Bluetooth earphone |       [AirPods Pro II]        |                                              USB-C×1；Bluetooth 5.3                                               |
-|      Display       |    泰坦军団 P2SA2V 4K@144     |   DP 1.4×1、HDMI 2.1×2（何れも DSC 対応）；USB-C×1（DP 1.2、PD 65 W 対応）、USB-B×1、USB-A 5 Gb/s×2（upstream）   |
-|      Keyboard      | 狼蛛 custom flagship F99 系列 | USB-C×1、polling rate 1000 Hz；Bluetooth 5.0、polling rate 125 Hz；2.4G 無線、polling rate 1000 Hz；電池 8000 mAh |
-|       Mouse        |      Logicool G502 HERO       |                                  Button macro programming；dual mode 高速 scroll                                  |
+|        機器        |             型番              |                                                             簡単な備考                                                              |
+| :----------------: | :---------------------------: | :---------------------------------------------------------------------------------------------------------------------------------: |
+|        携帯        |          [Redmi K70]          |                                                       USB-C×1；Bluetooth 5.4                                                        |
+|        携帯        |      [iPhone 16 Pro Max]      |                                                   USB-C 10 Gb/s×1；Bluetooth 5.3                                                    |
+|     ~~Tablet~~     | ~~[iPad Pro 11-inch (3rd)]~~  |                                          ~~Thunderbolt 4×1（DP 1.4 対応）；Bluetooth 5.0~~                                          |
+|       Tablet       |    [iPad Pro 11-inch (M5)]    |                                             Thunderbolt 4×1（DP 1.4 対応）；Bluetooth 6                                             |
+|      ~~Mac~~       |       ~~[Mac mini M2]~~       |                               ~~Thunderbolt 4×2（DP 1.4 対応）；USB-A×2；HDMI 2.0×1；Bluetooth 5.3~~                                |
+|        Mac         |         [Mac mini M4]         |                        正面 USB-C 10 Gb/s×2；背面 Thunderbolt 4×3（DP 1.4 対応）；HDMI 2.1×1；Bluetooth 5.3                         |
+|      Note PC       |  [Lenovo Legion R7000P 2021]  |                HDMI 2.1×1；USB-C 10 Gb/s×2（DP 1.4 対応、うち 1 つは PD 100 W 対応）；USB-A 5 Gb/s×4；Bluetooth 5.1                 |
+| Bluetooth earphone |       [AirPods Pro II]        |                                                       USB-C×1；Bluetooth 5.3                                                        |
+|      Display       |    泰坦军団 P2SA2V 4K@144     | DP 1.4×1、HDMI 2.1×2（何れも DSC 対応）；USB-C×1（DP 1.2、PD 65 W 対応）、USB-B×1（何れか一方が USB-A の upstream）、USB-A 5 Gb/s×2 |
+|      Keyboard      | 狼蛛 custom flagship F99 系列 |          USB-C×1、polling rate 1000 Hz；Bluetooth 5.0、polling rate 125 Hz；2.4G 無線、polling rate 1000 Hz；電池 8000 mAh          |
+|       Mouse        |      Logicool G502 HERO       |                                           Button macro programming；dual mode 高速 scroll                                           |
 
 [Redmi K70]: https://www.mi.com/redmi-k70/specs
 [iPhone 16 Pro Max]: https://support.apple.com/zh-cn/121032
@@ -148,11 +148,11 @@ Windows の拡張性は macOS よりもずっと高いです。[Wallpaper Engine
 
 ### Dock
 
-macOS には dock があり、Windows には taskbar がありますが、全ての program を「taskbar に固定」したくありません。幸いなことに [LightFrame](https://lightframe.vertillusion.xyz) という software があり、その中に Minecraft の持ち物欄風 dock という component があります。これは本当に素晴らしい発想なので、ガンガン使っています —— でも欠点もあります：作者が open source にしておらず、年齢が若い（？）ため、code がぐちゃぐちゃな可能性が高い；最前面設定がよく無効になる問題がある、複数 display に対応していない問題がある（外付け display に drag すると、その後 note PC だけで使うときに見えなくなる）、[DPI](https://en.wikipedia.org/wiki/Dots_per_inch) の変化に対応していない問題がある —— display 間で drag しても大きさが変わらない。
+macOS には dock があり、Windows には taskbar がありますが、全ての program を「taskbar に固定」したくありません。幸いなことに [LightFrame](https://lightframe.vertillusion.xyz) という software があり、その中に Minecraft の持ち物欄風 dock という component があります。これは本当に素晴らしい発想なので、ガンガン使っています —— でも欠点もあります：作者が open source にしておらず、年齢が若い（？）ため、code がぐちゃぐちゃな可能性が高い；最背面設定がよく無効になる問題がある、複数 display に対応していない問題がある（外付け display に drag すると、その後 note PC だけで使うときに見えなくなる）、[DPI](https://en.wikipedia.org/wiki/Dots_per_inch) の変化に対応していない問題がある —— display 間で drag しても大きさが変わらない。
 
 最大の問題は、macOS でも使いたいのですが、全く対応していないことです。
 
-個人的には Flutter で headless application —— GUI がなくても裏で実行できる app —— と multi view —— 0 個又は複数の window に対応 —— を実装した後、自分で作りたいと思っています。
+個人的には Flutter で headless application —— GUI がなくても裏で実行できる app —— と multi view —— 0 個又は 1 個以上の window に対応 —— が実現したら、自分で作りたいと思っています。
 
 ### Mouse macro
 
@@ -161,7 +161,7 @@ Logicool mouse は button macro programming に対応しており、つまり ke
 |      App       | 設定                                                                                                                                      |
 | :------------: | ----------------------------------------------------------------------------------------------------------------------------------------- |
 | Microsoft Edge | Wheel 左右傾倒で `タブを戻る` と `タブを進む`、つまり browser 履歴の移動；親指 button 上下で `タブを再開` と `タブを閉じる`               |
-|   Minecraft    | G Shift key で連続攻撃、mob 罠での AFK に便利                                                                                             |
+|   Minecraft    | G Shift key で一定間隔の攻撃、mob 罠での AFK に便利                                                                                       |
 |    VS Code     | G Shift key を F5 に割り当て、debug に便利；親指 button 上下で `前の位置へジャンプ` と `次の位置へジャンプ`、つまり cursor 位置履歴の移動 |
 
 遊び方は沢山あって、とても役立ちます。
@@ -182,7 +182,7 @@ Quick launcher を呼び出す shortcut key は何を使うか？Windows では 
 
 そうそう、[Everything](https://www.voidtools.com/support/everything) について話しましょう。これは Windows 上の非常に強力な全体検索 software で、瞬時に結果を検索でき、正規表現にも対応しています。
 
-最新版本 `1.5a (1.5.0.1366a)` では dark mode にも対応し、純粋に鑑賞作品です！
+最新版 `1.5a (1.5.0.1366a)` では dark mode にも対応し、純粋に鑑賞作品です！
 
 ### より良い Windows 11
 
@@ -190,7 +190,7 @@ Quick launcher を呼び出す shortcut key は何を使うか？Windows では 
 
 - Win 10 と Win 11 の taskbar を自由に切り替え、tab 結合、機能表示などを設定可能。
 - Win 10 の右 click menu と file explorer の command bar を復元。
-- Start menu の版本切り替え、推奨を無効化、全ての app page を自動的に開く。
+- Start menu の version 切り替え、推奨を無効化、「すべてのアプリ」の page を自動的に開く。
 - App switcher を調整、Win 11、Win 10、Win NT などの様式を選択可能。
 
 😤 Microsoft、開発者がどうやって仕事をするか、よく見て学びなさい 😤

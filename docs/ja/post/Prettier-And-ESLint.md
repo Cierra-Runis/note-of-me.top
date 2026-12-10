@@ -15,7 +15,7 @@ Code 品質を向上させるための tool を設定する過程で、僕は im
 
 [prettier-plugin-tailwindcss](https://github.com/tailwindlabs/prettier-plugin-tailwindcss) や [prettier-plugin-sort-imports](https://github.com/trivago/prettier-plugin-sort-imports) のような Prettier plugin で対応できるが、僕はそれらを「最善の方法」とは考えていない。
 
-この [GitHub Issue](https://github.com/prettier/prettier/issues/2460) とこの [Reddit の投稿](https://www.reddit.com/r/typescript/comments/15lr8p1/sorting_imports_eslint_vs_prettier) で議論されているように、並べ替えは副作用を引き起こす可能性がある。従って、並べ替えは ESLint で処理する方が適している。
+この [GitHub Issue](https://github.com/prettier/prettier/issues/2460) とこの [Reddit の投稿](https://www.reddit.com/r/typescript/comments/15lr8p1/sorting_imports_eslint_vs_prettier) で議論されているように、並べ替えは副作用を伴う。従って、並べ替えは ESLint で処理する方が適している。
 
 更に、Prettier は誤った順序について警告してくれないが、ESLint は警告してくれる。これこそが **linter** が本来すべきことだからだ。
 

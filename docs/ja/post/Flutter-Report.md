@@ -63,7 +63,7 @@ export 'package:dart_date/dart_date.dart' hide Interval; // 日付ツール
 export 'package:flutter_quill/flutter_quill.dart' hide Text; // リッチテキスト
 ```
 
-## 版本番号 build の問題
+## Version 番号 build の問題
 
 Flutter は `android/app/build.gradle` を使用して APK を package 化しており、それは `flutter.gradle` を導入し `flutter.groovy` を参照している。
 
@@ -81,7 +81,7 @@ if (shouldSplitPerAbi()) {
 }
 ```
 
-僕達は Flutter が `'split-per-abi'` の [flag](https://oclif.io/blog/2019/02/20/cli-flags-explained) を使用しているかを判断し、使用している場合は `ABI_VERSION` で版本を選択して `* 1000` してから build 番号を足すことを知っている。公式の説明は [こちらの link](https://developer.android.com/studio/build/configure-apk-splits) を参照。
+僕達は Flutter が `'split-per-abi'` の [flag](https://oclif.io/blog/2019/02/20/cli-flags-explained) を使用しているかを判断し、使用している場合は `ABI_VERSION` で version を選択して `* 1000` してから build 番号を足すことを知っている。公式の説明は [こちらの link](https://developer.android.com/studio/build/configure-apk-splits) を参照。
 
 僕達は `ABI_VERSION map` を以下のように修正するだけでよい：
 
@@ -94,18 +94,18 @@ private static final Map ABI_VERSION = [
 ]
 ```
 
-**_注意：Flutter の版本を更新した場合は、この `flutter.groovy` file を再度修正する必要がある_**
+**_注意：Flutter の version を更新した場合は、この `flutter.groovy` file を再度修正する必要がある_**
 
 ## Vivo 系携帯で Flutter program を debug できない
 
 Vivo 系の携帯が Origin3 に更新した後、Flutter app の debug が起動 page で止まり、error も一切表示されないことが分かった。詳細は [GitHub Issue](https://github.com/flutter/flutter/issues/117019) を参照。[こちらの link](https://blog.csdn.net/qq910689331/article/details/128790897) から簡略化した。
 
-答えは Vivo が不具合を起こして log まで隠してしまったため、僕達は `IMEI 1` code を Vivo 公式に提供して認証を受ける必要がある
+答えは、Vivo が頭のおかしいことに log まで隠しているからで、僕達は `IMEI 1` code を Vivo 公式に提供して許可を貰う必要がある
 
 1. Dial pad で `*#06#` を入力し、`IMEI 1` の値を copy する
 2. 企業 QQ 番号 3002261823 を追加するか、[公式 site](https://dev.vivo.com.cn/connectus/customerService) を通じて連絡する
-3. 関連する問題と情報を提出し、自分の携帯の one click 認証を要求する
-4. 認証成功を待ってから dial pad で `*#*#112#*#*` を入力し、`右上のボタン > その他 > ワンクリック認証` で完了
+3. 関連する問題と情報を提出し、自分の携帯の一括許可（一键授权）を要求する
+4. 許可が下りるのを待ってから dial pad で `*#*#112#*#*` を入力し、`右上角按钮 > 更多 > 一键授权`（右上の button > その他 > 一括許可）で完了
 
 ## `AlertDialog` の `content` に `ListView` を渡すと debug mode で error が出る
 
@@ -115,7 +115,7 @@ Vivo 系の携帯が Origin3 に更新した後、Flutter app の debug が起�
 AlertDialog(
   title: (...),
   content: SizedBox(
-    width: double.minPositive, // 選択可能な double.maxFinite だが double.minPositive を推奨,
+    width: double.minPositive, // double.maxFinite でも可だが double.minPositive を推奨,
     child: ListView(
       shrinkWrap: true,
       children: (...),
