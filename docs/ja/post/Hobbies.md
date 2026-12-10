@@ -11,52 +11,52 @@ id: FDPJMN
 
 ## 音楽
 
-ミュージックリストは僕の [bilibili ミュージックコレクション](https://space.bilibili.com/174892451/favlist?fid=305067251) を見てくださいね。
+曲の一覧は僕の [bilibili 音楽集](https://space.bilibili.com/174892451/favlist?fid=305067251) を見てくださいね。
 
-## ゲーム
+## Game
 
-主にカテゴリー別で、以下に一部を挙げます。その他のゲームは [僕の Steam ライブラリ](https://steamcommunity.com/profiles/76561199185279596/games?tab=all)（フレンド申請歓迎にゃん、フレンドコード「1225013868」）を見てくださいね。
+主に分類別で、以下に一部を挙げます。その他の game は [僕の Steam library](https://steamcommunity.com/profiles/76561199185279596/games?tab=all)（友達申請歓迎にゃん、friend code「1225013868」）を見てくださいね。
 
-::: details ここをクリックしてゲームリストを表示
+::: details ここを click して game 一覧を表示
 
-|            カテゴリー            |              名前               | プラットフォーム |
-| :------------------------------: | :-----------------------------: | :--------------: |
-|              音ゲー              |            [Arcaea]             |       iPad       |
-|                                  |            [AstroDX]            |       iPad       |
-|                                  |            [Cytoid]             |       iPad       |
-|                                  |           [Cytus II]            |       iPad       |
-|                                  |             [D4DJ]              |       iPad       |
-|                                  |            [Dynamix]            |       iPad       |
-|                                  |           [GROOVE 2]            |       iPad       |
-|                                  |         [Hexa Hysteria]         |       iPad       |
-|                                  |             [KALPA]             |       iPad       |
-|                                  |            [Lanota]             |       iPad       |
-|                                  |           [MUSE DASH]           |       iPad       |
-|                                  |            [maimai]             |    アーケード    |
-|                                  |           [Malody V]            |       iPad       |
-|                                  |            [Milthm]             |       iPad       |
-|                                  |            [Orzmic]             |       iPad       |
-|                                  |           [OverRapid]           |       iPad       |
-|                                  |       [Paradigm: Reboot]        |       iPad       |
-|                                  |            [Phigros]            |       iPad       |
-|                                  |             [Phira]             |       iPad       |
-|                                  |           [プロセカ]            |       iPad       |
-|                                  |             [RAVON]             |       iPad       |
-|                                  |            [RYCEAM]             |       iPad       |
-|                                  |            [Rizline]            |       iPad       |
-|                                  |            [Rotaeno]            |       iPad       |
-|                                  |            [TAKUMI³]            |       iPad       |
-|                                  |             [osu!]              |  Windows、iPad   |
-|                                  |           [osu!droid]           |     Android      |
-|                                  |           [polytone]            |       iPad       |
-|                                  |            [舞立方]             |    アーケード    |
-| Interactive Fiction/Visual Novel |     [Minecraft Story Mode]      |     Windows      |
-|                                  | [コルヌ・コピア 不思議の住む街] |     Windows      |
-|                                  |          [完美的一天]           |     Windows      |
-|                                  |          [STEINS;GATE]          |     Windows      |
-|                                  |             [OMORI]             |     Windows      |
-|                                  |         [Stellar Code]          |     Windows      |
-|              その他              |    [Minecraft Java Edition]     |     Windows      |
+|               分類               |              名前               |   Platform    |
+| :------------------------------: | :-----------------------------: | :-----------: |
+|            音楽 game             |            [Arcaea]             |     iPad      |
+|                                  |            [AstroDX]            |     iPad      |
+|                                  |            [Cytoid]             |     iPad      |
+|                                  |           [Cytus II]            |     iPad      |
+|                                  |             [D4DJ]              |     iPad      |
+|                                  |            [Dynamix]            |     iPad      |
+|                                  |           [GROOVE 2]            |     iPad      |
+|                                  |         [Hexa Hysteria]         |     iPad      |
+|                                  |             [KALPA]             |     iPad      |
+|                                  |            [Lanota]             |     iPad      |
+|                                  |           [MUSE DASH]           |     iPad      |
+|                                  |            [maimai]             |    Arcade     |
+|                                  |           [Malody V]            |     iPad      |
+|                                  |            [Milthm]             |     iPad      |
+|                                  |            [Orzmic]             |     iPad      |
+|                                  |           [OverRapid]           |     iPad      |
+|                                  |       [Paradigm: Reboot]        |     iPad      |
+|                                  |            [Phigros]            |     iPad      |
+|                                  |             [Phira]             |     iPad      |
+|                                  |           [プロセカ]            |     iPad      |
+|                                  |             [RAVON]             |     iPad      |
+|                                  |            [RYCEAM]             |     iPad      |
+|                                  |            [Rizline]            |     iPad      |
+|                                  |            [Rotaeno]            |     iPad      |
+|                                  |            [TAKUMI³]            |     iPad      |
+|                                  |             [osu!]              | Windows、iPad |
+|                                  |           [osu!droid]           |    Android    |
+|                                  |           [polytone]            |     iPad      |
+|                                  |            [舞立方]             |    Arcade     |
+| Interactive Fiction/Visual Novel |     [Minecraft Story Mode]      |    Windows    |
+|                                  | [コルヌ・コピア 不思議の住む街] |    Windows    |
+|                                  |          [完美的一天]           |    Windows    |
+|                                  |          [STEINS;GATE]          |    Windows    |
+|                                  |             [OMORI]             |    Windows    |
+|                                  |         [Stellar Code]          |    Windows    |
+|              その他              |    [Minecraft Java Edition]     |    Windows    |
 
 :::
 
@@ -97,19 +97,19 @@ id: FDPJMN
 [Stellar Code]: https://store.steampowered.com/app/3411510
 [Minecraft Java Edition]: https://minecraft.wiki/w/Story_Mode:Wiki
 
-僕がすぐに思い出せるゲームはこの三つのカテゴリーくらいなので、まずは音ゲーを紹介しますね。
+僕が直ぐに思い出せる game はこの三つの分類くらいなので、先ずは音楽 game を紹介しますね。
 
-### 音ゲー
+### 音楽 game
 
-最初にプレイした音ゲーは多分 [Rhythm Master](https://da.qq.com/) だったと思います。その後 [Piano Tiles 2](https://play.google.com/store/apps/details?id=com.kooapps.pianotiles2gp) もプレイしましたが、これらはまだエンターテインメント向けで、比較的一般的なゲームでした。
+最初に遊んだ音楽 game は多分 [Rhythm Master](https://da.qq.com/) だったと思います。その後 [Piano Tiles 2](https://play.google.com/store/apps/details?id=com.kooapps.pianotiles2gp) も遊びましたが、これらはまだ娯楽向けで、比較的一般的な game でした。
 
-## テクノロジー
+## 技術
 
 ## Programming
 
 ![Most Used Languages](https://github-stats-extended-cierra-runis.vercel.app/api/top-langs/?username=Cierra-Runis&show_icons=true&title_color=ad80ff&icon_color=ff8000&text_color=9f9f9f&bg_color=22272E00&layout=compact&langs_count=10&border_radius=16&size_weight=1&count_weight=0&hide=cmake,c%2B%2B&exclude_repo=github-readme-stats,LiteLoaderQQNT,qweather_icons)
 
-## フォント・言語・組版・Unicode
+## Font・言語・組版・Unicode
 
 ## 学問
 

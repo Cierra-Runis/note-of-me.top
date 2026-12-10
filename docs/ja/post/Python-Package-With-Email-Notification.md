@@ -5,35 +5,35 @@ id: WKYXGD
 
 # Python パッケージとメール通知
 
-## きっかけ
+## 切っ掛け
 
-Python でリスナーを書く際、よくメール通知を使ってリスナーの変化を知らせていたんだけど、最初は簡単な一言の通知で済ませていた。でも後になって、これも以前受け取ったメールみたいに見栄え良くできるんじゃないかと思い、プレーンテキストではなく HTML 形式のメールを送信してみることにした。色々と試行錯誤した結果、最終的に Python パッケージ [listener_email](https://github.com/Cierra-Runis/listener_email) を作り上げた。
+Python で listener を書く際、よく mail 通知を使って listener の変化を知らせていたんだけど、最初は簡単な一言の通知で済ませていた。でも後になって、これも以前受け取った mail みたいに見栄え良くできるんじゃないかと思い、平文ではなく HTML 形式の mail を送信してみることにした。色々と試行錯誤した結果、最終的に Python package [listener_email](https://github.com/Cierra-Runis/listener_email) を作り上げた。
 
 ## 問題
 
-Apple のショッピング詳細メールを参考にした：
+Apple の購入詳細 mail を参考にした：
 
 ![Email](./image/email.png)
 
-ところが、修正していく過程で各プラットフォームでの表示結果がバラバラであることが分かった。その中で：
+ところが、修正していく過程で各 platform での表示結果がバラバラであることが分かった。その中で：
 
-- QQ メール Web 版が最もサポートが良く、`<table>{:html}`、`<tbody>{:html}`、`<tr>{:html}`、`<td>{:html}` などのタグを使わず、普通の `<div>{:html}` と CSS の `display: flex` プロパティでレイアウトできる。他のメールクライアントは無理。また、`raw.githubusercontent.com` ドメイン下の画像ではなく、`github.com` ドメイン下の画像が使える。これも他のメールクライアントでは無理。唯一の欠点はダークモードがないこと
-- iPad 版 Gmail は `<table>{:html}`、`<tr>{:html}`、`<td>{:html}` などのタグでしかレイアウトできず、`<tbody>{:html}` タグを使うと Gmail がその中身を取り出してしまい、レイアウトが崩れる。また、カスタムフォントにも非対応
-- Web 版 Gmail も同様で、さらに背景が強制的に白色表示され、ダークモードを有効にしても変わらない
-- iPad 標準の `メール` App も同様。さらに `設定 > メール > プライバシー保護` の `"メール"のアクティビティを保護` がオフになっておらず、下の `すべてのリモートコンテンツをブロック` もオフになっていない場合、デフォルトで画像が表示されない
-- QQ モバイル版の `QQ メール通知` 内のメールはカスタムフォントに非対応。`QQ サイドバー設定 > 一般 > モード選択` で `体験モード` を選択すると、背景が強制的に白色表示される。逆に `普通モード` を選択すると、夜間モードで背景が黒色表示される
-- WeChat モバイル版の `QQ メール通知` 内のメールが最悪。メールアドレスを自動的にリンクとして認識せず、カスタムフォントにも非対応。リンクの色が一律青色に変更され、ページ全体でダークモード対応が全くされていない。上の `送信者` のスタイルもダサすぎる。「小而美」と鑑定
+- QQ mail web 版が最も対応が良く、`<table>{:html}`、`<tbody>{:html}`、`<tr>{:html}`、`<td>{:html}` などの tag を使わず、普通の `<div>{:html}` と CSS の `display: flex` 属性で layout できる。他の mail client は無理。また、`raw.githubusercontent.com` domain 下の画像ではなく、`github.com` domain 下の画像が使える。これも他の mail client では無理。唯一の欠点は dark mode がないこと
+- iPad 版 Gmail は `<table>{:html}`、`<tr>{:html}`、`<td>{:html}` などの tag でしか layout できず、`<tbody>{:html}` tag を使うと Gmail がその中身を取り出してしまい、layout が崩れる。また、独自 font にも非対応
+- Web 版 Gmail も同様で、更に背景が強制的に白色表示され、dark mode を有効にしても変わらない
+- iPad 標準の `メール` app も同様。更に `設定 > メール > プライバシー保護` の `"メール"のアクティビティを保護` が off になっておらず、下の `すべてのリモートコンテンツをブロック` も off になっていない場合、既定で画像が表示されない
+- QQ mobile 版の `QQ メール通知` 内の mail は独自 font に非対応。`QQ サイドバー設定 > 一般 > モード選択` で `体験モード` を選択すると、背景が強制的に白色表示される。逆に `普通モード` を選択すると、夜間 mode で背景が黒色表示される
+- WeChat mobile 版の `QQ メール通知` 内の mail が最悪。Mail address を自動的に link として認識せず、独自 font にも非対応。Link の色が一律青色に変更され、page 全体で dark mode 対応が全くされていない。上の `送信者` の見た目もダサすぎる。「小而美」と鑑定
 
 > [!TIP] 2025-01-05 21:44:39 補足
 >
 > 最新の iPadOS 18.2 では、`設定 > メール > リモートイメージを読み込む` を有効にするだけでよい
 
-以上の情報をまとめるまで長い時間を要し、最終的にやっと満足のいく HTML を書き上げた。これをパッケージにして使いやすくしようと思い、パッケージ作成の旅が始まった。
+以上の情報を纏めるまで長い時間を要し、最終的にやっと満足のいく HTML を書き上げた。これを package にして使いやすくしようと思い、package 作成の旅が始まった。
 
-## Python パッケージ
+## Python package
 
-結論から言うと、国内のリソースが少なすぎた。とりあえずパッケージ [listener_email](https://github.com/Cierra-Runis/listener_email) をアップロードして使うことにした。
+結論から言うと、国内の資料が少なすぎた。取り敢えず package [listener_email](https://github.com/Cierra-Runis/listener_email) を upload して使うことにした。
 
-でも、一般的にパッケージって `import listener_email{:py}` してから `listener_email.sent_email(){:py}` で関数を使うものだと思うんだけど、`from listener_email import sent_email, ListenerEmail{:py}` してから `sent_email(){:py}` で関数を使うのとは違うのかな……
+でも、一般的に package って `import listener_email{:py}` してから `listener_email.sent_email(){:py}` で関数を使うものだと思うんだけど、`from listener_email import sent_email, ListenerEmail{:py}` してから `sent_email(){:py}` で関数を使うのとは違うのかな……
 
-よく分からない。とりあえずこれで手を打った ——
+よく分からない。取り敢えずこれで手を打った ——
