@@ -10,6 +10,7 @@ export default withSidebar({
     nav: [
       { text: 'ポスト', link: '/ja/post/Nuxt-And-VueJs-Report' },
       { text: '仕様', link: '/ja/spec/' },
+      { text: '書籍', link: '/ja/books' },
       { text: 'Minecraft', link: '/ja/Minecraft' },
       { text: 'アプリ', link: 'https://app.note-of-me.top' },
     ],
@@ -73,6 +74,17 @@ export default withSidebar({
     documentRootPath: '/docs/ja',
     sortMenusByFrontmatterOrder: true,
     scanStartPath: '/spec',
+    followSymlinks: true,
+  },
+  {
+    basePath: '/ja/books/',
+    resolvePath: '/ja/books',
+    useTitleFromFileHeading: true,
+    includeRootIndexFile: true,
+    useFolderTitleFromIndexFile: true,
+    documentRootPath: '/docs/ja',
+    sortMenusByFrontmatterOrder: true,
+    scanStartPath: '/books',
     followSymlinks: true,
   },
   {

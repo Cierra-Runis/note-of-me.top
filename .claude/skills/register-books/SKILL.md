@@ -1,14 +1,16 @@
 ---
 name: register-books
-description: Register newly bought books (given as ISBNs, often with C-CODEs) into the book tables in docs/zh-CN/books/index.md. Use when the user pastes a list of ISBNs or says something like 「登记/登录一下」 or 「新买了这些书」.
+description: Register newly bought books (given as ISBNs, often with C-CODEs) into the book tables in docs/zh-CN/books/index.md (Chinese books) and docs/ja/books/index.md (Japanese books). Use when the user pastes a list of ISBNs or says something like 「登记/登录一下」 or 「新买了这些书」.
 ---
 
-# Register books in docs/zh-CN/books/index.md
+# Register books
 
-The file has two tables:
+Each table lives in the page of its own language:
 
-- Chinese books (978-7): columns 书名 / 官方 / 编著 / 分类 / ISBN-13.
-- Japanese books (978-4): columns 書名 / [公式] / [C-CODE] / 内容 / ISBN-13, followed by `{lang=ja}`.
+- Chinese books (978-7), in `docs/zh-CN/books/index.md`: columns 书名 / 官方 / 编著 / 分类 / ISBN-13.
+- Japanese books (978-4), in `docs/ja/books/index.md`: columns 書名 / [公式] / [C-CODE] / 内容 / ISBN-13, followed by `{lang=ja}`.
+
+The zh-CN, en and ja pages pull in the tables they don't own with `<!-- @include: …#table -->`, so add a book only once, in the file above. Keep everything that belongs to a table (rows, link definitions, footnotes) between its `<!-- #region table -->` and `<!-- #endregion table -->` comments, or it won't show up in the other languages.
 
 ISBNs use reference-style links (`[978-…]`), and the link definitions go below the table they belong to.
 
@@ -50,7 +52,7 @@ Test each link with curl to see whether `www` and any trailing `/` can be droppe
 ## 4. Fill in the table
 
 - Title: separate the main title and the subtitle with a full-width space 「　」, and put half-width spaces around numbers (`準 1 級`, `2026 年版`).
-- C-CODE: copy what the user gave. Its 3rd and 4th digits are the content code, which decides the 内容 column. Look the code up, never guess: use the table below, which comes from the Wikipedia page that the file's `[C-CODE]` link points to. If existing rows already use a label for that code, reuse it. Otherwise, when the official name covers several fields, pick the one field that fits the book as the label.
+- C-CODE: copy what the user gave. Its 3rd and 4th digits are the content code, which decides the 内容 column. Look the code up, never guess: use the table below, which comes from the Wikipedia page that the `[C-CODE]` link in `docs/ja/books/index.md` points to. If existing rows already use a label for that code, reuse it. Otherwise, when the official name covers several fields, pick the one field that fits the book as the label.
 
   | Code | Content | Code | Content | Code | Content |
   | --- | --- | --- | --- | --- | --- |
