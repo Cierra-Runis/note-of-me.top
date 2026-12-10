@@ -8,7 +8,7 @@ export default withSidebar({
 
   themeConfig: {
     nav: [
-      { text: 'ポスト', link: '/ja/post/Nuxt-And-VueJs-Report' },
+      { text: 'ポスト', link: '/ja/post/Tailscale-And-Self-Hosting' },
       { text: '仕様', link: '/ja/spec/' },
       { text: '書籍', link: '/ja/books' },
       { text: 'Minecraft', link: '/ja/Minecraft' },

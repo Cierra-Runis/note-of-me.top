@@ -85,7 +85,7 @@ export default withSidebar({
   themeConfig: {
     // https://vitepress.dev/reference/default-theme-config
     nav: [
-      { text: '文章', link: '/post/Nuxt-And-VueJs-Report' },
+      { text: '文章', link: '/post/Tailscale-And-Self-Hosting' },
       { text: '规范', link: '/spec' },
       { text: '书籍', link: '/books' },
       { text: 'Minecraft', link: '/Minecraft' },
