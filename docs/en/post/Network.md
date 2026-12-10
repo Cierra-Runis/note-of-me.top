@@ -11,22 +11,26 @@ id: PFVARR
 
 ## 设备清单
 
-|      设备      |           型号           |         有线         |      Wi-Fi 世代       |                          简要备注                          |
-| :------------: | :----------------------: | :------------------: | :-------------------: | :--------------------------------------------------------: |
-|      手机      |       [Redmi K70]        |          -           | Wi-Fi 7[^1]、Wi-Fi 6E |                 MLO；MIMO 2×2；[同步双频]                  |
-|      平板      | [iPad Pro 2021 11 inch]  |          -           |       Wi-Fi 6E        |              2.4G、5G [同步双频]；MIMO 80 MHz              |
-|      Mac       |      [Mac mini M4]       |    RJ45 千兆网口     |       Wi-Fi 6E        |                             -                              |
-| ~~笔记本电脑~~ | ~~[拯救者 R7000P 2021]~~ |  ~~RJ45 千兆网口~~   |      ~~Wi-Fi 6~~      |                             -                              |
-|    台式电脑    |           DIY            |  单 RJ45 2.5 G 网口  |        Wi-Fi 7        |                             -                              |
-|      光猫      |        H3-2sLite         | 四 RJ45 千兆 LAN 口  |      不需要在意       |                             -                              |
-|  ~~主路由器~~  |   ~~[锐捷 RG-MA3063]~~   | ~~四 RJ45 千兆网口~~ |      ~~Wi-Fi 6~~      |     ~~最高 3000 Mb/s；MIMO 2×2；四网口任一作 WAN 口~~      |
-|    主路由器    |      [小米 AX3000T]      |   四 RJ45 千兆网口   |        Wi-Fi 6        | 最高 574 + 2402 ≈ 3000 Mb/s；MIMO 2×2；四网口任一作 WAN 口 |
-|    副路由器    |        [斐讯 K2]         |   五 RJ45 百兆网口   |        Wi-Fi 5        |           最高 1200 Mb/s；五网口其一固定 WAN 口            |
+|      设备      |             型号             |         有线         |      Wi-Fi 世代       |                          简要备注                          |
+| :------------: | :--------------------------: | :------------------: | :-------------------: | :--------------------------------------------------------: |
+|      手机      |         [Redmi K70]          |          -           | Wi-Fi 7[^1]、Wi-Fi 6E |                 MLO；MIMO 2×2；[同步双频]                  |
+|      手机      |     [iPhone 16 Pro Max]      |          -           |        Wi-Fi 7        |                          MIMO 2×2                          |
+|    ~~平板~~    | ~~[iPad Pro 11-inch (3rd)]~~ |        ~~-~~         |     ~~Wi-Fi 6E~~      |            ~~2.4G、5G [同步双频]；MIMO 80 MHz~~            |
+|      平板      |   [iPad Pro 11-inch (M5)]    |          -           |        Wi-Fi 7        |                          MIMO 2×2                          |
+|      Mac       |        [Mac mini M4]         |    RJ45 千兆网口     |       Wi-Fi 6E        |                             -                              |
+| ~~笔记本电脑~~ |   ~~[拯救者 R7000P 2021]~~   |  ~~RJ45 千兆网口~~   |      ~~Wi-Fi 6~~      |                             -                              |
+|    台式电脑    |             DIY              |  单 RJ45 2.5 G 网口  |        Wi-Fi 7        |                             -                              |
+|      光猫      |          H3-2sLite           | 四 RJ45 千兆 LAN 口  |      不需要在意       |                             -                              |
+|  ~~主路由器~~  |     ~~[锐捷 RG-MA3063]~~     | ~~四 RJ45 千兆网口~~ |      ~~Wi-Fi 6~~      |     ~~最高 3000 Mb/s；MIMO 2×2；四网口任一作 WAN 口~~      |
+|    主路由器    |        [小米 AX3000T]        |   四 RJ45 千兆网口   |        Wi-Fi 6        | 最高 574 + 2402 ≈ 3000 Mb/s；MIMO 2×2；四网口任一作 WAN 口 |
+|    副路由器    |          [斐讯 K2]           |   五 RJ45 百兆网口   |        Wi-Fi 5        |           最高 1200 Mb/s；五网口其一固定 WAN 口            |
 
 [^1]: Wi-Fi 7 相关功能需 OTA 升级后开放，具体时间需待有关监管部门批准后推送
 
 [Redmi K70]: https://www.mi.com/redmi-k70/specs
-[iPad Pro 2021 11 inch]: https://support.apple.com/zh-cn/111897
+[iPhone 16 Pro Max]: https://support.apple.com/zh-cn/121032
+[iPad Pro 11-inch (3rd)]: https://support.apple.com/zh-cn/111897
+[iPad Pro 11-inch (M5)]: https://support.apple.com/zh-cn/125406
 [Mac mini M4]: https://support.apple.com/zh-cn/121555
 [拯救者 R7000P 2021]: https://item.lenovo.com.cn/product/1013207.html
 [锐捷 RG-MA3063]: https://www.acwifi.net/21472.html
@@ -524,7 +528,7 @@ iperf Done.
 ```mermaid
 graph TD
     P(Redmi K70)
-    T(iPad Pro 2021 11 inch)
+    T("iPad Pro 11-inch (M5)")
     L(拯救者 R7000P 2021)
     M4(Mac mini M4)
 

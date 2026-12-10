@@ -16,6 +16,7 @@ id: EBGSQV
 |    设备    |             型号             |                                            简要备注                                             |
 | :--------: | :--------------------------: | :---------------------------------------------------------------------------------------------: |
 |    手机    |         [Redmi K70]          |                                       单 USB-C；蓝牙 5.4                                        |
+|    手机    |     [iPhone 16 Pro Max]      |                                   单 USB-C 10 Gb/s；蓝牙 5.3                                    |
 |  ~~平板~~  | ~~[iPad Pro 11-inch (3rd)]~~ |                                ~~单雷雳 4 可 DP 1.4；蓝牙 5.0~~                                 |
 |    平板    |   [iPad Pro 11-inch (M5)]    |                                   单雷雳 4 可 DP 1.4；蓝牙 6                                    |
 |  ~~Mac~~   |      ~~[Mac mini M2]~~       |                     ~~双雷雳 4 可 DP 1.4；双 USB-A；单 HDMI 2.0；蓝牙 5.3~~                     |
@@ -27,6 +28,7 @@ id: EBGSQV
 |    鼠标    |        罗技 G502 HERO        |                                   按键宏编程；双模式疾速滚轮                                    |
 
 [Redmi K70]: https://www.mi.com/redmi-k70/specs
+[iPhone 16 Pro Max]: https://support.apple.com/zh-cn/121032
 [iPad Pro 11-inch (3rd)]: https://support.apple.com/zh-cn/111897
 [iPad Pro 11-inch (M5)]: https://support.apple.com/zh-cn/125406
 [AirPods Pro II]: https://support.apple.com/zh-cn/111834
