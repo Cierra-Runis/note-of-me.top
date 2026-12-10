@@ -64,7 +64,7 @@ total 80440
 ...
 ```
 
-答案是去 `.zsh_rc` 里取消如下的注释，使 `LANG` 得以固定为 `en_US.UTF-8`：
+答案是去 `.zshrc` 里取消如下的注释，使 `LANG` 得以固定为 `en_US.UTF-8`：
 
 ```Bash
 # You may need to manually set your language environment

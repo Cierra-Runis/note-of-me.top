@@ -12,11 +12,11 @@ id: HZKMCH
 |            名称             |                 介绍                 |         名称         |            介绍             |
 | :-------------------------: | :----------------------------------: | :------------------: | :-------------------------: |
 |          [GitLab]           |             代码托管平台             |  [JetBrains 全家桶]  |          一堆 IDE           |
-|       [JetBairns AI]        |             AI 代码生成              | [Visual Studio Code] |   微软的轻量级代码编辑器    |
+|       [JetBrains AI]        |             AI 代码生成              | [Visual Studio Code] |   微软的轻量级代码编辑器    |
 |       [Visual Studio]       |         适用于大型项目的 IDE         |  [JetBrains Fleet]   |         AI 代码生成         |
 |      [GitHub Copilot]       |             AI 代码生成              |       [GitHub]       |    全球最大代码托管平台     |
 |            [Vue]            |             网页开发框架             |        [Vite]        |        一款构建工具         |
-|      [Android Studio]       |               安卓开发               |       [XCode]        |     Apple 生态下的 IDE      |
+|      [Android Studio]       |               安卓开发               |       [Xcode]        |     Apple 生态下的 IDE      |
 |       [DevEco Studio]       |          HarmonyOS 应用 IDE          |       [Unity]        |          游戏引擎           |
 |         [团结引擎]          |             Unity 中国版             |         [Qt]         |     C++ 跨平台开发框架      |
 |         [Electron]          |       基于网页的跨平台开发框架       |       [Tauri]        |  基于网页的跨平台开发框架   |
@@ -35,7 +35,7 @@ id: HZKMCH
 
 [GitLab]: https://about.gitlab.com/
 [JetBrains 全家桶]: https://www.jetbrains.com/ides/
-[JetBairns AI]: https://www.jetbrains.com/ai/
+[JetBrains AI]: https://www.jetbrains.com/ai/
 [Visual Studio Code]: https://code.visualstudio.com/
 [Visual Studio]: https://visualstudio.microsoft.com/
 [JetBrains Fleet]: https://www.jetbrains.com/fleet/
@@ -44,7 +44,7 @@ id: HZKMCH
 [Vue]: https://vuejs.org/
 [Vite]: https://vitejs.dev/
 [Android Studio]: https://developer.android.com/studio
-[XCode]: https://developer.apple.com/xcode/
+[Xcode]: https://developer.apple.com/xcode/
 [DevEco Studio]: https://developer.huawei.com/consumer/cn/deveco-studio/
 [Unity]: https://unity.com/
 [团结引擎]: https://unity.cn/tuanjie/tuanjieyinqing

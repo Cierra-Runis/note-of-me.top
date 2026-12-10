@@ -61,7 +61,7 @@ id: KLUKCR
 
 使用 [时间戳](https://en.m.wikipedia.org/wiki/Timestamp) 是不好的：
 
-1. 标准上其表示整秒数，精度低 —— ISO 8061 支持秒数带有小数
+1. 标准上其表示整秒数，精度低 —— ISO 8601 支持秒数带有小数
 2. 有些情况毫秒数 Millisecond 和微秒 Microsecond 也被运用，就我曾保存过的一张照片其文件名就是以毫秒数保存的
 3. 32 位系统下会引发 [2038 年问题](https://en.m.wikipedia.org/wiki/Year_2038_problem)
 4. 人类不可读
