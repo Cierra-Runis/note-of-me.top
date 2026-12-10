@@ -45,7 +45,9 @@ id: CWOATN
 
 [^1]: GB 是 [Initialism](https://simple.wikipedia.org/wiki/Initialism)，其他则是 [Acronym](https://simple.wikipedia.org/wiki/Acronym).
 
-### 我们的建议我们建议开发者、技术文档作者及系统设计者：
+### 我们的建议
+
+我们建议开发者、技术文档作者及系统设计者：
 
 - 遇到十进制值时，统一使用 **GeB**，避免 GB 歧义
 - 通过界面提示或文档解释 1 GeB = $10^9$ Bytes
