@@ -1,3 +1,14 @@
 allowBuilds:
   esbuild: true
   workerd: true
+
+# Patch vulnerable transitive dependencies (Dependabot alerts).
+# Each entry only replaces the vulnerable range, so it stops applying once upstream
+# requires a patched version and never downgrades it. Safe to delete at that point.
+overrides:
+  # vitepress-sidebar > glob: GHSA-c6wh-w8c3-cv3g, GHSA-qxr8-q827-836c
+  glob@<14.0.6: ^14.0.6
+  # vitepress-sidebar > glob > minimatch: GHSA-c859-jr93-m5j4, GHSA-g3hv-75wg-m249
+  minimatch@<11.0.8: ^11.0.8
+  # @lowmst/markdown-it-typst-math > cheerio > css-what: GHSA-4x64-245j-54h4
+  css-what@<8.1.0: ^8.1.0
