@@ -4,13 +4,13 @@
     "@lowmst/markdown-it-typst-math": "^1.1.0",
     "@nolebase/ui": "^2.21.1",
     "@nolebase/vitepress-plugin-enhanced-readabilities": "^2.21.1",
-    "@vueuse/core": "^15.0.0",
-    "@vueuse/shared": "^15.0.0",
+    "@vueuse/core": "^15.1.0",
+    "@vueuse/shared": "^15.1.0",
     "vitepress": "2.0.0-alpha.21",
     "vitepress-plugin-group-icons": "^1.8.2",
     "vitepress-sidebar": "^1.41.0",
-    "vue": "^3.5.46",
-    "wrangler": "^4.166.0"
+    "vue": "^3.5.47",
+    "wrangler": "^4.173.0"
   },
   "scripts": {
     "docs:dev": "vitepress dev docs",
@@ -18,5 +18,5 @@
     "docs:preview": "vitepress preview docs"
   },
   "type": "module",
-  "packageManager": "pnpm@12.26.0"
+  "packageManager": "pnpm@12.29.0"
 }
