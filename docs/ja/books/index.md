@@ -48,6 +48,10 @@ aside: false
 | 幼稚園 WARS 5 {data-corner=連}                                 |           集英社            |  C9979   |   漫画   |  978-4-08-883640-9  |
 | 幼稚園 WARS LUKE                                               |           集英社            |  C9979   |   漫画   |  978-4-08-884721-4  |
 | ちいさい友だち                                                 |           集英社            |  C9979   |   漫画   |  978-4-08-894177-6  |
+| おかえり水平線 1                                               |           集英社            |  C9979   |   漫画   |  978-4-08-884585-2  |
+| おかえり水平線 2                                               |           集英社            |  C9979   |   漫画   |  978-4-08-884767-2  |
+| おかえり水平線 3                                               |           集英社            |  C9979   |   漫画   |  978-4-08-885032-0  |
+| おかえり水平線 4 {data-corner=連}                              |           集英社            |  C9979   |   漫画   |  978-4-08-885260-7  |
 | 少女終末旅行 1                                                 |           新潮社            |  C9979   |   漫画   | [978-4-10-771781-8] |
 | 少女終末旅行 2                                                 |           新潮社            |  C9979   |   漫画   | [978-4-10-771830-3] |
 | 少女終末旅行 3                                                 |           新潮社            |  C9979   |   漫画   | [978-4-10-771874-7] |
@@ -80,8 +84,12 @@ aside: false
 | 異体字の世界　最新版　旧字・俗字・略字の漢字百科               |        河出書房新社         |  C0195   | 日本文字 | [978-4-309-41244-3] |
 | 漢和辞典的に申しますと。                                       |          文藝春秋           |  C0195   | 日本文字 | [978-4-16-630510-0] |
 | マインクラフト　はじまりの島 [^The-Island]                     |           竹書房            |  C8097   | 外国小説 | [978-4-8019-1534-3] |
+| マインクラフト　なぞの日記 [^The-Lost-Journals]                |           竹書房            |  C8097   | 外国小説 | [978-4-8019-2113-9] |
+| マインクラフト　ジ・エンドの詩 [^The-End]                      |           竹書房            |  C8097   | 外国小説 | [978-4-8019-2197-9] |
 | マインクラフト　つながりの山 [^The-Mountain]                   |           竹書房            |  C8097   | 外国小説 | [978-4-8019-2926-5] |
+| マインクラフト　3 つの試練 [^The-Haven-Trials]                 |           竹書房            |  C8097   | 外国小説 | [978-4-8019-3379-8] |
 | マインクラフト　ゾンビ使いあらわる！[^Zombies]                 |           竹書房            |  C8097   | 外国小説 | [978-4-8019-4749-8] |
+| マインクラフト　レッドストーンの城 [^Castle-Redstone]          |           竹書房            |  C8097   | 外国小説 | [978-4-8019-3914-1] |
 | マインクラフト　ゾンビ使いふたたび！[^Zombies-Return]          |           竹書房            |  C8097   | 外国小説 | [978-4-8019-4995-9] |
 | マインクラフト　さいはての村 [^The-Village]                    |           竹書房            |  C8097   | 外国小説 | [978-4-8019-4281-3] |
 | マインクラフト　よそ者ぼくとはずれ者のきみ [^The-Outsider]     |           竹書房            |  C8097   | 外国小説 | [978-4-8019-4559-3] |
@@ -153,8 +161,12 @@ aside: false
 [978-4-309-41244-3]: https://www.kawade.co.jp/np/isbn/9784309412443
 [978-4-16-630510-0]: https://books.bunshun.jp/ud/book/num/9784167908201
 [978-4-8019-1534-3]: https://takeshobo.co.jp/book/b10074517.html
+[978-4-8019-2113-9]: https://takeshobo.co.jp/book/b10074648.html
+[978-4-8019-2197-9]: https://takeshobo.co.jp/book/b10074649.html
 [978-4-8019-2926-5]: https://takeshobo.co.jp/book/b10074531.html
+[978-4-8019-3379-8]: https://takeshobo.co.jp/book/b10074453.html
 [978-4-8019-4749-8]: https://takeshobo.co.jp/book/b10146222.html
+[978-4-8019-3914-1]: https://takeshobo.co.jp/book/b10079691.html
 [978-4-8019-4995-9]: https://takeshobo.co.jp/book/b10167981.html
 [978-4-8019-4281-3]: https://takeshobo.co.jp/book/b10089503.html
 [978-4-8019-4559-3]: https://takeshobo.co.jp/book/b10134242.html
@@ -162,9 +174,17 @@ aside: false
 
 [^The-Island]: [Minecraft Novels No.01](https://minecraft.wiki/w/Minecraft:_The_Island)
 
+[^The-Lost-Journals]: [Minecraft Novels No.03](https://minecraft.wiki/w/Minecraft:_The_Lost_Journals)
+
+[^The-End]: [Minecraft Novels No.04](https://minecraft.wiki/w/Minecraft:_The_End)
+
 [^The-Mountain]: [Minecraft Novels No.07](https://minecraft.wiki/w/Minecraft:_The_Mountain)
 
+[^The-Haven-Trials]: [Minecraft Novels No.10](https://minecraft.wiki/w/Minecraft:_The_Haven_Trials)
+
 [^Zombies]: [Minecraft Novels No.12](https://minecraft.wiki/w/Minecraft:_Zombies!)
+
+[^Castle-Redstone]: [Minecraft Novels No.14](https://minecraft.wiki/w/Minecraft:_Castle_Redstone)
 
 [^Zombies-Return]: [Minecraft Novels No.15](https://minecraft.wiki/w/Minecraft:_Zombies_Return!)
 
