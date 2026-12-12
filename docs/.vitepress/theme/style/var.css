@@ -106,6 +106,7 @@ kbd {
   line-height: 1.4;
   color: var(--vp-c-brand-1);
   cursor: pointer;
+  user-select: none;
   transition:
     color var(--series-duration) ease,
     background-color var(--series-duration) ease,
@@ -181,7 +182,8 @@ kbd {
 
 /*
  * Folded rows lose every horizontal border. The head row also drops its
- * bottom border, so only the border below the group remains.
+ * bottom border when a row follows the group, so only that row's top border
+ * remains; a group that ends the table keeps the head's.
  */
 .vp-doc tr.vp-series-folded {
   border-top-width: 0;
@@ -192,7 +194,7 @@ kbd {
   border-block-width: 0;
 }
 
-.vp-doc tr.vp-series-closed td {
+.vp-doc tr.vp-series-closed:has(~ tr:not(.vp-series-row)) td {
   border-bottom-width: 0;
 }
 
