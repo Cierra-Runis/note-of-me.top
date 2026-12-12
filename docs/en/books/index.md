@@ -1,5 +1,6 @@
 ---
 aside: false
+seriesTables: auto
 ---
 
 # Books

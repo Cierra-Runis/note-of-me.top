@@ -10,9 +10,10 @@ import {
 } from '@nolebase/vitepress-plugin-enhanced-readabilities/client';
 import '@nolebase/vitepress-plugin-enhanced-readabilities/client/style.css';
 import 'virtual:group-icons.css';
-import type { Theme } from 'vitepress';
+import { onContentUpdated, useData, type Theme } from 'vitepress';
 import DefaultTheme from 'vitepress/theme';
 import { defineComponent, h } from 'vue';
+import { collapseSeries } from './series';
 import './style/index.css';
 
 const KbdGroup = defineComponent({
@@ -37,6 +38,13 @@ export default {
       'nav-bar-content-after': () => h(EnhancedReadabilitiesMenu),
       'nav-screen-content-after': () => h(EnhancedReadabilitiesScreenMenu),
     });
+  },
+  setup() {
+    const { frontmatter } = useData();
+    // Pages opt in to guessing series from titles with `seriesTables: auto`.
+    onContentUpdated(() =>
+      collapseSeries(frontmatter.value.seriesTables === 'auto'),
+    );
   },
   enhanceApp({ app }) {
     ImageViewer(app);

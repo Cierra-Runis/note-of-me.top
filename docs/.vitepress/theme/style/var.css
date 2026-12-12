@@ -69,11 +69,12 @@ kbd {
 }
 
 /* 单元格左上角标：| 内容 {data-corner=字} | */
-.vp-doc td[data-corner] {
+.vp-doc td:is([data-corner], [data-series-corner]) {
   position: relative;
 }
 
-.vp-doc td[data-corner]::after {
+.vp-doc td[data-corner]::after,
+.vp-doc td[data-series-corner]::before {
   --corner-font-size: 0.8rem;
   content: attr(data-corner);
   position: absolute;
@@ -89,6 +90,160 @@ kbd {
   line-height: 1;
   color: var(--vp-c-bg);
   background-color: var(--vp-c-brand-1);
+}
+
+/* Collapsible series in tables: | text {data-series=key} |, see theme/series.ts */
+.vp-doc .vp-series-toggle {
+  --series-duration: 0.25s;
+  display: inline-grid;
+  justify-items: center;
+  overflow: hidden;
+  padding: 0 0.4rem;
+  border: 1px solid var(--vp-c-brand-1);
+  border-radius: 0.45rem;
+  font-size: 0.8rem;
+  font-weight: bold;
+  line-height: 1.4;
+  color: var(--vp-c-brand-1);
+  cursor: pointer;
+  transition:
+    color var(--series-duration) ease,
+    background-color var(--series-duration) ease,
+    scale 0.1s ease;
+}
+
+.vp-doc .vp-series-toggle:hover {
+  color: var(--vp-c-bg);
+  background-color: var(--vp-c-brand-1);
+}
+
+.vp-doc .vp-series-toggle:active {
+  scale: 0.9;
+}
+
+/*
+ * The button lives in the table but is positioned against an ancestor
+ * outside it, so the table's horizontal scrolling does not clip it. It hangs
+ * left of the table, centred on its head row (both are anchors, named by
+ * theme/series.ts).
+ */
+.vp-doc table > .vp-series-toggle {
+  position: absolute;
+  top: anchor(center);
+  right: calc(anchor(var(--series-table) left) + 0.5rem);
+  translate: 0 -50%;
+}
+
+/* Without a sidebar there is no room on the left: make some. */
+@media (max-width: 959px) {
+  .vp-doc table:has(> .vp-series-toggle) {
+    margin-left: 3rem;
+  }
+}
+
+/* Fallback without anchor positioning: the button follows the title. */
+.vp-doc td > .vp-series-toggle {
+  /* Negative block margin keeps the button from growing the row. */
+  margin: -0.25rem 0 -0.25rem 0.5rem;
+  vertical-align: middle;
+}
+
+/* Both labels share one grid cell and roll vertically like a counter. */
+.vp-doc .vp-series-toggle > span {
+  grid-area: 1 / 1;
+  transition:
+    transform var(--series-duration) ease,
+    opacity var(--series-duration) ease;
+}
+
+.vp-doc .vp-series-toggle[aria-expanded='true'] > .vp-series-more,
+.vp-doc .vp-series-toggle[aria-expanded='false'] > .vp-series-less {
+  opacity: 0;
+}
+
+.vp-doc .vp-series-toggle[aria-expanded='true'] > .vp-series-more {
+  transform: translateY(-100%);
+}
+
+.vp-doc .vp-series-toggle[aria-expanded='false'] > .vp-series-less {
+  transform: translateY(100%);
+}
+
+.vp-doc .vp-series-fold {
+  display: grid;
+  grid-template-rows: 1fr;
+}
+
+.vp-doc .vp-series-fold > div {
+  min-height: 0;
+  overflow: hidden;
+}
+
+/*
+ * Folded rows lose every horizontal border. The head row also drops its
+ * bottom border, so only the border below the group remains.
+ */
+.vp-doc tr.vp-series-folded {
+  border-top-width: 0;
+}
+
+.vp-doc tr.vp-series-folded td {
+  padding-block: 0;
+  border-block-width: 0;
+}
+
+.vp-doc tr.vp-series-closed td {
+  border-bottom-width: 0;
+}
+
+.vp-doc tr.vp-series-folded .vp-series-fold {
+  grid-template-rows: 0fr;
+  opacity: 0;
+}
+
+.vp-doc tr.vp-series-folded td::after {
+  opacity: 0;
+}
+
+/* The head's borrowed corner mark cross-fades with its own one, if any. */
+.vp-doc td[data-series-corner]::before {
+  content: attr(data-series-corner);
+  opacity: 0;
+}
+
+.vp-doc tr.vp-series-closed td[data-series-corner]::before {
+  opacity: 1;
+}
+
+.vp-doc tr.vp-series-closed td[data-series-corner]::after {
+  opacity: 0;
+}
+
+.vp-doc .vp-series-animate :is(.vp-series-head, .vp-series-row),
+.vp-doc .vp-series-animate :is(.vp-series-head, .vp-series-row) td,
+.vp-doc .vp-series-animate .vp-series-row td::after,
+.vp-doc .vp-series-animate .vp-series-head td::after,
+.vp-doc .vp-series-animate .vp-series-head td::before,
+.vp-doc .vp-series-animate .vp-series-fold {
+  transition:
+    background-color 0.5s,
+    padding 0.25s ease,
+    border-width 0.25s ease,
+    grid-template-rows 0.25s ease,
+    opacity 0.25s ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .vp-doc .vp-series-toggle,
+  .vp-doc .vp-series-toggle > span,
+  .vp-doc .vp-series-animate :is(.vp-series-head, .vp-series-row),
+  .vp-doc .vp-series-animate :is(.vp-series-head, .vp-series-row) td,
+  .vp-doc .vp-series-animate .vp-series-row td::after,
+  .vp-doc .vp-series-animate .vp-series-head td::after,
+  .vp-doc .vp-series-animate .vp-series-head td::before,
+  .vp-doc .vp-series-animate .vp-series-fold {
+    transition: none;
+  }
 }
 
 .vp-doc .vp-kbd-group {
