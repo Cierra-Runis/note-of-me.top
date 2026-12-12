@@ -144,7 +144,9 @@ function foldGroup(
     actAsButton(tr.cells[0], () => group.set(false), [button, guide]);
 
   // Anchors place the button and the guide left of the table (see
-  // style/var.css); first in the title cell, the button keeps the tab order.
+  // style/var.css). They sit in the head's first cell without positioning, so
+  // their containing block lies outside the table and its scrolling does not
+  // clip them; that cell also keeps the button near the title in tab order.
   const headAnchor = `--series-${anchorId++}`;
   const tailAnchor = `--series-${anchorId++}`;
   head.style.setProperty('anchor-name', headAnchor);
@@ -155,7 +157,10 @@ function foldGroup(
   }
   button.style.setProperty('position-anchor', headAnchor);
   guide.style.setProperty('position-anchor', tailAnchor);
-  cell.prepend(button, guide);
+  const host =
+    [...head.cells].find((td) => getComputedStyle(td).position === 'static') ??
+    cell;
+  host.prepend(button, guide);
   return group;
 }
 
@@ -195,7 +200,8 @@ function addTableToggle(
 
 /**
  * Let a title cell act as a toggle: a click runs `toggle`, except on links or
- * buttons inside it or while selecting text, and hovering lights up `lit`.
+ * buttons inside it or while selecting text, and a hovering mouse lights up
+ * `lit`.
  */
 function actAsButton(
   cell: HTMLTableCellElement,
@@ -208,9 +214,11 @@ function actAsButton(
     if (getSelection()?.toString()) return;
     toggle();
   });
-  cell.addEventListener('pointerenter', () =>
-    lit.forEach((element) => element.classList.add('vp-series-hover')),
-  );
+  // Only a mouse hovers: a tap fires these too and would make the lights blink.
+  cell.addEventListener('pointerenter', (event) => {
+    if (event.pointerType !== 'mouse') return;
+    lit.forEach((element) => element.classList.add('vp-series-hover'));
+  });
   cell.addEventListener('pointerleave', () =>
     lit.forEach((element) => element.classList.remove('vp-series-hover')),
   );

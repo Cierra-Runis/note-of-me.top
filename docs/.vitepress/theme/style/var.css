@@ -95,14 +95,15 @@ kbd {
 /* Collapsible series in tables: | text {data-series=key} |, see theme/series.ts */
 
 /*
- * The button sits first in the head's title cell but is fixed-positioned, so
- * neither the cell nor the table's horizontal scrolling clips it. It hangs
- * left of the table, centred on its head row (both are anchors, named by
- * theme/series.ts), within the page's own left padding.
+ * The button sits in an unpositioned cell of its row, so its containing block
+ * lies outside the table and the table's horizontal scrolling does not clip
+ * it. It hangs left of the table, centred on its row (both are anchors, named
+ * by theme/series.ts), within the page's own left padding. Being absolute, it
+ * scrolls with the page instead of being repositioned on every scroll.
  */
 .vp-doc .vp-series-toggle {
   --series-duration: 0.25s;
-  position: fixed;
+  position: absolute;
   top: anchor(center);
   right: calc(anchor(var(--series-table) left) + var(--series-gap));
   translate: 0 -50%;
@@ -139,7 +140,7 @@ kbd {
  * grows and shrinks with them.
  */
 .vp-doc .vp-series-guide {
-  position: fixed;
+  position: absolute;
   top: anchor(var(--series-head) bottom);
   bottom: anchor(center);
   right: calc(anchor(var(--series-table) left) + var(--series-gap) + 0.25rem);
@@ -172,10 +173,20 @@ kbd {
   opacity: 1;
 }
 
-/* Hovering the head's title cell lights the button up as well. */
-.vp-doc .vp-series-toggle:is(:hover, .vp-series-hover) {
+/*
+ * Hovering a title cell of the group lights the button up as well. Touch
+ * screens keep :hover after a tap, so it only counts where hovering exists.
+ */
+.vp-doc .vp-series-toggle.vp-series-hover {
   color: var(--vp-c-brand-1);
   background-color: var(--vp-c-default-soft);
+}
+
+@media (hover: hover) {
+  .vp-doc .vp-series-toggle:hover {
+    color: var(--vp-c-brand-1);
+    background-color: var(--vp-c-default-soft);
+  }
 }
 
 .vp-doc .vp-series-toggle:focus-visible {
