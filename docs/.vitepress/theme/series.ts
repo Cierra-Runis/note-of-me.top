@@ -1,8 +1,29 @@
 /** Groups smaller than this stay expanded: folding them saves too little. */
 const MIN_GROUP = 3;
 
-/** Unique suffix for anchor names across tables and page visits. */
+/** Unique suffix for anchor names and ids across tables and page visits. */
 let anchorId = 0;
+
+const CHEVRON =
+  '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3.5 10.5 8 6 12.5"/></svg>';
+const DOUBLE_CHEVRON =
+  '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 3.5 8 8l-4.5 4.5M8.5 3.5 13 8l-4.5 4.5"/></svg>';
+
+/** A trailing volume number, as in `<title> <n>` or `<title> #<n>`. */
+const VOLUME = /#?\d+$/;
+
+export interface SeriesOptions {
+  /** Guess series from titles, not only from `{data-series=key}`. */
+  auto: boolean;
+  /** Accessible names of the table-wide toggle, in the page's language. */
+  labels: { expandAll: string; collapseAll: string };
+}
+
+interface Group {
+  id: string;
+  expanded: () => boolean;
+  set: (expanded: boolean) => void;
+}
 
 /**
  * Collapsible series in tables. Adjacent rows with the same key form a group:
@@ -10,84 +31,189 @@ let anchorId = 0;
  * - with `auto`, other rows get one from the first cell: the title without its
  *   trailing volume number (`<title> <n>` or `<title> #<n>`). Volume numbers
  *   must rise within a group, so a drop starts a new one.
- * Only the first row of a group stays visible, with a toggle button appended
- * to its first cell. Folded rows are not hidden; their content height
- * transitions to 0 (styles in style/var.css).
+ * Only the first row of a group stays visible. A toggle button hangs left of
+ * it, and while folded the title shows the volume range (`<first> ~ <last>`).
+ * The head's title cell toggles the group; while open, any title in it folds
+ * the group, and a guide line runs down to the last row. The header row gets
+ * a toggle for every group of the table, and its title cell acts as one too.
+ * Open groups are remembered for the session.
+ * Folded rows are not hidden; their content height transitions to 0 (styles
+ * in style/var.css).
  */
-export function collapseSeries(auto: boolean, root: ParentNode = document) {
-  root.querySelectorAll<HTMLTableElement>('.vp-doc table').forEach((table) => {
-    if (table.dataset.seriesReady) return;
-    table.dataset.seriesReady = 'true';
+export function collapseSeries({ auto, labels }: SeriesOptions) {
+  const storageKey = `series:${location.pathname}`;
+  const open = new Set<string>(
+    JSON.parse(sessionStorage.getItem(storageKey) ?? '[]'),
+  );
+  const save = () =>
+    sessionStorage.setItem(storageKey, JSON.stringify([...open]));
 
-    const groups: HTMLTableRowElement[][] = [];
-    let last: SeriesKey | undefined;
-    table.querySelectorAll<HTMLTableRowElement>('tbody > tr').forEach((tr) => {
-      const key = seriesKey(tr, auto);
-      if (continues(last, key)) groups[groups.length - 1].push(tr);
-      else groups.push([tr]);
-      last = key;
-    });
+  document
+    .querySelectorAll<HTMLTableElement>('.vp-doc table')
+    .forEach((table, tableIndex) => {
+      if (table.dataset.seriesReady) return;
+      table.dataset.seriesReady = 'true';
 
-    const anchored = CSS.supports('anchor-name: --a');
-    const tableAnchor = `--series-${anchorId++}`;
-
-    for (const [head, ...rest] of groups) {
-      if (rest.length + 1 < MIN_GROUP) continue;
-      head.classList.add('vp-series-head');
-      rest.forEach((tr) => {
-        tr.classList.add('vp-series-row');
-        wrapCells(tr);
+      const rows: HTMLTableRowElement[][] = [];
+      let last: SeriesKey | undefined;
+      table.querySelectorAll<HTMLTableRowElement>('tbody > tr').forEach((tr) => {
+        const key = seriesKey(tr, auto);
+        if (continues(last, key)) rows[rows.length - 1].push(tr);
+        else rows.push([tr]);
+        last = key;
       });
 
-      const cell = head.cells[0];
-      const more = document.createElement('span');
-      more.className = 'vp-series-more';
-      more.textContent = `+${rest.length}`;
-      const less = document.createElement('span');
-      less.className = 'vp-series-less';
-      less.textContent = '−';
-      const button = document.createElement('button');
-      button.type = 'button';
-      button.className = 'vp-series-toggle';
-      button.append(more, less);
+      const tableAnchor = `--series-${anchorId++}`;
+      const groups = rows
+        .filter((group) => group.length >= MIN_GROUP)
+        .map((group, index) =>
+          foldGroup(group, `${tableIndex}:${index}`, tableAnchor),
+        );
+      if (groups.length === 0) return;
+      table.style.setProperty('anchor-name', tableAnchor);
 
-      // While folded, the head shows the last volume's corner mark
-      // through ::before, so CSS can fade it in step with the rows.
-      const lastCorner = rest[rest.length - 1].cells[0].dataset.corner;
-      if (lastCorner) cell.dataset.seriesCorner = lastCorner;
-
-      const set = (expanded: boolean) => {
-        rest.forEach((tr) => {
-          tr.classList.toggle('vp-series-folded', !expanded);
-          tr.inert = !expanded;
-        });
-        head.classList.toggle('vp-series-closed', !expanded);
-        button.setAttribute('aria-expanded', String(expanded));
-        more.ariaHidden = String(expanded);
-        less.ariaHidden = String(!expanded);
-      };
-      button.addEventListener('click', () =>
-        set(button.getAttribute('aria-expanded') !== 'true'),
-      );
-      if (anchored) {
-        // See `.vp-doc table > .vp-series-toggle` in style/var.css.
-        const name = `--series-${anchorId++}`;
-        table.style.setProperty('anchor-name', tableAnchor);
-        head.style.setProperty('anchor-name', name);
-        button.style.setProperty('position-anchor', name);
-        button.style.setProperty('--series-table', tableAnchor);
-        table.append(button);
-      } else {
-        cell.append(button);
+      const all = addTableToggle(table, tableAnchor, groups, labels);
+      for (const group of groups) {
+        group.set(open.has(group.id));
+        // Keep the table toggle and the session in step with every change.
+        group.onChange = () => {
+          if (group.expanded()) open.add(group.id);
+          else open.delete(group.id);
+          save();
+          all.update();
+        };
       }
-      set(false);
-    }
+      all.update();
 
-    // Skip the transition on first render: enable it once folded styles apply.
-    requestAnimationFrame(() =>
-      requestAnimationFrame(() => table.classList.add('vp-series-animate')),
-    );
+      // Skip the transition on first render: enable it once folded styles apply.
+      requestAnimationFrame(() =>
+        requestAnimationFrame(() => table.classList.add('vp-series-animate')),
+      );
+    });
+}
+
+function foldGroup(
+  [head, ...rest]: HTMLTableRowElement[],
+  id: string,
+  tableAnchor: string,
+): Group & { onChange?: () => void } {
+  head.classList.add('vp-series-head');
+  rest.forEach((tr) => {
+    tr.classList.add('vp-series-row');
+    wrapCells(tr);
   });
+  const tail = rest[rest.length - 1];
+
+  const cell = head.cells[0];
+  cell.id ||= `series-title-${anchorId++}`;
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.className = 'vp-series-toggle';
+  button.setAttribute('aria-labelledby', cell.id);
+  button.innerHTML = CHEVRON;
+  addRange(cell, tail.cells[0]);
+
+  // While open, a line from the head down to the last row.
+  const guide = document.createElement('span');
+  guide.className = 'vp-series-guide';
+  guide.ariaHidden = 'true';
+
+  // While folded, the head shows the last volume's corner mark
+  // through ::before, so CSS can fade it in step with the rows.
+  const lastCorner = tail.cells[0].dataset.corner;
+  if (lastCorner) cell.dataset.seriesCorner = lastCorner;
+
+  const group: Group & { onChange?: () => void } = {
+    id,
+    expanded: () => button.getAttribute('aria-expanded') === 'true',
+    set: (expanded) => {
+      rest.forEach((tr) => {
+        tr.classList.toggle('vp-series-folded', !expanded);
+        tr.inert = !expanded;
+      });
+      head.classList.toggle('vp-series-closed', !expanded);
+      button.setAttribute('aria-expanded', String(expanded));
+      group.onChange?.();
+    },
+  };
+  button.addEventListener('click', () => group.set(!group.expanded()));
+
+  // The head's title toggles the group, the others fold it.
+  actAsButton(cell, () => group.set(!group.expanded()), [button, guide]);
+  for (const tr of rest)
+    actAsButton(tr.cells[0], () => group.set(false), [button, guide]);
+
+  // Anchors place the button and the guide left of the table (see
+  // style/var.css); first in the title cell, the button keeps the tab order.
+  const headAnchor = `--series-${anchorId++}`;
+  const tailAnchor = `--series-${anchorId++}`;
+  head.style.setProperty('anchor-name', headAnchor);
+  tail.style.setProperty('anchor-name', tailAnchor);
+  for (const element of [button, guide]) {
+    element.style.setProperty('--series-table', tableAnchor);
+    element.style.setProperty('--series-head', headAnchor);
+  }
+  button.style.setProperty('position-anchor', headAnchor);
+  guide.style.setProperty('position-anchor', tailAnchor);
+  cell.prepend(button, guide);
+  return group;
+}
+
+/** A toggle in the header row that opens every group, or folds them all. */
+function addTableToggle(
+  table: HTMLTableElement,
+  tableAnchor: string,
+  groups: Group[],
+  labels: SeriesOptions['labels'],
+) {
+  const header = table.tHead?.rows[0];
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.className = 'vp-series-toggle vp-series-all';
+  button.innerHTML = DOUBLE_CHEVRON;
+  const update = () => {
+    const expanded = groups.every((group) => group.expanded());
+    const label = expanded ? labels.collapseAll : labels.expandAll;
+    button.setAttribute('aria-expanded', String(expanded));
+    button.ariaLabel = label;
+    button.title = label;
+  };
+  button.addEventListener('click', () => {
+    const expand = button.getAttribute('aria-expanded') !== 'true';
+    groups.forEach((group) => group.set(expand));
+  });
+  if (header) {
+    const headerAnchor = `--series-${anchorId++}`;
+    header.style.setProperty('anchor-name', headerAnchor);
+    button.style.setProperty('position-anchor', headerAnchor);
+    button.style.setProperty('--series-table', tableAnchor);
+    header.cells[0].prepend(button);
+    actAsButton(header.cells[0], () => button.click(), [button]);
+  }
+  return { update };
+}
+
+/**
+ * Let a title cell act as a toggle: a click runs `toggle`, except on links or
+ * buttons inside it or while selecting text, and hovering lights up `lit`.
+ */
+function actAsButton(
+  cell: HTMLTableCellElement,
+  toggle: () => void,
+  lit: Element[],
+) {
+  cell.classList.add('vp-series-title');
+  cell.addEventListener('click', (event) => {
+    if ((event.target as Element).closest('a, button')) return;
+    if (getSelection()?.toString()) return;
+    toggle();
+  });
+  cell.addEventListener('pointerenter', () =>
+    lit.forEach((element) => element.classList.add('vp-series-hover')),
+  );
+  cell.addEventListener('pointerleave', () =>
+    lit.forEach((element) => element.classList.remove('vp-series-hover')),
+  );
 }
 
 interface SeriesKey {
@@ -103,11 +229,28 @@ function seriesKey(
   const manual = tr.querySelector<HTMLElement>('[data-series]')?.dataset.series;
   if (manual) return { name: `manual:${manual}` };
   if (!auto || !tr.cells[0]) return undefined;
-  // Footnote references render as <sup> and must not count as part of the title.
-  const title = tr.cells[0].cloneNode(true) as HTMLElement;
-  title.querySelectorAll('sup').forEach((sup) => sup.remove());
-  const match = title.textContent?.trim().match(/^(.+?)\s*#?(\d+)$/);
+  const match = titleOf(tr.cells[0]).match(/^(.+?)\s*#?(\d+)$/);
   return match ? { name: `auto:${match[1]}`, volume: +match[2] } : undefined;
+}
+
+/** Title text of a cell, without footnote references (rendered as <sup>). */
+function titleOf(cell: HTMLTableCellElement) {
+  const title = cell.cloneNode(true) as HTMLElement;
+  title.querySelectorAll('sup').forEach((sup) => sup.remove());
+  return title.textContent?.trim() ?? '';
+}
+
+/** Append ` ~ <last volume>` to the head's title; shown only while folded. */
+function addRange(head: HTMLTableCellElement, last: HTMLTableCellElement) {
+  const to = titleOf(last).match(VOLUME)?.[0];
+  const text = [...head.childNodes].find(
+    (node) => node.nodeType === Node.TEXT_NODE && VOLUME.test(node.textContent!.trim()),
+  );
+  if (!to || !text) return;
+  const range = document.createElement('span');
+  range.className = 'vp-series-range';
+  range.textContent = ` ~ ${to}`;
+  text.after(range);
 }
 
 function continues(last: SeriesKey | undefined, key: SeriesKey | undefined) {

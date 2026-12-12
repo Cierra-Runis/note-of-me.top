@@ -13,8 +13,14 @@ import 'virtual:group-icons.css';
 import { onContentUpdated, useData, type Theme } from 'vitepress';
 import DefaultTheme from 'vitepress/theme';
 import { defineComponent, h } from 'vue';
-import { collapseSeries } from './series';
+import { collapseSeries, type SeriesOptions } from './series';
 import './style/index.css';
+
+const seriesLabels: Record<string, SeriesOptions['labels']> = {
+  'zh-CN': { expandAll: '全部展开', collapseAll: '全部收起' },
+  en: { expandAll: 'Expand all', collapseAll: 'Collapse all' },
+  ja: { expandAll: '全て展開', collapseAll: '全て折り畳む' },
+};
 
 const KbdGroup = defineComponent({
   name: 'KbdGroup',
@@ -40,10 +46,13 @@ export default {
     });
   },
   setup() {
-    const { frontmatter } = useData();
-    // Pages opt in to guessing series from titles with `seriesTables: auto`.
+    const { frontmatter, lang } = useData();
     onContentUpdated(() =>
-      collapseSeries(frontmatter.value.seriesTables === 'auto'),
+      collapseSeries({
+        // Pages opt in to guessing series from titles with `seriesTables: auto`.
+        auto: frontmatter.value.seriesTables === 'auto',
+        labels: seriesLabels[lang.value] ?? seriesLabels.en,
+      }),
     );
   },
   enhanceApp({ app }) {
