@@ -68,7 +68,7 @@ kbd {
   white-space: nowrap;
 }
 
-/* 单元格左上角标：| 内容 {data-corner=字} | */
+/* Corner mark in the top-right of a cell: | text {data-corner=mark} | */
 .vp-doc td:is([data-corner], [data-series-corner]) {
   position: relative;
 }
