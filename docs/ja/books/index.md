@@ -171,10 +171,10 @@ seriesTables: auto
 [2173348]: https://kuromugi-bler.booth.pm/items/2173348
 [3694284]: https://kuromugi-bler.booth.pm/items/3694284
 [8182438]: https://kuromugi-bler.booth.pm/items/8182438
-[978-4-89096-400-0]: https://store.kanken.or.jp/products/978-4-89096-400-0
-[978-4-89096-402-4]: https://store.kanken.or.jp/products/978-4-89096-402-4
-[978-4-89096-488-8]: https://store.kanken.or.jp/products/978-4-89096-488-8
-[978-4-89096-499-4]: https://store.kanken.or.jp/products/978-4-89096-499-4
+[978-4-89096-400-0]: https://web.archive.org/web/20261213054843/store.kanken.or.jp/products/978-4-89096-400-0
+[978-4-89096-402-4]: https://web.archive.org/web/20261213054409/store.kanken.or.jp/products/step-j2-p
+[978-4-89096-488-8]: https://web.archive.org/web/20250812212244/store.kanken.or.jp/products/978-4-89096-488-8
+[978-4-89096-499-4]: https://web.archive.org/web/20261213054428/store.kanken.or.jp/products/quickstudy-j2-p
 [978-4-06-531748-8]: https://www.kodansha.co.jp/book/products/0000376400
 [978-4-88319-336-3]: https://3anet.co.jp/np/books/4679
 [978-4-87217-884-5]: https://ask-books.com/book-details?slug=9784872178845

@@ -34,7 +34,7 @@ Don't start with a WebSearch on the bare ISBN, because it almost never finds any
 - Known URL patterns:
   - 技術評論社: `https://gihyo.jp/book/<year>/<ISBN>`
   - アスク: `https://ask-books.com/book-details?slug=<13-digit ISBN>`
-  - 漢検: `https://store.kanken.or.jp/products/<ISBN>`
+  - 漢検: link a Wayback Machine snapshot, never the store page itself. The store has moved paper editions to new handles and dropped old ones, so its links break. Find the paper edition's page (`https://store.kanken.or.jp/products/<ISBN>` or `.../products/<name>-p`; confirm the ISBN through the `sku` in the page source), save it with `curl https://web.archive.org/save/<url>`, check that the snapshot shows the paper edition, and use `https://web.archive.org/web/<timestamp>/store.kanken.or.jp/products/<handle>`.
   - 数検: `https://www.su-gaku.net/suken/support/book/<code>` (`www` is required)
   - MdN: `https://books.mdn.co.jp/books/<id>/` (the trailing `/` is required). curl gets a Cloudflare 403 here, so ask the user to check the page in a browser.
   - 小学館, 講談社, KADOKAWA, 新潮社 and others: copy the pattern of the links already in the table.
