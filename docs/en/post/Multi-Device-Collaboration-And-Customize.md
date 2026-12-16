@@ -47,7 +47,7 @@ It's already very common for one person to own multiple devices. Here I'll share
 |    Storage    |        Western Digital SN7100 M.2 PCIe 4.0 1TB        |
 | Graphics card |           ASUS TUF GAMING [RTX 5070Ti] O16G           |
 |     Case      |                 SAMA 境界 Lite, black                 |
-| Power supply  |               ASUS ATS850G 巨齿鲨, Gold               |
+| Power supply  |               ASUS ATS850G Gold 巨齿鲨                |
 |     Fans      | 橘击手 棱镜 4 PRO MAX, black, 3 reverse and 1 regular |
 
 [RTX 5070Ti]: https://www.nvidia.com/en-us/geforce/graphics-cards/compare/#compare-50

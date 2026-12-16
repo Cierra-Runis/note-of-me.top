@@ -17,7 +17,7 @@ Personally, I think the CNY 6 I pay for iCloud every month is totally worth it. 
 >
 > I've since switched to Google Drive and given up on Obsidian
 
-Oh, and I'd originally thought it'd be convenient to upload some of my "private files" too, but since **the gods are watching three feet above your head**, the iron fist could still come down on Guizhou-on-the-Cloud (云上贵州, the company that runs iCloud in mainland China), so I turned to another cloud drive.
+Oh, and I'd originally thought it'd be convenient to upload some of my "private files" too, but since **the gods are watching three feet above your head**, the iron fist could still come down on Guizhou-on-the-Cloud (the company that runs iCloud in mainland China, 云上贵州), so I turned to another cloud drive.
 
 ## Google Drive
 
