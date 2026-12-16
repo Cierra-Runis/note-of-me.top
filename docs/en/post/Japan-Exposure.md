@@ -33,7 +33,7 @@ I usually bought drinks at convenience stores or vending machines: water, coffee
 
 This time I got to drink [Dr Pepper](https://en.wikipedia.org/wiki/Dr_Pepper), the drink referenced in _Steins;Gate_. The taste is, very, unique. It took a bit of getting used to the first time, but the flavor is seriously addictive, and I rather like it.
 
-Then there's the food. My biggest impression: salty. I tried awkwardly several times to say I wanted less salt, but I used 「少し」 ("a little") rather than 「少なめ」 ("on the lighter side"); I'd simply never learned conjugation. Other than that, nothing much to say; it was all quite tasty. Just a bit expensive...
+Then there's the food. My biggest impression: salty. I tried awkwardly several times to say I wanted less salt, but I used「少し」 ("a little") rather than「少なめ」 ("on the lighter side"); I'd simply never learned conjugation. Other than that, nothing much to say; it was all quite tasty. Just a bit expensive...
 
 Oh right, almond tofu. The taste of almond, weird! But delicious. One time, though, a Japanese person gave me a packet of something green. I thought it was matcha or something, and it turned out to be wasabi. Adding just a tiny bit of it wasn't very spicy, but it genuinely grossed me out.
 
@@ -41,7 +41,7 @@ Wasabi is something I'll never be able to eat in this life. I think it was in hi
 
 ### Getting Around
 
-Transport in Japan is centered on electric trains (subway? light rail? train?). From Narita Airport, with the 切符 (きっぷ, tickets) we'd been handed, we rode to Kinshichō (錦糸町), changing trains along the way.
+Transport in Japan is centered on electric trains (subway? light rail? train?). From Narita Airport, with the 切符 (きっぷ，tickets) we'd been handed, we rode to Kinshichō (錦糸町), changing trains along the way.
 
 Compared with China, Japanese trains have lots of advertisements and few places to check station information. They're also noisier in operation than those in China, and not as smooth. You'll see people reading books on the train, though most are still on their phones. Oh, and we'll talk about book formats later.
 
