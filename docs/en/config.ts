@@ -5,6 +5,7 @@ import { withSidebar } from 'vitepress-sidebar';
 // https://vitepress.dev/reference/default-theme-config
 export default withSidebar({
   lang: 'en',
+  description: 'A Simple Note',
 
   themeConfig: {
     nav: [

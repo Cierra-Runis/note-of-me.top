@@ -5,55 +5,55 @@ id: NIBYKQ
 
 # SSH
 
-## 奔向命令行
+## Onward to the Command Line
 
-大家第一次使用命令行或见到终端是什么时候呢？大多是第一次编写 C 语言程序吧。
+When was the first time you used the command line or saw a terminal? For most people, it was probably when writing their first C program.
 
-我是小学用 `bat` 文件开 Minecraft 服务器时接触的，当时就想这个界面可真丑，黑咕隆咚的 —— 现在不一样了，尽情美化喵。
+For me it was in elementary school, when I used a `bat` file to start a Minecraft server. At the time I just thought, this interface is so ugly, all pitch-black - things are different now, so prettify it to your heart's content, meow.
 
-终端是展示 Shell 的窗口，而 Shell 的话，Windows 有 [cmd](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/cmd)、[PowerShell](https://github.com/PowerShell/PowerShell)、[Windows PowerShell](https://learn.microsoft.com/en-us/powershell/scripting/what-is-windows-powershell)，macOS、Linux 有 [Bash](https://www.gnu.org/software/bash)，Android 可以使用 [Termux](https://github.com/termux/termux-app)，也相当于是 Linux 了 —— 有关 Termux 的配置详见 [Termux 高级终端安装使用配置教程](https://www.sqlsec.com/2018/05/termux.html)。
+A terminal is a window that displays a shell. As for shells, Windows has [cmd](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/cmd), [PowerShell](https://github.com/PowerShell/PowerShell), and [Windows PowerShell](https://learn.microsoft.com/en-us/powershell/scripting/what-is-windows-powershell); macOS and Linux have [Bash](https://www.gnu.org/software/bash); and Android can use [Termux](https://github.com/termux/termux-app), which is pretty much Linux too - for configuring Termux, see [this tutorial on installing, using, and configuring Termux](https://www.sqlsec.com/2018/05/termux.html) (in Chinese).
 
-macOS 和 Linux 的关系更近，总之都能使用 [Zsh](https://ohmyz.sh) 而不是 Bash 作为 Shell，有关 Zsh 的配置参见 [这篇文章](https://www.mintimate.cn/2021/02/05/configZsh)。
+macOS and Linux are more closely related, and in any case both can use [Zsh](https://ohmyz.sh) instead of Bash as the shell. For configuring Zsh, see [this article](https://www.mintimate.cn/2021/02/05/configZsh).
 
-Zsh 相比 Bash 能提供命令行历史补全的功能，在 Windows 上，这需要下载 [PowerToys](https://github.com/microsoft/PowerToys) 并启用里面的 `未找到命令` 功能 —— 看起来命令行补全是 PowerShell 的功能，但总之这样配置之后就没问题。
+Compared with Bash, Zsh can offer completion from command history. On Windows, this requires downloading [PowerToys](https://github.com/microsoft/PowerToys) and enabling its `Command Not Found` feature - it looks like command completion is actually a PowerShell feature, but anyway, it works fine once configured this way.
 
-在 macOS 上，自带的终端并没有那么“好看”，总之转用了 [iTerm2](https://iterm2.com)，相关的配置略。
+On macOS, the built-in terminal isn't all that "good-looking", so I switched to [iTerm2](https://iterm2.com). I'll skip the configuration.
 
-## 奔向 SSH
+## Onward to SSH
 
-在购入了 Mac mini 后，除了写 [SwiftUI](https://developer.apple.com/xcode/swiftui) 外，也想用 Mac mini 做些别的什么 —— 我是用不来 macOS，操作逻辑相比 Windows 总是有太多别扭的地方，我是应该还会把 Windows 作为主要的开发环境的。
+After buying a Mac mini, I wanted to do something else with it besides writing [SwiftUI](https://developer.apple.com/xcode/swiftui) - I can't get the hang of macOS; compared with Windows, there are always too many awkward spots in how it operates, so I'll probably keep Windows as my main development environment.
 
-于是看视频，了解到 Mac mini 可以作为 [软路由](https://bulianglin.com/archives/openwrt.html)、[NAS](https://en.wikipedia.org/wiki/Network-attached_storage)、服务器…… 诶，服务器。
+So I watched some videos and learned that a Mac mini can serve as a [software router](https://bulianglin.com/archives/openwrt.html), a [NAS](https://en.wikipedia.org/wiki/Network-attached_storage), a server... hey, a server.
 
-正好最近在玩 Minecraft，而 Mac mini 完全适合 Minecraft 开服 —— 其实就是我想试试看，总之能分担一下我这台 Windows 笔记本的压力吧，让 Mac mini 专心逻辑处理，Windows 笔记本专心渲染。
+As it happens, I've been playing Minecraft lately, and a Mac mini is a perfect fit for running a Minecraft server - really I just wanted to give it a try. Either way, it can take some of the load off this Windows laptop of mine: the Mac mini focuses on the logic, and the Windows laptop focuses on rendering.
 
-这就牵扯到远程操作了 —— 这其实不算“远程”，只在内网操作嘛，但 —— 我曾经发病莫名其妙的购买阿里云的服务器，完全不了解自己为什么要用、该怎么去用服务器，总之我确实对 [SSH](https://en.wikipedia.org/wiki/Secure_Shell) 连接这一步有印象。
+This brings us to remote operation - it's not really "remote", since it's all within the local network, but - I once had a fit of madness and inexplicably bought an Alibaba Cloud server, without any idea why I needed one or how to use it. Anyway, I do remember the [SSH](https://en.wikipedia.org/wiki/Secure_Shell) connection step.
 
-具体开启 SSH 的流程就不在此赘述了，现在再来谈个别的事。
+I won't go into the process of enabling SSH here. Let me talk about something else instead.
 
-SSH 支持免密登录，总之使用 [GPG](https://gnupg.org) 的非对称加密 —— 我其实对椭圆曲线的数学性质特别感兴趣，但目前找到的一些资料都是用到了抽象代数的方法的那种，没有传统解析几何的那种解释。
+SSH supports passwordless login, which in short uses asymmetric encryption from [GPG](https://gnupg.org) - I'm actually especially interested in the mathematical properties of elliptic curves, but all the material I've found so far uses abstract algebra, with none of the traditional analytic-geometry kind of explanation.
 
-> 加密：公钥加密，私钥解密
+> Encryption: encrypt with the public key, decrypt with the private key
 >
-> 公钥公开，任何公钥持有者都可以将想要发送给私钥持有者的信息进行加密后发送，这个信息只有私钥持有者能解密。
+> The public key is public. Anyone who has it can encrypt the information they want to send to the private key holder before sending it, and only the private key holder can decrypt it.
 >
-> 签名：私钥加密，公钥解密
+> Signing: encrypt with the private key, decrypt with the public key
 >
-> 公钥公开，任何持有公钥的人都能解密私钥加密过的密文，这个过程并不能保证消息的安全性，但是它却能保证消息来源的准确性和不可否认性，也就是说，如果使用公钥能正常解密某一个密文，那么就能证明这段密文一定是由私钥持有者发布的，而不是其他第三方发布的，并且私钥持有者不能否认他曾经发布过该消息。
+> The public key is public. Anyone who has it can decrypt ciphertext encrypted with the private key. This process can't guarantee the confidentiality of a message, but it can guarantee the accuracy and non-repudiation of its source. In other words, if a ciphertext can be decrypted properly with the public key, that proves it must have been published by the private key holder and not by some third party, and the private key holder can't deny having published it.
 
-## 奔向 PowerShell
+## Onward to PowerShell
 
-配置好 Windows 和 macOS 上的 SSH 服务后，成功使用 Windows 远程连接到 macOS，相对应的，macOS 也可以远程连接到 Windows，但是远程连接后默认进入的 Shell 居然是 cmd，这个实在是有点搞笑了。
+After setting up the SSH service on both Windows and macOS, I successfully connected remotely from Windows to macOS, and macOS can likewise connect remotely to Windows. But the default shell you land in after connecting is, of all things, cmd, which is honestly a bit of a joke.
 
-- [SSH 连接 Windows 默认启用 PowerShell](https://learn.microsoft.com/zh-cn/windows-server/administration/OpenSSH/openssh-server-configuration#configuring-the-default-shell-for-openssh-in-windows)
+- [Use PowerShell by default when connecting to Windows over SSH](https://learn.microsoft.com/en-us/windows-server/administration/OpenSSH/openssh-server-configuration#configuring-the-default-shell-for-openssh-in-windows)
 
-- [WSL 默认目录](https://whlit.github.io/linux/wsl-default-dir.html)
+- [WSL default directory](https://whlit.github.io/linux/wsl-default-dir.html)
 
-如上配置好后，尽情使用 SSH 带来的便利吧。
+With that configured, enjoy all the convenience SSH brings.
 
 ## BUG
 
-是的，从 Windows 访问 macOS 使用 `ls/ll` 命令列出含有中文文件的文件夹内容时，会有如下的乱码：
+Yes, when accessing macOS from Windows and using `ls/ll` to list a folder containing files with Chinese names, you get garbled text like this:
 
 ```Bash
 ➜  mods git:(main) ✗ ll
@@ -64,7 +64,7 @@ total 80440
 ...
 ```
 
-答案是去 `.zshrc` 里取消如下的注释，使 `LANG` 得以固定为 `en_US.UTF-8`：
+The answer is to uncomment the following in `.zshrc`, so that `LANG` is fixed to `en_US.UTF-8`:
 
 ```Bash
 # You may need to manually set your language environment

@@ -3,65 +3,65 @@ date: '2024-10-10T00:14:18+08:00'
 id: KLUKCR
 ---
 
-# 大家好啊，我是日本游学
+# Hello Everyone, I'm the Japan Study Tour
 
-现在的话，大致能写点东西了。
+By now, I can more or less write something about it.
 
-## 飞机
+## Airplanes
 
-我认知里的交通工具里，最有技术含量的就是飞机，其次是地铁。地铁有幸在小时候就体验过了，飞机则一直没有乘坐 —— 因为我确乎没有这样的需求，家里人就算行程较远也会选择长途汽车，再就是也从来没有出国旅游、工作、学习。
+Of all the means of transport I know, the most technologically sophisticated is the airplane, followed by the subway. I was lucky enough to experience the subway as a child, but I had never been on a plane - because I really never had the need. Even for longer trips my family would choose the long-distance bus, and I'd never gone abroad to travel, work, or study either.
 
-这次游学之前，有接触到 [ACI](https://space.bilibili.com/358422)（Air Crash Investigation，空中浩劫）这部系列纪录片，讲空难的，也就对飞机感兴趣了。
+Before this study tour, I came across [ACI](https://space.bilibili.com/358422) (Air Crash Investigation), a documentary series about air disasters, and that's how I became interested in airplanes.
 
-这次来日本，是先飞到上海再飞到日本的。先到昌北机场把行李托运后给了登机牌，等到登机就上去咯。
+For this trip to Japan, I first flew to Shanghai and then on to Japan. I went to Changbei Airport, checked my luggage, got my boarding pass, and when it was time to board, up I went.
 
-这段机程确实没什么餐食，单单给了一个小红豆面包，找到自己位置后做到了靠窗的座位，这样正好可以看着窗外。但这排三个位子只有我一个人，确乎有点害怕。
+There really wasn't much of a meal on this leg, just a small red bean bun. I found my seat and sat by the window, which was perfect for looking outside. But I was the only one in that row of three seats, and it really was a little scary.
 
-飞机缓慢（？）地滑行到起飞滑道，然后停住。照纪录片，这里开始确认检查清单。然后便是和滑行时完全不同感觉的加速，加速，[rotate](<https://en.wikipedia.org/wiki/Rotation_(aeronautics)>)，起飞。那时候感觉自己就像坐在一个无轨过山车上，一直向上冲刺。
+The plane taxied slowly (?) to the runway, then came to a stop. According to the documentary, this is where they start going through the checklist. Then came an acceleration that felt completely different from taxiing, faster, faster, [rotate](<https://en.wikipedia.org/wiki/Rotation_(aeronautics)>), takeoff. At that moment I felt as if I were on a roller coaster with no tracks, charging upward without end.
 
-到新的“重力加速度”稳定下来，不依赖窗外的天际线，不仔细观察，确乎很难发现飞机的姿态是向上的。着实稍微理解了什么是空间迷向。
+Once the new "gravitational acceleration" had settled, it really was hard to notice that the plane was pitched upward without relying on the horizon outside the window or observing carefully. I truly came to understand a little of what spatial disorientation is.
 
-耳压确实能感到变化，但“打开咽鼓管”这种事情我小时候就会了，简简单单就平衡了耳压 —— 据说为了防止机体膨胀回缩造成疲劳，延长飞机的寿命，机内的压强是尽可能低的，低到人体开始感觉异常的临界点。
+I could indeed feel the pressure in my ears change, but "opening the Eustachian tubes" is something I've known how to do since I was little, so I equalized the pressure with ease - I've heard that, to prevent fatigue caused by the fuselage expanding and contracting and to extend the life of the aircraft, the cabin pressure is kept as low as possible, right down to the critical point where the human body starts to feel something is off.
 
-## 生活
+## Daily Life
 
-### 住
+### Lodging
 
-### 食
+### Food
 
-一般都会在便利店或自动贩卖机买饮料，有纯净水、咖啡、可乐、麦茶等，但大多数看下来，除了很明显会是甜的东西外，它们大多都是无糖、低糖的。无糖一坨。低糖依托。
+I usually bought drinks at convenience stores or vending machines: water, coffee, cola, barley tea, and so on. But from what I saw, apart from things that are very obviously going to be sweet, most of them are sugar-free or low in sugar. Sugar-free is crap. Low-sugar is crap too.
 
-自己这次喝到了《命运石之门》里捏他的饮料 [Dr Pepper](https://en.wikipedia.org/wiki/Dr_Pepper)，味道，非常，独特。第一次喝还真有点不适应，但味道非常上头，倒是挺喜欢喝。
+This time I got to drink [Dr Pepper](https://en.wikipedia.org/wiki/Dr_Pepper), the drink referenced in _Steins;Gate_. The taste is, very, unique. It took a bit of getting used to the first time, but the flavor is seriously addictive, and I rather like it.
 
-再就是吃饭。很大的感受就是，咸。我曾多次别扭的表达自己想少放点盐，但我用“少し”而不是“少なめ”，动词变形这块纯纯没学过。此外倒是没有什么，都挺好吃的。就是价格有点贵……
+Then there's the food. My biggest impression: salty. I tried awkwardly several times to say I wanted less salt, but I used 「少し」 ("a little") rather than 「少なめ」 ("on the lighter side"); I'd simply never learned conjugation. Other than that, nothing much to say; it was all quite tasty. Just a bit expensive...
 
-对了，杏仁豆腐。杏仁的味道，怪！但好吃。但有次日本人给了我一袋绿绿的东西，我以为是抹茶什么的，结果是芥末。虽然这只加一点点不是很辣，但我真的有被恶心到。
+Oh right, almond tofu. The taste of almond, weird! But delicious. One time, though, a Japanese person gave me a packet of something green. I thought it was matcha or something, and it turned out to be wasabi. Adding just a tiny bit of it wasn't very spicy, but it genuinely grossed me out.
 
-芥末，我这辈子都吃不来。记得是高中？有同学带了条芥末，试了一点点，那种恶心的、化学刺激性药物的味道，完全不像是辣味了。当时我以为这是什么整蛊专用食品啥的，谁知道真的芥末就这个味。难以忘怀了。
+Wasabi is something I'll never be able to eat in this life. I think it was in high school? A classmate brought a tube of wasabi and I tried a tiny bit. That disgusting taste, like some chemically irritating drug, was nothing like spiciness at all. At the time I thought it was some kind of prank food. Who knew that's what real wasabi tastes like. I'll never forget it.
 
-### 行
+### Getting Around
 
-日本的交通以电车（地铁？轻轨？火车？）为主，我们从成田机场拿着发的切符（きっぷ）中途有换乘地乘到锦糸町（きんしちょう）。
+Transport in Japan is centered on electric trains (subway? light rail? train?). From Narita Airport, with the 切符 (きっぷ, tickets) we'd been handed, we rode to Kinshichō (錦糸町), changing trains along the way.
 
-相比国内，日本电车里的广告很多，查看站台信息的地方少。日本电车的运行噪声比国内大，平稳度也没国内好。电车里会看到有人看书，虽然说多数还是会看手机。对了，有关书籍的开本后面我们再谈谈。
+Compared with China, Japanese trains have lots of advertisements and few places to check station information. They're also noisier in operation than those in China, and not as smooth. You'll see people reading books on the train, though most are still on their phones. Oh, and we'll talk about book formats later.
 
-一开始我们用的是纸质票，后面也有说给我们统一办 [Suica](https://www.jreast.co.jp/suica) 卡什么的，但总之拒绝了，明明可以自己搞的东西。我自己办了一张 Suica 的实体卡，这卡不仅能用在乘车，还能用在售货机，虽然不是很懂为什么要支持这种功能就是了。
+At first we used paper tickets. Later there was talk of getting everyone [Suica](https://www.jreast.co.jp/suica) cards as a group, but I declined; it's something I could clearly sort out myself. I got a physical Suica card on my own. It works not only for trains but also for vending machines, though I don't quite get why it needs to support that.
 
-## 项目
+## The Project
 
-在此不讲项目本身，而讲别的。
+Here I won't talk about the project itself, but about something else.
 
-### 时区
+### Time Zones
 
-在参加项目时，遇到了因中国日本时区不同导致的问题。在此记录与时区相关的信息。
+While working on the project, I ran into problems caused by the different time zones of China and Japan. Here I'll note down some information about time zones.
 
-有关 [GMT](https://en.m.wikipedia.org/wiki/Greenwich_Mean_Time)、[UTC](https://en.m.wikipedia.org/wiki/Coordinated_Universal_Time) 的介绍参见其链接。
+For an introduction to [GMT](https://en.m.wikipedia.org/wiki/Greenwich_Mean_Time) and [UTC](https://en.m.wikipedia.org/wiki/Coordinated_Universal_Time), see the links.
 
-简而言之，现在开始我会尽可能使用 [ISO 8601](https://en.m.wikipedia.org/wiki/ISO_8601) 表示时间。
+In short, from now on I'll use [ISO 8601](https://en.m.wikipedia.org/wiki/ISO_8601) to represent time whenever possible.
 
-使用 [时间戳](https://en.m.wikipedia.org/wiki/Timestamp) 是不好的：
+Using [timestamps](https://en.m.wikipedia.org/wiki/Timestamp) is not good:
 
-1. 标准上其表示整秒数，精度低 —— ISO 8601 支持秒数带有小数
-2. 有些情况毫秒数 Millisecond 和微秒 Microsecond 也被运用，就我曾保存过的一张照片其文件名就是以毫秒数保存的
-3. 32 位系统下会引发 [2038 年问题](https://en.m.wikipedia.org/wiki/Year_2038_problem)
-4. 人类不可读
+1. By the standard they represent whole seconds, so precision is low - ISO 8601 supports seconds with decimals
+2. In some cases milliseconds and microseconds are used as well; for instance, I once saved a photo whose filename was in milliseconds
+3. On 32-bit systems they cause the [year 2038 problem](https://en.m.wikipedia.org/wiki/Year_2038_problem)
+4. They aren't human-readable

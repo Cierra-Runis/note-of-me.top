@@ -3,26 +3,26 @@ date: '2024-07-10T15:48:00+08:00'
 id: MVYPGA
 ---
 
-# ArkUI 使用报告（二）
+# ArkUI Usage Report (2)
 
-不想说好话，因为鸿蒙 ArkUI 就是纯纯的一坨。
+I'm not in the mood to say anything nice, because HarmonyOS's ArkUI is a pure, unadulterated pile of crap.
 
-给目前自己接触过的大前端框架排个名的话：
+If I were to rank the frontend frameworks (in the broad sense) I've worked with so far:
 
-| 名次 |      框架       |                           备注                           |
-| :--: | :-------------: | :------------------------------------------------------: |
-|  1   |     Flutter     |                         当之无愧                         |
-|  2   |     SwiftUI     | 除了文档没有示例，代码格式化不舒服外，框架本身是没问题的 |
-|  3   |     Next.js     |                         前端的神                         |
-|  4   |    Electron     |       桌面端的神，但我不喜欢什么东西都是浏览器套壳       |
-|  5   |  React Native   |               页面路由麻烦，开发工具不方便               |
-|  6   | Jetpack Compose |                          半成品                          |
-|  7   |      ArkUI      |                          残次品                          |
+| Rank |    Framework    |                                            Remarks                                            |
+| :--: | :-------------: | :-------------------------------------------------------------------------------------------: |
+|  1   |     Flutter     |                                        Fully deserved                                         |
+|  2   |     SwiftUI     | Aside from docs without examples and unpleasant code formatting, the framework itself is fine |
+|  3   |     Next.js     |                                      The god of frontend                                      |
+|  4   |    Electron     |          The god of desktop, but I don't like everything being a browser in a shell           |
+|  5   |  React Native   |                 Page routing is a hassle, and the dev tools are inconvenient                  |
+|  6   | Jetpack Compose |                                         Half-finished                                         |
+|  7   |      ArkUI      |                                           Defective                                           |
 
-它的 IDE 弱智到什么程度呢？连最起码的变量类型都显示不对，Linter 诡异莫测完全不起作用，代码补全完全残废，连 Code Fix 也没有。
+How braindead is its IDE? It can't even display variable types correctly, which is the bare minimum. The linter is a complete mystery and does nothing at all, code completion is utterly crippled, and there isn't even a Code Fix.
 
-有人真要是能对这坨东西骄傲的说有多么厉害那还是屎吃多了不知道饭是咋样的。
+Anyone who can proudly go on about how awesome this pile of crap is has eaten so much shit that they've forgotten what food tastes like.
 
-状态管理是抄都抄不懂啊！就连最简单的父组件的给子组件传参，父组件的状态变化了不影响子组件，要多在子组件参数加上 `@Link` 注解，那这样我要是子组件有很多参数依赖是不是得把参数都加上 `@Link` 注解？那如此的话 [模板代码](https://en.wikipedia.org/wiki/Boilerplate_code) 量不就又上去了？
+As for state management, they couldn't even copy it properly! Take the simplest case of a parent component passing parameters to a child: when the parent's state changes, the child isn't affected, and you have to add an extra `@Link` annotation to the child's parameter. So if my child component depends on lots of parameters, do I have to add `@Link` to every one of them? And doesn't that just drive the amount of [boilerplate code](https://en.wikipedia.org/wiki/Boilerplate_code) right back up?
 
-完全不看好 ArkUI 未来的发展，希望早日暴毙。
+I have zero faith in ArkUI's future. May it drop dead soon.

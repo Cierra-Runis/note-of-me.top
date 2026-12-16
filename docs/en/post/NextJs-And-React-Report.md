@@ -3,66 +3,66 @@ date: '2024-03-28T13:52:05+08:00'
 id: DZXTHU
 ---
 
-# Next.js 和 React 使用报告
+# Next.js and React Usage Report
 
-使用报告系列开新坑了，今天要谈的是 [Next.js](https://nextjs.org/docs) 14。为什么是 14 呢，因为我从 14 学的，别叫。
+The usage report series is breaking new ground. Today's topic is [Next.js](https://nextjs.org/docs) 14. Why 14? Because that's the version I started learning with, so quit yelling.
 
-先做个介绍吧，最新的 Next.js 官网上其称自己为“The React Framework for the Web”，记得之前有多加一个“专为生产环境”的头衔，总之，人家是框架，开发的方方面面都体贴的为你想到了。
+Let me start with an introduction. On its latest website, Next.js calls itself "The React Framework for the Web". I remember it used to also carry the title "for production". Anyway, it's a framework, and it has thoughtfully considered every aspect of development for you.
 
-对了，可能还要再介绍 [React](https://react.dev/learn)，它自己介绍自己为“JavaScript library”，在我看来，它就是将原先命令式的 JavaScript 操作，改为了更加简约的声明式组件，提升了组件的复用性。
+Oh right, maybe I should introduce [React](https://react.dev/learn) too. It describes itself as a "JavaScript library". The way I see it, it turns what used to be imperative JavaScript operations into much more concise declarative components, making components more reusable.
 
-对，大学课程里教过我们使用 [jQuery](https://jquery.com) 来操作 HTML 元素，但这玩意怎么还没死啊？这不累死个人？这不老古董？
+Yes, our university courses taught us to manipulate HTML elements with [jQuery](https://jquery.com), but how is this thing still not dead? Isn't it exhausting? Isn't it an antique?
 
-以及，React 操作的是 [DOM](https://developer.mozilla.org/zh-CN/docs/Web/API/Document_Object_Model/Introduction) 节点，通过 `<Link>` 组件，其能在“跳转页面”时不再真正跳转页面，而是根据新获取的信息更新当前页面，直观来说就是浏览器左上角不再出现转圈圈的刷新图标，使单页应用成为可能。
+Also, what React manipulates is [DOM](https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model/Introduction) nodes. With the `<Link>` component, "navigating to another page" no longer really navigates; instead, the current page is updated with the newly fetched information. Put intuitively, the spinning refresh icon in the top-left corner of the browser no longer appears, which makes single-page applications possible.
 
-我是不是还要再解释一下什么是 [单页应用](https://developer.mozilla.org/zh-CN/docs/Glossary/SPA)（？）。
+Do I also need to explain what a [single-page application](https://developer.mozilla.org/en-US/docs/Glossary/SPA) is (?).
 
-## 非常好路由
+## Very Good Routing
 
-Next.js 一大好处就是基于文件系统的路由，它抹去了原 React 提供的注册路由的方案，以及其提供的动态路由。
+A major benefit of Next.js is its file-system-based routing, which does away with React's original approach of registering routes. Then there's the dynamic routing it provides.
 
-具体的不细讲，但我应该说明一点，就是即便 [React Native](https://reactnative.dev) 也有基于文件系统的动态路由，我也不会喜欢 React Native，因为移动端是移动端，网页是网页，如果真喜欢网页这一套，那还不如真就 WebView 跑网页完事。
+I won't go into detail, but I should make one thing clear: even though [React Native](https://reactnative.dev) also has file-system-based dynamic routing, I still won't like React Native. Mobile is mobile and the web is the web. If you really love the web way of doing things that much, you might as well just run a web page in a WebView and be done with it.
 
-## 组件设计
+## Component Design
 
-Next.js 是 React 的框架，所有为 React 开发的 UI 库都能在 Next.js 里使用（不像某个 React Native（指指点点.jpg））。
+Next.js is a framework for React, so every UI library developed for React can be used in Next.js (unlike a certain React Native (pointing-fingers.jpg)).
 
-之前和谢佬参赛时使用的是 [MUI](https://mui.com) 下的 [Joy UI](https://mui.com/joy-ui/getting-started)，但 React 的生态太广阔了，不局限于 Joy UI，自己转用了 [NextUI](https://nextui.org/docs/components/avatar) 和 [Ant Design](https://ant.design/components/overview-cn)，前者和开发 Next.js 的 Vercel 公司没有任何关系，但 UI 看起来很像，后者则是蚂蚁集团开发的。
+When I entered a competition with the great Xie, we used [Joy UI](https://mui.com/joy-ui/getting-started) from [MUI](https://mui.com). But React's ecosystem is too vast to stick to Joy UI, so I switched to [NextUI](https://nextui.org/docs/components/avatar) and [Ant Design](https://ant.design/components/overview). The former has nothing to do with Vercel, the company behind Next.js, though its UI looks very similar; the latter is developed by Ant Group.
 
-使用别人的组件基本上就按它们的文档来就行，它们提供的属性一般就足够了。
+When using other people's components, you can basically just follow their docs, and the props they provide are usually enough.
 
-但我们还是有自己写点样式的，这里就不得不提到 [Tailwind CSS](https://tailwindcss.com) 了。
+But we still write a bit of styling ourselves, and here I have to mention [Tailwind CSS](https://tailwindcss.com).
 
-## 组件的修改
+## Modifying Components
 
-内联样式如果使用 `style` 属性来配置，会变得极为冗长，Tailwind CSS 能大大改善这点，并对响应式的支持更好 —— 比如对界面大小的响应、暗黑模式的响应、打印状态的响应。
+Inline styles get extremely verbose when configured through the `style` attribute. Tailwind CSS improves this greatly, and has better support for responsiveness - for example, responding to screen size, dark mode, and print state.
 
-更不用说我不喜欢的外置 CSS 文件了。
+Not to mention external CSS files, which I don't like.
 
-## 服务器组件和客户端组件
+## Server Components and Client Components
 
-这我看过教程，但教程里的方法是 Next.js 14 之前的，我理解还是不太清楚，经常到了报错说要用 `"use client"` 时才反应过来。
+I've watched tutorials on this, but the approach in them predates Next.js 14, and I still don't understand it very clearly. Often I only catch on when an error tells me to use `"use client"`.
 
-这个还得再了解了解。
+I need to look into this some more.
 
-> [!TIP] 2025-01-05 18:48:20 补充
+> [!TIP] 2025-01-05 18:48:20 Addendum
 >
-> Minecraft 中也分为服务端 mod 和客户端 mod，服务端不能调用客户端才拥有的 API，类比之下，只要是依赖用户浏览器的内容，就应该使用 `"use client"`
+> Minecraft also has server-side mods and client-side mods, and the server can't call APIs that only the client has. By analogy, anything that depends on the user's browser should use `"use client"`
 
-## 状态管理和 Hook
+## State Management and Hooks
 
-React 本身有带 [状态管理](https://react.dev/learn/passing-data-deeply-with-context) 和一些简单的 [Hooks](https://react.dev/reference/react/hooks)，因为我在学 Flutter 时对 Flutter 本身自带的、也是通过 `context` 向上查找根组件保存的状态的 [状态管理](https://api.flutter.dev/flutter/widgets/InheritedWidget-class.html)，以及 [flutter_hooks](https://pub.dev/packages/flutter_hooks) 包里的 Hooks 有一些了解，或者说 Flutter 和 flutter_hooks 本身就从 React 学习了很多，我也就大致对 React 的状态管理和 Hooks 有了一些概念。
+React itself comes with [state management](https://react.dev/learn/passing-data-deeply-with-context) and some simple [Hooks](https://react.dev/reference/react/hooks). When learning Flutter, I picked up some understanding of Flutter's own built-in [state management](https://api.flutter.dev/flutter/widgets/InheritedWidget-class.html), which also uses `context` to look upward for state held by a root component, and of the Hooks in the [flutter_hooks](https://pub.dev/packages/flutter_hooks) package. Or rather, Flutter and flutter_hooks themselves learned a lot from React. So I already had a rough idea of React's state management and Hooks.
 
-具体深造还是得靠写项目的，原理可以不清楚，但总不可以不会用吗 —— 虽然说面试可能也会问到就是了。
+Going deeper still comes down to building projects. It's fine not to understand the principles, but you can't very well not know how to use it, can you - although they might ask about it in interviews too.
 
-和 Flutter 有社区的状态管理方案一样，React 也有其它的状态管理方案 —— [Redux](https://redux.js.org)（实际上 Flutter 社区就有 [同名包](https://pub.dev/packages/redux)），但我不会用。
+Just as Flutter has state management solutions from its community, React has others as well - [Redux](https://redux.js.org) (the Flutter community actually has a [package of the same name](https://pub.dev/packages/redux)), but I don't know how to use it.
 
-而且据谢佬说这东西太复杂了，给我推荐了 [zustand](https://github.com/pmndrs/zustand)，到时候都学学看就是了。
+And according to the great Xie, it's too complicated, and I was recommended [zustand](https://github.com/pmndrs/zustand) instead. I'll give them all a look when the time comes.
 
-而 Hooks 方面，我不太理解 `useEffect` 是用来干什么的，感觉 `useState` 就足够了 —— 我看 `useEffect` 的一个应用的网络请求，但我明显找到了一个更牛逼的 Hooks —— [useSWR](https://swr.vercel.app/zh-CN/docs/getting-started)，其也是由  Next.js 背后的同一团队创建的。
+As for Hooks, I don't quite understand what `useEffect` is for; `useState` feels like enough - I saw that one use of `useEffect` is network requests, but I've clearly found a far more badass Hook - [useSWR](https://swr.vercel.app/docs/getting-started), which was also created by the same team behind Next.js.
 
-真的非常有用这玩意。
+This thing is really, really useful.
 
-## 总结
+## Conclusion
 
-Next.js 和 React 的组合非常适合网页开发，可能之后学习 [Vue](https://vuejs.org) 的时候会再来一个它们间的对比，所以说本报告肯定会有第二期。
+The combination of Next.js and React is very well suited to web development. I may do a comparison between them when I learn [Vue](https://vuejs.org) later, so there will definitely be a second installment of this report.

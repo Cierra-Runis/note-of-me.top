@@ -3,42 +3,42 @@ date: '2025-09-14T00:05:13+08:00'
 id: BXMDGI
 ---
 
-# 编程语言杂谈
+# Rambling About Programming Languages
 
-大家好啊，今天来点大家想看的东西啊。
+Hello everyone, today here's something you all want to see.
 
-世界上有很多门编程语言，每门语言都有着自己的优缺点，使用场景也各不相同。国内教学一般会选择 C 语言作为入门语言，后面再教 Java、Python 等。自己写了这么久的代码，接触过不少语言，总归是有一些想法的，在此分享一下。注意，本文属于杂谈，行文较为随意。
+There are many programming languages in the world, each with its own strengths and weaknesses, and each suited to different scenarios. In China, C is usually chosen as the introductory language for teaching, followed by Java, Python, and so on. Having written code for this long and dealt with quite a few languages, I do have some thoughts, which I'll share here. Note that this article is a ramble, so the writing is fairly loose.
 
-我是初中开始对编程感兴趣的，于是购买了《C 语言从入门到精通》这本书 —— 然后写完 Hello World 就再也没看过了。只能说还是太小吧，思考能力还是不够，以及教材本身的落后。落后在哪我真的很难说，国内的大多数教材总是严重滞后于生产实际，这大家有目共睹。就开发工具来说，书中推荐的是 Visual Studio 6.0，我嘞个老东西啊。
+I became interested in programming in middle school, so I bought the book _C Language: From Beginner to Master_ (《C 语言从入门到精通》) - and after writing Hello World, I never opened it again. I guess I was just too young and couldn't think well enough yet, and the textbook itself was outdated. It's hard for me to say exactly where it was outdated, but most textbooks in China always lag badly behind real-world production, as everyone can plainly see. As for development tools, the book recommended Visual Studio 6.0. Good lord, what a relic.
 
-回到 C 语言本身，现在来谈一些缺点。是的，我其实并不喜欢 C 语言，虽说是高级语言，但它离底层实在是太近了，我觉得有点不够“高级”。
+Back to C itself, let me now talk about some of its shortcomings. Yes, I don't actually like C. It may be called a high-level language, but it really is too close to the metal, and I feel it isn't quite "high-level" enough.
 
-## 字符串
+## Strings
 
-C 语言中字符串的定义是这样的：
+In C, strings are defined like this:
 
 ```C
-char s[6] = {'H', 'e', 'l', 'l', 'o', '\0'}; // 定义长度为 6 的字符串
-char s2[5] = {'H', 'e', 'l', 'l', 'o'};      // 定义长度为 5 的字符串，未以 '\0' 结尾
+char s[6] = {'H', 'e', 'l', 'l', 'o', '\0'}; // Define a string of length 6
+char s2[5] = {'H', 'e', 'l', 'l', 'o'};      // Define a string of length 5, not terminated with '\0'
 ```
 
-在学 C 的时候，我就觉得字符串的处理实在是太麻烦了。C 语言中没有专门的字符串类型，字符串其实就是字符数组，结尾用一个特殊的空字符 `\0` 来标识结束。为什么？因为 C 语言是支持越界访问数组的，没有 `\0` 就不知道字符串在哪结束。
+When I was learning C, I already felt that handling strings was just too much trouble. C has no dedicated string type. A string is really just a character array, with a special null character `\0` at the end to mark where it stops. Why? Because C allows out-of-bounds array access, and without `\0` there's no way to know where the string ends.
 
-我们来对比一下 Python 中用 `list` 来模拟字符串的例子：
+Let's compare it with an example that simulates a string using a `list` in Python:
 
 ```Python
-s = ['H', 'e', 'l', 'l', 'o']                # 定义长度为 5 的字符串
+s = ['H', 'e', 'l', 'l', 'o']                # Define a string of length 5
 ```
 
-如果我们访问第六个元素 `s[5]{:py}`，Python 会抛出一个 `IndexError` 异常，告诉我们索引超出了范围。而在 C 语言中，访问 `s[5]{:c}` 我们能知道字符串该结束了，而访问 `s2[5]{:c}` 直接就是 [未定义行为](https://en.wikipedia.org/wiki/Undefined_behavior) 了，很可能出现安全漏洞和崩溃。
+If we access the sixth element `s[5]{:py}`, Python raises an `IndexError` exception telling us the index is out of range. In C, accessing `s[5]{:c}` tells us the string should end there, while accessing `s2[5]{:c}` is straight-up [undefined behavior](https://en.wikipedia.org/wiki/Undefined_behavior), which may well lead to security vulnerabilities and crashes.
 
-YouTube 视频 [The worst programming language of all time](https://www.youtube.com/watch?v=7fGB-hjc2Gc) 喷了两个小时的 C++，我要笑死了。
+The YouTube video [The worst programming language of all time](https://www.youtube.com/watch?v=7fGB-hjc2Gc) trashes C++ for two whole hours. I'm dying of laughter.
 
-其实，正如 [Rust 程序设计语言](https://doc.rust-lang.org/stable/book/ch08-02-strings.html#strings-are-not-so-simple) 所说，字符串并不简单。你还需要去处理编码、Unicode 等问题，我想很少有人没有见到一堆乱码。
+In fact, as [The Rust Programming Language](https://doc.rust-lang.org/stable/book/ch08-02-strings.html#strings-are-not-so-simple) says, strings are not so simple. You also have to deal with encodings, Unicode, and so on. I doubt there are many people who have never run into a pile of garbled text.
 
-## 修改传入的参数
+## Modifying Arguments Passed In
 
-先说结论：我坚决反对修改传进来的值。这种做法既不直观，也不安全，更违背了函数式编程的基本原则。
+Conclusion first: I'm firmly against modifying values that are passed in. It's neither intuitive nor safe, and it goes against the basic principles of functional programming.
 
 ```TypeScript
 export const authOptions: NextAuthOptions = {
@@ -72,46 +72,46 @@ export const authOptions: NextAuthOptions = {
 };
 ```
 
-在 C 语言中，参数传递有两种方式：按值传递和按指针传递。按值传递还好，至少不会影响到原始数据。但是按指针传递就麻烦了，你永远不知道一个函数会不会偷偷地修改你传进去的参数。
+In C, there are two ways to pass arguments: by value and by pointer. Passing by value is fine, since at least it doesn't affect the original data. But passing by pointer is trouble: you never know whether a function will secretly modify the arguments you pass in.
 
 ```C
 void mysterious_function(int *arr, int size) {
-    // 这个函数做了什么？
-    // 它会修改数组内容吗？
-    // 只有看实现才知道！
+    // What does this function do?
+    // Will it modify the contents of the array?
+    // You only find out by reading the implementation!
 }
 ```
 
-这种设计带来的问题是显而易见的：
+The problems this design brings are obvious:
 
-1. 可读性差：仅从函数调用无法判断参数是否会被修改
-2. 调试困难：当数据被意外修改时，很难追踪到是哪个函数干的
-3. 副作用泛滥：函数不再是纯函数，而是充满了副作用的“黑盒”
+1. Poor readability: you can't tell from the call alone whether an argument will be modified
+2. Hard to debug: when data is modified unexpectedly, it's hard to trace which function did it
+3. Rampant side effects: functions are no longer pure, but "black boxes" full of side effects
 
-更要命的是，C 语言没有 `const` 关键字的严格限制（早期版本），也没有明确的输入输出参数标记。你拿到一个函数，完全不知道它会对你的数据做什么。
+What's worse, C has no strict enforcement through the `const` keyword (in early versions), nor any explicit markers for input and output parameters. You get hold of a function, and you have absolutely no idea what it will do to your data.
 
-## undefined 还是 null？
+## undefined or null?
 
-在 JavaScript/TypeScript 中，我们有 `undefined` 和 `null`，他们到底有什么区别？我从接触到 JavaScript/TypeScript 开始就一直搞不清楚。
+In JavaScript/TypeScript, we have `undefined` and `null`. What exactly is the difference between them? I've never been able to figure it out since I first touched JavaScript/TypeScript.
 
-直到我认识到 `Map` 这个数据结构，才在获取值时发现了两者的区别：
+It wasn't until I got to know the `Map` data structure that I discovered the difference between the two when getting values:
 
-## 糟糕的 NullPointerException
+## The Awful NullPointerException
 
-Java 语言中，`NullPointerException`（简称 NPE）是最常见的运行时错误之一。NPE 通常发生在你试图访问一个为 `null` 的对象的成员或方法时。
+In Java, `NullPointerException` (NPE for short) is one of the most common runtime errors. An NPE usually occurs when you try to access a member or method of an object that is `null`.
 
 ```Java
 String str = null;
-int length = str.length(); // 这里会抛出 NullPointerException
+int length = str.length(); // This will throw a NullPointerException
 ```
 
-NPE 的问题在于它通常是在运行时才被发现的，这使得调试变得非常困难。更糟糕的是，NPE 可能会在程序的任何地方发生，导致程序崩溃或产生不可预期的行为。
+The problem with NPEs is that they're usually only discovered at runtime, which makes debugging very difficult. Worse still, an NPE can occur anywhere in a program, causing it to crash or behave unpredictably.
 
-## 提前结束
+## Early Return
 
-我直接拿一段 [真实的代码](https://github.com/vuejs/vitepress/issues/3093#issuecomment-2840860942)，然后把改完的版本贴出来吧，自己看看区别就懂了。
+I'll just take a piece of [real code](https://github.com/vuejs/vitepress/issues/3093#issuecomment-2840860942) and post my revised version after it. Look at the difference yourself and you'll get it.
 
-原版：
+Original:
 
 ```TypeScript
 export const inlineHighlightPlugin = (md) => {
@@ -136,7 +136,7 @@ export const inlineHighlightPlugin = (md) => {
 };
 ```
 
-改版：
+Revised:
 
 ```TypeScript
 export const inlineHighlightPlugin = (md) => {

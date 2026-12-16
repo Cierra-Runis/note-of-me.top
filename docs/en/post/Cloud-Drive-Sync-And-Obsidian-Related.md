@@ -3,66 +3,66 @@ date: '2023-01-02T23:58:49+08:00'
 id: TPUGYY
 ---
 
-# 云盘同步及 Obsidian 相关
+# Cloud Drive Sync and Obsidian
 
-之前在某个直播间看到有人在用一个看起来又是很新的玩意写 Markdown 于是非常好奇的下载了 [Obsidian](https://obsidian.md)，在看到官方的同步价格贵的一批之后在直播间里进行吐槽获得了能自搭同步的情报，于是进行一个 iCloud 的利用～
+A while ago, in some livestream, I saw someone writing Markdown in what looked like yet another shiny new thing, so out of curiosity I downloaded [Obsidian](https://obsidian.md). After seeing that the official sync was expensive as hell, I complained about it in the chat and got the tip that you can set up syncing yourself. And so, time to put iCloud to use~
 
-## iCloud 与 Obsidian
+## iCloud and Obsidian
 
-具体来说，苹果官方在 Windows 端推出了个 [云盘同步工具](https://www.microsoft.com/store/productId/9PKTQ5699M62)，安装登陆后就能在电脑上看到已和 iPad 文件管理器中同步了的 iCloud 云盘一项，在 iPad 端的 Obsidian 软件里选择在 iCloud 创建仓库后，便能在 iCloud 云盘里看到 Obsidian 文件夹，进行软件配置、文件创建、修改、删除都会很快同步，当然 iCloud 有时抽风给你在那把文件高高挂起也不是不可能 😡。
+Specifically, Apple has released an official [cloud drive sync tool](https://www.microsoft.com/store/productId/9PKTQ5699M62) for Windows. Once it's installed and you've logged in, an iCloud Drive entry appears on your computer, synced with the Files app on the iPad. If you choose to create a vault in iCloud in Obsidian on the iPad, the Obsidian folder then shows up in iCloud Drive, and app settings as well as file creation, modification, and deletion all sync quickly. Of course, it's not impossible for iCloud to act up now and then and leave your files hanging there 😡.
 
-个人觉得每月给 iCloud 交的 6 块钱特别的值，便宜好用就是值 —— 于是这同步空间可不能浪费，把自己原先囤积在电脑上的图片、音乐、文件都传了上来，算是减轻了因装了很多开发工具而臃肿不堪的电脑的压力。
+Personally, I think the CNY 6 I pay for iCloud every month is totally worth it. Cheap and good is what worth it means - so this storage can't go to waste. I uploaded the pictures, music, and files I'd been hoarding on my computer, which took some pressure off a machine already bloated with all the development tools I'd installed.
 
-> [!TIP] 2025-01-05 21:51:25 补充
+> [!TIP] 2025-01-05 21:51:25 Addendum
 >
-> 已转向 Google Drive，并放弃使用 Obsidian
+> I've since switched to Google Drive and given up on Obsidian
 
-哦，原先想着自己的一些“私密文件”也传上来方便些，但因为 **举头三尺有神明**，铁拳还是有可能砸到云上贵州的，所以转向了其他云盘。
+Oh, and I'd originally thought it'd be convenient to upload some of my "private files" too, but since **the gods are watching three feet above your head**, the iron fist could still come down on Guizhou-on-the-Cloud (云上贵州, the company that runs iCloud in mainland China), so I turned to another cloud drive.
 
 ## Google Drive
 
-Google Drive 因为一些懂得都懂的原因，是不能直接访问的，那么这里就可以很好保存“私密文件”。毕竟自己鉴赏这些东西时，也会同时使用技术手段进行一个维基百科的查、用 iPad 里特别好的 GoodNotes 进行一个笔记的做，也就给 GoodNotes 的备份网盘设定成了 Google Drive ～
+Google Drive can't be accessed directly, for reasons that those who know, know, which makes it a fine place to keep "private files". After all, when I'm appreciating these things, I'm also using technical means to look things up on Wikipedia, and taking notes in GoodNotes, which is especially good on the iPad. So I set GoodNotes' backup drive to Google Drive too~
 
-## OneDrive 与 MaterialFiles 和 FolderSync
+## OneDrive with MaterialFiles and FolderSync
 
-前面主要还是关注 iPad 和 Windows 之间的文件同步，但很明显 Android 阵营也有话说。
+So far I've mainly focused on syncing files between iPad and Windows, but clearly the Android camp has something to say as well.
 
-自己有在玩 [osu!](https://osu.ppy.sh)，它有官方 [stable](https://osu.ppy.sh/home/download) 版、[lazer](https://osu.ppy.sh/wiki/zh/Help_centre/Upgrading_to_lazer) 版，[MATRIX-夜翎](https://space.bilibili.com/305637715) 从 lazer 版 fork 出来所维护的 [mfosu](https://github.com/MATRIX-feather/osu) 版，摆烂好久都不更新再这样下去什么时候我自己 fork 一个来更新的 [osu!droid](https://github.com/osudroid/osu-droid) 版，其中我玩的是 Windows 上的 stable 版和 Android 上的 osu!droid 版。它们很好的一点就是文件层次是互通的，简单同步俩者的 `Songs` 文件夹即可。
+I play [osu!](https://osu.ppy.sh). It has the official [stable](https://osu.ppy.sh/home/download) version, the [lazer](https://osu.ppy.sh/wiki/en/Help_centre/Upgrading_to_lazer) version, the [mfosu](https://github.com/MATRIX-feather/osu) version that [MATRIX-夜翎](https://space.bilibili.com/305637715) forked from lazer and maintains, and the [osu!droid](https://github.com/osudroid/osu-droid) version, which has been slacking off without an update for ages and if this goes on one of these days I'm going to fork it and update it myself. Of these, I play stable on Windows and osu!droid on Android. One nice thing about them is that their file structures are compatible, so simply syncing the two `Songs` folders is enough.
 
-> [!TIP] 2024-06-10 20:45:00 补充
+> [!TIP] 2024-06-10 20:45:00 Addendum
 >
-> 现 Windows 已转向 lazer 版，且 lazer 版的铺面文件系统已经不一样了，不能简单同步
+> I've now switched to lazer on Windows, and lazer's beatmap file system is different, so simple syncing no longer works
 
-可就是这么简单的方案实现起来也很累人。
+But even such a simple plan turned out to be exhausting to carry out.
 
-首先需要选择同步云盘，因为 iCloud 没有支持安卓，且 Google Drive 需要那样的技术手段，便考虑别的方法。
+First I had to choose a cloud drive to sync with. iCloud doesn't support Android, and Google Drive requires those technical means, so I considered other options.
 
-在这里其实有另一套方案，这里我没有继续下去的原因就是有点晕人，再就是速度有点慢，但姑且也作一个记录。在 bilibili 里也能看见有介绍 [Syncthing](https://syncthing.net) 这款软件的视频，特点是 [P2P](https://en.wikipedia.org/wiki/Peer-to-peer) 安全迅速（存疑），设定双设备相互加对方好友并都设置目标文件夹后，只要连接成功就会开始同步，只可惜我这边连接不稳定 —— 仔细想想这也并不是很符合我的使用场景，这要求俩者都在线且成功连接，所以也就放弃了。
+There's actually another approach here. I didn't go on with it because it made my head spin a bit, and it was also a little slow, but I'll make a note of it anyway. On bilibili you can also find videos introducing a piece of software called [Syncthing](https://syncthing.net). Its selling point is [P2P](https://en.wikipedia.org/wiki/Peer-to-peer), secure and fast (doubtful). Once two devices have added each other as friends and both have set a target folder, syncing starts as soon as they connect. Sadly, the connection was unstable on my end - and come to think of it, this doesn't really fit my use case, since it requires both to be online and successfully connected. So I gave up on it.
 
-兜兜转转还得是微软的 OneDrive，在 PowerShell 使用：
+After going around in circles, it had to be Microsoft's OneDrive after all. In cmd, run:
 
 ```PowerShell
 cmd /c mklink /d "D:\OneDrive\Songs" "D:\osu\Songs"
 ```
 
-创建链接使 `D:\OneDrive` 这个我个人设定的 OneDrive 文件夹（默认在哪来着不记得了）里出现一个 `Songs` 文件夹，进去一看好家伙是 `D:\osu\Songs` 里的东西，这样 Windows 方面成功。
+This creates a link so that a `Songs` folder shows up in `D:\OneDrive`, the OneDrive folder I set myself (I don't remember where the default one is). Step inside and, whoa, it's the stuff from `D:\osu\Songs`. That's the Windows side sorted.
 
-问题出在 Android 方面，这边比 iCloud 不能自选任意文件夹同步更屑，连在文件管理器里都不显示 ——
+The trouble is on the Android side. This is even crappier than iCloud not letting you choose arbitrary folders to sync: it doesn't even show up in the file manager -
 
-> 这里需点明的是不同安卓手机的文件管理器不一样，但自 Android 13 开始都是用底层的文件管理器才能打开 `data` 文件夹，在这个底层文件管理器里能看到 OneDrive 网盘，但也没什么用，没法管任意文件夹。
+> I should point out that file managers differ between Android phones, but starting with Android 13 they all need the low-level file manager to open the `data` folder. You can see the OneDrive drive in that low-level file manager, but it's not much use, since it can't manage arbitrary folders.
 
-经过一系列的搜索，这里推荐 [MaterialFiles](https://github.com/zhanghai/MaterialFiles) 作文件管理器，[FolderSync](https://play.google.com/store/apps/details?id=dk.tacit.android.foldersync.lite) 作文件同步管理器。
+After a good deal of searching, I recommend [MaterialFiles](https://github.com/zhanghai/MaterialFiles) as the file manager and [FolderSync](https://play.google.com/store/apps/details?id=dk.tacit.android.foldersync.lite) as the file sync manager.
 
-前者是特别简洁的一款使用 [Material Design](https://m3.material.io) 风格的文件管理器，其几大特点分别是：
+The former is an especially clean file manager in the [Material Design](https://m3.material.io) style. Its main features are:
 
-- 能直接访问 `data` 文件夹
-- 能使用 FTP 远程访问
-- 安装包体积小至 8 MB，占用不超 20 MB
+- Direct access to the `data` folder
+- Remote access over FTP
+- A package as small as 8 MB, taking up no more than 20 MB
 
-简而言之非常好用～
+In short, it's really great~
 
-后者则是能自选任意文件夹和超多同步云盘服务的文件同步管理器，具体的不介绍了，创建“文件夹对”进行文件同步即可 —— 虽然我文件快两万个同步起来确实有些吃力就是了。
+The latter is a file sync manager that lets you choose any folder and supports a huge number of cloud services. I won't go into detail; just create a "folder pair" to sync files - although with my nearly twenty thousand files, it does struggle a bit.
 
-## 总结
+## Conclusion
 
-苹果的东西在它自家用起来是很方便的，安卓的好处是自定义程度很高～什么 Windows？再好不过啦！
+Apple's stuff is very convenient within its own family, and the good thing about Android is how customizable it is~ Windows, you say? Couldn't be better!

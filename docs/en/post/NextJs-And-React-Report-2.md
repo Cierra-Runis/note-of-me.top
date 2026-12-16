@@ -3,62 +3,62 @@ date: '2024-12-15T22:59:00+08:00'
 id: PTXJTS
 ---
 
-# Next.js 和 React 使用报告（二）
+# Next.js and React Usage Report (2)
 
-咳咳，本博客已经转向 Next.js，足以证明 Next.js 框架的先进（自卖自夸）。
+Ahem. This blog has now moved to Next.js, which is ample proof of how advanced the Next.js framework is (says I, singing my own praises).
 
-遗憾的是至今都没有对 Vue 感兴趣，所以本期使用报告并不会有那样的对比，但还是有别的内容的。
+Regrettably, I still haven't become interested in Vue, so this usage report won't include that comparison, but there's other content.
 
 ## Vercel
 
-之前自己的博客是搭建在 [GitHub Pages](https://pages.github.com) 上的，而 GitHub Pages 是一个静态网页托管平台，这说明网页的内容是静态的，这很适合博客这一类更新频率低，不需要用户登录交互的场景。
+My blog used to be hosted on [GitHub Pages](https://pages.github.com). GitHub Pages is a static web hosting platform, meaning that the content of the pages is static, which is a great fit for things like blogs that are updated infrequently and don't need user logins or interaction.
 
-这次转向 [Vercel](https://vercel.com) 单纯是因为其对 Next.js 有很好的支持 —— 因为 Vercel 就是搞 Next.js 的那群人做出来的。
+I moved to [Vercel](https://vercel.com) this time purely because of its great support for Next.js - because Vercel was made by the very same people who make Next.js.
 
-可玩性比 GitHub Pages 要高多了，不局限于原先的 [Hexo 框架](https://hexo.io) 和 [Butterfly 主题](https://butterfly.js.org)，任何地方都能自己去设计。
+There's much more to play with than on GitHub Pages. No longer confined to the old [Hexo framework](https://hexo.io) and [Butterfly theme](https://butterfly.js.org), I can design every part of it myself.
 
-Vercel 还提供了 [Analytics](https://vercel.com/docs/analytics) 和 [Speed Insight](https://vercel.com/docs/speed-insights) 功能，可以查看网页状态，开箱即用非常方便。
+Vercel also provides [Analytics](https://vercel.com/docs/analytics) and [Speed Insight](https://vercel.com/docs/speed-insights), which let you check the status of your site. They work out of the box and are very convenient.
 
-其实之前也想用 GitHub Actions 来监视仓库变化，以自动构建、部署网页，但总之还是麻烦的，后面不了了之。而 Vercel 在链接到 GitHub 仓库后就能自动 CI/CD，极度方便线上做一些简单的改变 —— 用 GitHub 客户端写个 [MDX](https://mdxjs.com) 的事。
+I'd actually also thought about using GitHub Actions to watch the repository for changes and automatically build and deploy the site, but it was a hassle, and the idea quietly fizzled out. Vercel, on the other hand, does CI/CD automatically once linked to a GitHub repository, which makes simple online changes extremely convenient - it's just a matter of writing some [MDX](https://mdxjs.com) in the GitHub app.
 
 ## International
 
-国际化一直是我很喜欢做的一件事，[Mercurius](https://github.com/Cierra-Runis/mercurius) 就实现了 en、zh-CN、ja 三种语言，我也想博客支持多语言。
+Internationalization has always been something I love doing. [Mercurius](https://github.com/Cierra-Runis/mercurius) supports three languages: en, zh-CN, and ja, and I'd like my blog to support multiple languages too.
 
-国际化的资料还是比较少，直到 Next.js 15 才内置了这个功能（存疑）—— 虽然说在此之前我也不知道国际化是个什么情况就是了。
+There's still relatively little material on internationalization, and it wasn't until Next.js 15 that this feature was built in (doubtful) - although before that I had no idea what internationalization was all about either.
 
-其实我一度想用 [Docusaurus](https://docusaurus.io) 来搭建博客，但正如前面提到的，不想被某个框架局限，最终还是决定自己搭建。
+At one point I actually wanted to build the blog with [Docusaurus](https://docusaurus.io), but as I mentioned earlier, I didn't want to be confined by any particular framework, so in the end I decided to build it myself.
 
-但这也带来了一个问题，该如何对 MDX 内容进行国际化？目前我还没有想到一个好方法。
+But this also brought up a question: how do I internationalize MDX content? I haven't come up with a good approach yet.
 
-## 字体
+## Fonts
 
-前面的国际化同样会带来一个问题，如何对字体进行国际化。要知道汉字在不同的国家和地区会有不同的字形……
+The internationalization above brings up another question: how to internationalize fonts. Chinese characters, after all, have different glyph shapes in different countries and regions...
 
-总之先摸鱼了，优先度比较低的 Issue 总是这样，被忽略，被拖延……
+Anyway, I'll slack off for now. Low-priority issues are always like this: ignored, put off...
 
 ## NextUI
 
-我很喜欢 [NextUI](https://nextui.org) 这个 UI 库，其更新频度挺高的，可惜目前我重写博客的时机好像有点不太好，卡在 Next.js 14 到 15、[Tailwind CSS](https://tailwindcss.com) 从 v3 到 v4、NextUI 更新 v2.6 版本、ESLint 结束 v8.x 版本维护的这个时间点，许多从网上找的教程还是基于老版本的，也就带来了不便。
+I really like [NextUI](https://nextui.org) as a UI library, and it's updated quite frequently. Unfortunately, I seem to have picked a slightly bad time to rewrite my blog: right when Next.js was going from 14 to 15, [Tailwind CSS](https://tailwindcss.com) from v3 to v4, NextUI was releasing v2.6, and ESLint was ending maintenance of v8.x. Many of the tutorials I found online were still based on older versions, which caused some inconvenience.
 
-好像有点偏题了，说回 UI。
+I seem to have drifted off topic a bit. Back to UI.
 
-我不会设计颜色，或者说我想要使用的颜色很难去找到一个好看的色盘：
+I don't know how to design colors, or rather, it's hard to find a good-looking palette for the color I want to use:
 
-就以彩虹上出现的七种颜色来说，红色用于 Error，橙色用于 Warning，绿色用于 Success，蓝色用于 Primary，紫色用于 Secondary。但我一旦想把橙色作为 Primary，一下就很难设计一个好看、直观的色盘了。
+Take the seven colors of the rainbow: red is used for Error, orange for Warning, green for Success, blue for Primary, and purple for Secondary. But as soon as I want orange as Primary, it suddenly becomes very hard to design a palette that's both good-looking and intuitive.
 
-对于背景色，我直接抄的 [One Dark Pro](https://binaryify.github.io/OneDark-Pro) 的颜色，这真的好看吧。
+For the background color, I straight up copied [One Dark Pro](https://binaryify.github.io/OneDark-Pro). It really does look good, doesn't it?
 
-还有一点，我已经很久没使用亮色模式了，所以对于设计出的亮色模式下的配色，我是极度的感到不适应……
+Another thing: I haven't used light mode in a very long time, so I feel extremely uncomfortable with the light mode color scheme I came up with...
 
-其实博客只想支持暗色模式的，但 ~~挑战自己，逆境翻盘~~ 这就当作是学习了 —— 实际上还不应该拘泥于 light 和 dark 两种模式，多主题不是更好？
+I actually only wanted the blog to support dark mode, but ~~challenge yourself, turn the tables~~ I'll count this as learning - in fact, we shouldn't even be stuck with just light and dark. Wouldn't multiple themes be better?
 
-## 包管理器
+## Package Managers
 
-目前我使用的是 [yarn v4](https://yarnpkg.com) 版本，目前我还是挺喜欢这个包管理器的，但像是 [pnpm](https://pnpm.io)、[bun](https://bun.sh) 我也非常想尝试，什么时候会转向 pnpm 或者 bun 也说不定，特别是 bun，一个挺厉害的 JavaScript 运行时，还加了很多好东西……
+I'm currently using [yarn v4](https://yarnpkg.com), and I quite like it as a package manager, but I'd also love to try things like [pnpm](https://pnpm.io) and [bun](https://bun.sh). There's no telling when I might switch to pnpm or bun, especially bun, a pretty impressive JavaScript runtime with lots of goodies added...
 
-但我之前在 Windows 安装后升级出了一点问题来着，也就暂时搁置了。
+But I ran into some trouble upgrading it after installing it on Windows, so I've shelved it for now.
 
-## 总结
+## Conclusion
 
-Next.js 确实是很不错的网页前端框架，别急，与 Vue 的对比总会来的，实际上，我已经对 Vue 有一点看法了，按下不表喵。
+Next.js really is a very nice web frontend framework. Don't rush me, the comparison with Vue will come eventually. In fact, I already have some opinions about Vue, but I'll keep those to myself for now, meow.

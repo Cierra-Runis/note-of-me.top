@@ -5,7 +5,7 @@ id: FOGEGY
 
 # Tailscale and Self-Hosting
 
-In [Multi-Device Collaboration and Customization](./Multi-Device-Collaboration-And-Customize.md) I mentioned buying a [Mac mini M4](./Multi-Device-Collaboration-And-Customize.md#mac-mini-m4), and later I also [used the Mac mini as my Minecraft server](./SSH.md#奔向-ssh). Not that I've been playing much Minecraft lately, though I have been playing the newly released [Minecraft Dungeons II](https://store.steampowered.com/app/1912410/Minecraft_Dungeons_II).
+In [Multi-Device Collaboration and Customization](./Multi-Device-Collaboration-And-Customize.md) I mentioned buying a [Mac mini M4](./Multi-Device-Collaboration-And-Customize.md#mac-mini-m4), and later I also [used the Mac mini as my Minecraft server](./SSH.md#onward-to-ssh). Not that I've been playing much Minecraft lately, though I have been playing the newly released [Minecraft Dungeons II](https://store.steampowered.com/app/1912410/Minecraft_Dungeons_II).
 
 I never really wanted to keep my photos and videos on Google Photos, and I wanted to put this Mac mini to good use, so I decided to self-host [immich](https://github.com/immich-app/immich). It's practically a replica of Google Photos, and its mobile app is even written in Flutter, which I know well 😋. A project after my own heart. So, in whichever month of this year it was, I downloaded everything from Google Photos and moved it over to my self-hosted immich.
 

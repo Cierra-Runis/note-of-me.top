@@ -3,34 +3,34 @@ date: '2023-01-04T23:22:41+08:00'
 id: GHDYWL
 ---
 
-# 有关符号链接的小问题
+# A Small Issue with Symbolic Links
 
-## 符号链接与云盘同步
+## Symbolic Links and Cloud Drive Sync
 
-在之前的 [云盘同步及 Obsidian 相关](./Cloud-Drive-Sync-And-Obsidian-Related) 文章里有提到：
+In my earlier article, [Cloud Drive Sync and Obsidian](./Cloud-Drive-Sync-And-Obsidian-Related), I mentioned:
 
-> 兜兜转转还得是微软的 OneDrive，在 cmd 使用：
+> After going around in circles, it had to be Microsoft's OneDrive after all. In cmd, run:
 >
 > ```Bash
 > mklink /d "D:\OneDrive\Songs" "D:\osu\Songs"
 > ```
 >
-> 创建链接使 `D:\OneDrive` 这个我个人设定的 OneDrive 文件夹（默认在哪来着不记得了）里出现一个 `Songs` 文件夹，进去一看好家伙是 `D:\osu\Songs` 里的东西，这样 Windows 方面成功。
+> This creates a link so that a `Songs` folder shows up in `D:\OneDrive`, the OneDrive folder I set myself (I don't remember where the default one is). Step inside and, whoa, it's the stuff from `D:\osu\Songs`. That's the Windows side sorted.
 
-其中使用的指令创建了一个符号链接，其中真正的文档处在后者 `D:\osu\Songs` 中，而前者 `D:\OneDrive\Songs` 是指向后者的一个符号链接，注意前者原先是不能存在 `Songs` 文件夹的，否则无法创建符号链接。
+The command used there creates a symbolic link. The actual files live in the latter, `D:\osu\Songs`, while the former, `D:\OneDrive\Songs`, is a symbolic link pointing to the latter. Note that a `Songs` folder must not already exist at the former, otherwise the symbolic link can't be created.
 
-这种方案这会引发 OneDrive 无法正确显示是否已同步文件的问题，解决办法是先转移文件到别的地方，右键删除符号链接：
+This approach causes OneDrive to fail to correctly show whether files have been synced. The fix is to first move the files somewhere else, then right-click and delete the symbolic link:
 
-> 在网上查询了许多方法都不管用，会出现删除后无法创建同名文件夹，文件夹会自动添加 `2` 后缀的 bug，感觉没死一样阴魂不散。
+> I looked up many methods online and none of them worked. There's a bug where, after deletion, you can't create a folder with the same name: the folder automatically gets a `2` suffix. It's like the thing never died and keeps haunting you.
 >
-> 解决办法是直接将符号链接改名为一串极度不会重复的名称（乱打即可）后右键删除，这样就能新建同名文件夹
+> The fix is to rename the symbolic link to a string that's extremely unlikely to ever repeat (just mash the keyboard), and then right-click and delete it. After that, you can create a folder with the same name
 
-并将文件转移至网盘，再使用 `mklink /d "D:\osu\Songs" "D:\OneDrive\Songs"` 即可。
+Then move the files to the cloud drive and run `mklink /d "D:\osu\Songs" "D:\OneDrive\Songs"`, and you're done.
 
-## 符号链接与 VS Code 和 Git
+## Symbolic Links, VS Code, and Git
 
-根据以上步骤网盘存储真实数据，使用处使用符号链接将我项目里的 `_post` 文件夹改为指向 iCloud 里的 `帖子` 文件夹后，用 VS Code 打开项目文件夹会看到 `_post` 文件夹后提示这是一个符号链接，和平常一样没有任何问题。
+Following the steps above - the cloud drive stores the real data, and a symbolic link is used wherever it's needed - I changed the `_post` folder in my project to point to the `帖子` ("Posts") folder in iCloud. When I open the project folder in VS Code, there's a hint after the `_post` folder saying it's a symbolic link, and everything works as usual without any problems.
 
-但问题出现在 Git 同步上，`git push` 后并不会将符号链接所指向的文件夹上传至 GitHub，而是符号链接本身。
+The problem shows up in Git syncing: after `git push`, what gets uploaded to GitHub is not the folder the symbolic link points to, but the symbolic link itself.
 
-对于我来说这并不影响，因为我使用 `.release_tool/main.py` 进行构建并发布至两个仓库 —— 一个是源文件仓库，一个是构建后的 GitHub Pages 仓库。
+For me this doesn't matter, because I use `.release_tool/main.py` to build and publish to two repositories - one for the source files, and one for the built GitHub Pages site.

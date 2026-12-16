@@ -3,224 +3,224 @@ date: '2025-03-25T01:45:57+08:00'
 id: EBGSQV
 ---
 
-# 多设备协同与自定义
+# Multi-Device Collaboration and Customization
 
-大家好啊，今天来点大家想看的东西啊。
+Hello everyone, today here's something you all want to see.
 
 ![otto](./image/otto.gif)
 
-一人多设备的情况已经很常见了，在此分享一下自己的多设备协同体验。
+It's already very common for one person to own multiple devices. Here I'll share my own experience of multi-device collaboration.
 
-## 设备清单
+## Device List
 
-|    设备    |             型号             |                                            简要备注                                             |
-| :--------: | :--------------------------: | :---------------------------------------------------------------------------------------------: |
-|    手机    |         [Redmi K70]          |                                       单 USB-C；蓝牙 5.4                                        |
-|    手机    |     [iPhone 16 Pro Max]      |                                   单 USB-C 10 Gb/s；蓝牙 5.3                                    |
-|  ~~平板~~  | ~~[iPad Pro 11-inch (3rd)]~~ |                                ~~单雷雳 4 可 DP 1.4；蓝牙 5.0~~                                 |
-|    平板    |   [iPad Pro 11-inch (M5)]    |                                   单雷雳 4 可 DP 1.4；蓝牙 6                                    |
-|  ~~Mac~~   |      ~~[Mac mini M2]~~       |                     ~~双雷雳 4 可 DP 1.4；双 USB-A；单 HDMI 2.0；蓝牙 5.3~~                     |
-|    Mac     |        [Mac mini M4]         |                 正双 USB-C 10 Gb/s；反三雷雳 4 可 DP 1.4；单 HDMI 2.1；蓝牙 5.3                 |
-| 笔记本电脑 |     [拯救者 R7000P 2021]     |        单 HDMI 2.1；双 USB-C 10 Gb/s 可 DP 1.4，其一 PD 100 W；四 USB-A 5 Gb/s；蓝牙 5.1        |
-|  蓝牙耳机  |       [AirPods Pro II]       |                                       单 USB-C；蓝牙 5.3                                        |
-|   显示器   |    泰坦军团 P2SA2V 4K@144    | 单 DP 1.4 双 HDMI 2.1 均 DSC；单 USB-C 可 DP 1.2、PD 65 W，单 USB-B，其一作双 USB-A 5 Gb/s 上行 |
-|    键盘    |   狼蛛客制化旗舰 F99 系列    |   单 USB-C，回报率 1000 Hz；蓝牙 5.0，回报率 125 Hz；无线 2.4G，回报率 1000 Hz；电池 8000 mAh   |
-|    鼠标    |        罗技 G502 HERO        |                                   按键宏编程；双模式疾速滚轮                                    |
+|      Device       |                Model                |                                                               Brief Notes                                                               |
+| :---------------: | :---------------------------------: | :-------------------------------------------------------------------------------------------------------------------------------------: |
+|       Phone       |             [Redmi K70]             |                                                         1× USB-C; Bluetooth 5.4                                                         |
+|       Phone       |         [iPhone 16 Pro Max]         |                                                     1× USB-C 10 Gb/s; Bluetooth 5.3                                                     |
+|    ~~Tablet~~     |    ~~[iPad Pro 11-inch (3rd)]~~     |                                             ~~1× Thunderbolt 4 with DP 1.4; Bluetooth 5.0~~                                             |
+|      Tablet       |       [iPad Pro 11-inch (M5)]       |                                                1× Thunderbolt 4 with DP 1.4; Bluetooth 6                                                |
+|      ~~Mac~~      |          ~~[Mac mini M2]~~          |                                 ~~2× Thunderbolt 4 with DP 1.4; 2× USB-A; 1× HDMI 2.0; Bluetooth 5.3~~                                  |
+|        Mac        |            [Mac mini M4]            |                         Front: 2× USB-C 10 Gb/s; back: 3× Thunderbolt 4 with DP 1.4; 1× HDMI 2.1; Bluetooth 5.3                         |
+|      Laptop       |        [Legion R7000P 2021]         |                      1× HDMI 2.1; 2× USB-C 10 Gb/s with DP 1.4, one with PD 100 W; 4× USB-A 5 Gb/s; Bluetooth 5.1                       |
+| Bluetooth earbuds |          [AirPods Pro II]           |                                                         1× USB-C; Bluetooth 5.3                                                         |
+|      Monitor      |      Titan Army P2SA2V 4K@144       | 1× DP 1.4 and 2× HDMI 2.1, all with DSC; 1× USB-C with DP 1.2 and PD 65 W, 1× USB-B, either one serving as upstream for 2× USB-A 5 Gb/s |
+|     Keyboard      | AULA customized flagship F99 series |        1× USB-C, 1000 Hz polling rate; Bluetooth 5.0, 125 Hz polling rate; 2.4G wireless, 1000 Hz polling rate; 8000 mAh battery        |
+|       Mouse       |         Logitech G502 HERO          |                                      Programmable button macros; dual-mode hyper-fast scroll wheel                                      |
 
 [Redmi K70]: https://www.mi.com/redmi-k70/specs
-[iPhone 16 Pro Max]: https://support.apple.com/zh-cn/121032
-[iPad Pro 11-inch (3rd)]: https://support.apple.com/zh-cn/111897
-[iPad Pro 11-inch (M5)]: https://support.apple.com/zh-cn/125406
-[AirPods Pro II]: https://support.apple.com/zh-cn/111834
-[Mac mini M2]: https://support.apple.com/zh-cn/111837
-[Mac mini M4]: https://support.apple.com/zh-cn/121555
-[拯救者 R7000P 2021]: https://item.lenovo.com.cn/product/1013207.html
+[iPhone 16 Pro Max]: https://support.apple.com/en-us/121032
+[iPad Pro 11-inch (3rd)]: https://support.apple.com/en-us/111897
+[iPad Pro 11-inch (M5)]: https://support.apple.com/en-us/125406
+[AirPods Pro II]: https://support.apple.com/en-us/111834
+[Mac mini M2]: https://support.apple.com/en-us/111837
+[Mac mini M4]: https://support.apple.com/en-us/121555
+[Legion R7000P 2021]: https://item.lenovo.com.cn/product/1013207.html
 
 ### DIY Desktop
 
-| 配件  |                     型号                     |
-| :---: | :------------------------------------------: |
-|  CPU  |                 AMD 9800X3D                  |
-| 主板  |        华硕 TUF GAMING X870-PLUS WIFI        |
-| 散热  |             瓦尔基里 B360-GT VK              |
-| 内存  | 阿斯加特 16 GB×2 女武神瓦尔基里 II 代 极夜黑 |
-| 硬盘  |    西部数据 M.2 接口 SN7100 PCIe 4.0 1TB     |
-| 显卡  |      华硕 TUF GAMING [RTX 5070Ti] O16G       |
-| 机箱  |             先马 境界 Lite 黑色              |
-| 电源  |           华硕 ATS850G 巨齿鲨金牌            |
-| 风扇  |    橘击手 棱镜 4 代 PRO MAX 黑色 三反一正    |
+|     Part      |                         Model                         |
+| :-----------: | :---------------------------------------------------: |
+|      CPU      |                      AMD 9800X3D                      |
+|  Motherboard  |            ASUS TUF GAMING X870-PLUS WIFI             |
+|    Cooler     |                  VALKYRIE B360-GT VK                  |
+|    Memory     |     Asgard 16 GB×2 Valkyrie II, Polar Night Black     |
+|    Storage    |        Western Digital SN7100 M.2 PCIe 4.0 1TB        |
+| Graphics card |           ASUS TUF GAMING [RTX 5070Ti] O16G           |
+|     Case      |                 SAMA 境界 Lite, black                 |
+| Power supply  |               ASUS ATS850G 巨齿鲨, Gold               |
+|     Fans      | 橘击手 棱镜 4 PRO MAX, black, 3 reverse and 1 regular |
 
 [RTX 5070Ti]: https://www.nvidia.com/en-us/geforce/graphics-cards/compare/#compare-50
 
-## 参考信息
+## Reference Information
 
 ![DisplayPort-HDMI](./image/DisplayPort_HDMI.png)
 
-|      USB 协议      |                曾用名                 |   带宽   |
-| :----------------: | :-----------------------------------: | :------: |
-| USB 2.0 Low-Speed  |                USB 1.0                | 1.5 Mb/s |
-| USB 2.0 Full-Speed |                USB 1.1                | 12 Mb/s  |
-| USB 2.0 High-Speed |                USB 2.0                | 480 Mb/s |
-|     USB 5 Gb/s     | USB 3.0、USB 3.1 Gen 1、USB 3.2 Gen 1 |  5 Gb/s  |
-|    USB 10 Gb/s     | USB 3.1、USB 3.1 Gen 2、USB 3.2 Gen 2 | 10 Gb/s  |
-|    USB 20 Gb/s     |            USB 3.2 Gen 2×2            | 20 Gb/s  |
-|    USB 40 Gb/s     |              USB 4 V1.0               | 40 Gb/s  |
-|    USB 80 Gb/s     |              USB 4 V2.0               | 80 Gb/s  |
+|    USB Protocol    |             Former Names              | Bandwidth |
+| :----------------: | :-----------------------------------: | :-------: |
+| USB 2.0 Low-Speed  |                USB 1.0                | 1.5 Mb/s  |
+| USB 2.0 Full-Speed |                USB 1.1                |  12 Mb/s  |
+| USB 2.0 High-Speed |                USB 2.0                | 480 Mb/s  |
+|     USB 5 Gb/s     | USB 3.0, USB 3.1 Gen 1, USB 3.2 Gen 1 |  5 Gb/s   |
+|    USB 10 Gb/s     | USB 3.1, USB 3.1 Gen 2, USB 3.2 Gen 2 |  10 Gb/s  |
+|    USB 20 Gb/s     |            USB 3.2 Gen 2×2            |  20 Gb/s  |
+|    USB 40 Gb/s     |              USB 4 V1.0               |  40 Gb/s  |
+|    USB 80 Gb/s     |              USB 4 V2.0               |  80 Gb/s  |
 
-|      参数      | 全功能 USB-C |  USB 40 Gb/s  | USB 80 Gb/s |   雷雳 3   |         雷雳 4         |         雷雳 5         |
-| :------------: | :----------: | :-----------: | :---------: | :--------: | :--------------------: | :--------------------: |
-|   带宽 Gb/s    |      10      |      40       |     80      |   20/40    |           40           |           80           |
-|   PCIe Gb/s    |      -       |       -       |      -      |     16     |           32           |           64           |
-|    外接显卡    |    不支持    |     可选      |    可选     |    强制    |          强制          |          强制          |
-|    PD 供电     |  可选 100 W  |  可选 100 W   | 可选 240 W  | 可选 100 W | 标配 100 W，可选 140 W | 标配 140 W，可选 240 W |
-|    反向供电    |    4.5 W+    |    7.5 W+     |   7.5 W+    |   15 W+    |         15 W+          |         15 W+          |
-|    视频协议    | 可选 DP 1.4  |  可选 DP 2.1  | 可选 DP 2.1 |   DP 1.4   |         DP 1.4         |         DP 2.1         |
-|    视频传输    |    4K@120    | 4K@240、8K@60 |    双 4K    |   双 4K    |         双 4K          |         双 8K          |
-|   USB 4 规范   |     兼容     |     合规      |    合规     |    兼容    |          合规          |          合规          |
-| Intel DMA 保护 |      -       |       -       |      -      |    可选    |          强制          |          强制          |
-|    线材认证    |      -       |       -       |      -      |    强制    |          强制          |          强制          |
+|      Parameter       | Full-Featured USB-C |   USB 40 Gb/s   |   USB 80 Gb/s   | Thunderbolt 3  |         Thunderbolt 4          |         Thunderbolt 5          |
+| :------------------: | :-----------------: | :-------------: | :-------------: | :------------: | :----------------------------: | :----------------------------: |
+|    Bandwidth Gb/s    |         10          |       40        |       80        |     20/40      |               40               |               80               |
+|      PCIe Gb/s       |          -          |        -        |        -        |       16       |               32               |               64               |
+|     External GPU     |    Not supported    |    Optional     |    Optional     |   Mandatory    |           Mandatory            |           Mandatory            |
+|     PD charging      |   Optional 100 W    | Optional 100 W  | Optional 240 W  | Optional 100 W | Standard 100 W, optional 140 W | Standard 140 W, optional 240 W |
+|   Reverse charging   |       4.5 W+        |     7.5 W+      |     7.5 W+      |     15 W+      |             15 W+              |             15 W+              |
+|    Video protocol    |   Optional DP 1.4   | Optional DP 2.1 | Optional DP 2.1 |     DP 1.4     |             DP 1.4             |             DP 2.1             |
+|     Video output     |       4K@120        |  4K@240, 8K@60  |     Dual 4K     |    Dual 4K     |            Dual 4K             |            Dual 8K             |
+|      USB 4 spec      |     Compatible      |    Compliant    |    Compliant    |   Compatible   |           Compliant            |           Compliant            |
+| Intel DMA protection |          -          |        -        |        -        |    Optional    |           Mandatory            |           Mandatory            |
+| Cable certification  |          -          |        -        |        -        |   Mandatory    |           Mandatory            |           Mandatory            |
 
-## 硬件互连
+## Hardware Interconnection
 
-将各个设备用物理连接起来着实废了一番心思。
+Physically connecting all these devices took some real effort.
 
-即便 [USB-C](https://en.wikipedia.org/wiki/USB-C) 能统一接口，各个接口具体支持什么协议也是模糊不清，要在网上搜每个设备的接口支持什么协议，并且还要有能满足这些协议的线材。有够烦人。
+Even though [USB-C](https://en.wikipedia.org/wiki/USB-C) can unify the connector, it's murky which protocols each port actually supports. You have to search online for what every device's ports support, and you also need cables that can handle those protocols. What a pain.
 
-总之先讲讲我这套怎么搭的。
+Anyway, let me first explain how I put this setup together.
 
-### 共享键鼠
+### Sharing a Keyboard and Mouse
 
-首先将笔记本电脑和显示器用 USB-C 转 [DP](https://en.wikipedia.org/wiki/DisplayPort) 的线连接起来，显示器能以 4K@144 的预期模式显示画面，接着将鼠标和键盘 2.4G 接收器插至显示器 USB-A 口。
+First, I connected the laptop to the monitor with a USB-C to [DP](https://en.wikipedia.org/wiki/DisplayPort) cable, and the monitor displayed at 4K@144 as expected. Then I plugged the mouse and the keyboard's 2.4G receiver into the monitor's USB-A ports.
 
-问题出现了，照理说这两外设应该连上笔记本电脑的，DP 协议是能够运送双向 USB 信号的 —— 总之再从笔记本电脑连出根 USB-C 转 USB-B 的线，显示器设置使 USB-B 作为上行。
+Here's where the problem came up. These two peripherals should've been connected to the laptop, since the DP protocol is able to carry bidirectional USB signals - anyway, I ran another USB-C to USB-B cable from the laptop and set the monitor to use USB-B as the upstream.
 
-再就是将显示器和 Mac 用双公口 USB-C 的线连接起来，显示器能以 4K@60 的 **惨淡** 模式显示画面 —— 询问客服后得知，显示器的 USB-C 口最高仅支持 4K@60。
+Next, I connected the monitor and the Mac with a USB-C male-to-male cable, and the monitor could display at a **dismal** 4K@60 - after asking customer service, I learned that the monitor's USB-C port supports 4K@60 at most.
 
-不知道为什么，当显示器从 DP 信号源调转至 USB-C 信号源时，USB-C 会夺走 USB-B 上行身份，也就是这根 USB-C 线同时传输了视频信号和 USB 信号。
+For some reason, when the monitor switches from the DP source to the USB-C source, USB-C snatches the upstream role away from USB-B. In other words, that USB-C cable carries both the video signal and the USB signal.
 
-总之这样键盘和鼠标就能自如的在笔记本电脑和 Mac 之间切换了，更何况键盘还有 Android、Windows、macOS、iOS 四种模式，使用 <KbdGroup><kbd>Fn</kbd><span>+</span><kbd>Q/W/E/R</kbd></KbdGroup> 快捷键即可切换，非常方便。
+In any case, the keyboard and mouse can now switch freely between the laptop and the Mac. What's more, the keyboard has four modes: Android, Windows, macOS, and iOS. You switch between them with the <KbdGroup><kbd>Fn</kbd><span>+</span><kbd>Q/W/E/R</kbd></KbdGroup> shortcuts, which is very convenient.
 
 ### Mac mini M4
 
-在更换 Mac mini M4 版本后，原先的 HDMI 2.0 接口变成了 HDMI 2.1，那么这个接口就能解决我们之前的问题了，在此使用一根海贝思的支持 8K@60（向下兼容 4K@240）的双 HDMI 公口线将 Mac mini 连接显示器，显示器能以 4K@144 的模式显示画面。
+After I upgraded to the Mac mini M4, the old HDMI 2.0 port became HDMI 2.1, which solves our earlier problem. Here I used a HiSilicon HDMI male-to-male cable that supports 8K@60 (backward compatible with 4K@240) to connect the Mac mini to the monitor, and the monitor displays at 4K@144.
 
-是的，如果使用这根线连接笔记本电脑的话，显示器并不能以 4K@144 的模式显示画面，只能支持到 4K@120，貌似是 [DSC 显示流压缩技术](https://en.wikipedia.org/wiki/Display_Stream_Compression) 并没起作用…… 虽然说这也是挺高的刷新率了，但我就是希望顶满 144 Hz，因而笔记本电脑和显示器只能用 USB-C 转 DP 的线连接。
+Yes, if you use this cable with the laptop, the monitor can't display at 4K@144, only up to 4K@120. It seems [DSC (Display Stream Compression)](https://en.wikipedia.org/wiki/Display_Stream_Compression) isn't kicking in... That's still quite a high refresh rate, but I just want the full 144 Hz, so the laptop and the monitor can only be connected with the USB-C to DP cable.
 
-此外，显示器在切换信号源时并不会出现“夺走上行身份”这种事，而是显示器为每个信号源各自记忆上行接口，笔记本电脑仍使用 USB-B 作为上行，而 Mac mini 使用 USB-C 作为上行 —— 这里要注意的一点是，与 Mac mini 连接的这根双 USB-C 的线只能是充电线，不能是数据线，否则 Mac mini 既会从 HDMI 2.1 接口输出视频信号，又会从 USB-C 接口输出视频信号，就挺幽默的。
+Also, the monitor doesn't do that "snatching the upstream role" thing when switching sources; instead, it remembers the upstream port for each source separately. The laptop still uses USB-B as its upstream, while the Mac mini uses USB-C - one thing to note here is that the USB-C to USB-C cable connected to the Mac mini must be a charging cable, not a data cable. Otherwise the Mac mini outputs video from both the HDMI 2.1 port and the USB-C port, which is pretty comical.
 
-### 共享音频
+### Sharing Audio
 
-在这里点名批评 Mac 的狗屎设计，连接显示器后就不能在状态栏调整音量了，想调只能去按显示器，纯傻逼 —— 据说有人为此就要买 Mac 不买 Windows 设备，因为 Windows 音质是有损的才能随意调音量 —— 巨傻逼，那我缺的这个音量调节谁给我补啊。
+Let me call out the Mac's shitty design here: once a monitor is connected, you can't adjust the volume from the menu bar anymore. If you want to change it, you have to go press the monitor's buttons. Pure idiocy - apparently some people buy a Mac over a Windows device because of this, since Windows audio is supposedly lossy and that's why you can adjust the volume freely - colossal idiocy. So who's going to make up for this volume control I'm missing?
 
-总之在试过几款软件后都觉得不尽人意，我就直接禁止 Mac 播放声音了。
+Anyway, I tried several pieces of software and none were satisfying, so I simply stopped the Mac from playing sound at all.
 
-对，解决办法是使用 AirPods Pro 无线连接 Mac，这样调节音量就扫扫耳机柄就行，更好的是，AirPods Pro 支持 Apple 设备音频串流，也就是说 Mac 和 iPad 能同时连接至耳机，哪一方有声音就播放哪一方 —— 等一下？为什么不是同时？傻逼 Apple 😅。
+Right, the solution is to connect AirPods Pro to the Mac wirelessly, so adjusting the volume is just a swipe on the stem. Better still, AirPods Pro support audio streaming across Apple devices, meaning the Mac and the iPad can both be connected to the earbuds at once, and whichever one has sound gets played - wait a second? Why not both at the same time? Apple, you idiots 😅.
 
-而笔记本电脑由于能随意调整音量，所以外放 OK，当然连耳机也行。
+As for the laptop, since its volume can be adjusted freely, its speakers are OK. Connecting the earbuds works too, of course.
 
-再说个有关蓝牙耳机的事，自我开始用 AirPods Pro 我才知道，原来其他设备是能在已有设备与耳机连接时打断连接并连接上的，这应该是蓝牙耳机都有的功能就是了。
+One more thing about Bluetooth earbuds: it was only after I started using AirPods Pro that I learned other devices can interrupt an existing connection between a device and the earbuds and take it over. All Bluetooth earbuds probably have this feature, though.
 
-多个题外话，Mac 能投屏至 iPad、能鼠标流转操作 iPad（两者意思不同），这个我真觉得很厉害，~~不觉得很酷吗？~~
+On an unrelated note, a Mac can mirror its screen to an iPad, and its mouse can move over to control the iPad (the two mean different things). I think that's genuinely impressive. ~~Don't you think it's really cool?~~
 
-## 软件互联
+## Software Interconnection
 
-### 文件传输
+### File Transfer
 
-非常推荐 [LocalSend](https://github.com/localsend/localsend) 喵！其是基于 Flutter 开发的全平台文件传输软件，只要是在一个局域网下的设备就能互传。
+I highly recommend [LocalSend](https://github.com/localsend/localsend), meow! It's a file transfer app for all platforms, built with Flutter. Any devices on the same local network can send files to each other.
 
-那我为什么不使用 [SMB](https://en.wikipedia.org/wiki/Server_Message_Block) 或 [FTP](https://en.wikipedia.org/wiki/File_Transfer_Protocol) 呢？因为太繁琐了，IP 地址会随着网络环境不同而改变，主机名、用户名、域、密码我还不知道哪个对应哪个，以及各个设备没有一个统一的界面，学习成本高。
+So why don't I use [SMB](https://en.wikipedia.org/wiki/Server_Message_Block) or [FTP](https://en.wikipedia.org/wiki/File_Transfer_Protocol)? Because they're too tedious. IP addresses change with the network environment, I still don't know which is which among hostname, username, domain, and password, and there's no unified interface across devices, so the learning cost is high.
 
-当然，如果非要使用 FTP 的话推荐软件 [MaterialFiles](https://github.com/zhanghai/MaterialFiles)，其之前在 [云盘同步及 Obsidian 相关](./Cloud-Drive-Sync-And-Obsidian-Related) 介绍过，能在 Android 设备上启动 FTP 服务器。
+Of course, if you insist on FTP, I recommend [MaterialFiles](https://github.com/zhanghai/MaterialFiles), which I introduced earlier in [Cloud Drive Sync and Obsidian](./Cloud-Drive-Sync-And-Obsidian-Related). It can start an FTP server on Android devices.
 
-> [!TIP] 2025-01-05T19:11:42+08:00 补充
+> [!TIP] 2025-01-05T19:11:42+08:00 Addendum
 >
-> 实际上可以配置路由器以固定 IP
+> You can actually configure your router to assign static IPs
 
-### Android 投屏至电脑
+### Mirroring Android to a Computer
 
-非常推荐 [scrcpy](https://github.com/Genymobile/scrcpy) 喵！其是一款特别厉害的投屏软件，支持有线连接 —— 好像也能无线？因为我第一次用这个的时候感觉它和 [ADB](https://developer.android.com/tools/adb) 挺像的 —— 以及鼠标控制、高刷……
+I highly recommend [scrcpy](https://github.com/Genymobile/scrcpy), meow! It's a seriously impressive screen mirroring tool that supports wired connections - wireless too, it seems? When I first used it, it felt quite similar to [ADB](https://developer.android.com/tools/adb) - as well as mouse control, high refresh rates...
 
-具体的不多说了，稍微有点门槛的就是这是个没有 GUI 的软件，当然也可以去找人家包的 GUI。
+I won't go into detail. The one slight hurdle is that it has no GUI, though you can always look for a GUI that someone else has wrapped around it.
 
-## 杂项
+## Miscellaneous
 
-Windows 的可玩性比 macOS 高多了，[Wallpaper Engine](https://store.steampowered.com/app/431960/Wallpaper_Engine) 这玩意要是能有 macOS 版那我会笑醒，接下来大多讲的还是 Windows 方面的东西。
+Windows is far more fun to play around with than macOS. If [Wallpaper Engine](https://store.steampowered.com/app/431960/Wallpaper_Engine) had a macOS version, I'd wake up laughing. So most of what follows is about Windows.
 
-### 程序坞
+### Dock
 
-macOS 上有程序坞，Windows 有任务栏，但我可不想把程序全“固定到任务栏”，所幸有款名为 [LightFrame](https://lightframe.vertillusion.xyz) 的软件，其有一个组件是 Minecraft 物品栏程序坞，这可真是绝妙的点子，所以狠狠地用 —— 但它也有不足之处：作者不开源，加上年龄较小（？），代码很可能是一坨；存在置底设置经常失效的问题、存在不适配多显示器的问题（把它拖到外接显示器上，以后只用笔记本就看不到了）、存在不响应 [DPI](https://en.wikipedia.org/wiki/Dots_per_inch) 变化的问题 —— 显示器之间拖动大小不发生改变。
+macOS has the Dock and Windows has the taskbar, but I don't want to "pin to taskbar" every single program. Luckily there's an app called [LightFrame](https://lightframe.vertillusion.xyz), one of whose widgets is a dock styled as the Minecraft hotbar. What a brilliant idea, so I use the hell out of it - but it has its shortcomings: the author doesn't open-source it and is also on the young side (?), so the code is probably a mess; the keep-at-bottom setting often stops working; it doesn't adapt to multiple monitors (drag it to an external monitor, and you won't see it anymore when you're only using the laptop); and it doesn't respond to [DPI](https://en.wikipedia.org/wiki/Dots_per_inch) changes - its size doesn't change when dragged between monitors.
 
-最大的问题是，我想在 macOS 上也用它，但是完全不支持。
+The biggest problem is that I'd like to use it on macOS too, but it isn't supported at all.
 
-个人是想在 Flutter 实现无头应用 —— 没有 GUI 也能后台运行的应用 —— 和多视图 —— 支持 0 个及 1 个以上的窗口 —— 后自己实现一个。
+Personally, I want to implement one myself once Flutter supports headless apps - apps that can run in the background without a GUI - and multi-view - support for zero windows, or more than one.
 
-### 鼠标宏
+### Mouse Macros
 
-罗技鼠标支持按键宏编程，也就是支持按键映射，而且 Windows 和 macOS 都支持。
+Logitech mice support programmable button macros, that is, button mapping, on both Windows and macOS.
 
-|      应用      | 配置                                                                                                       |
-| :------------: | ---------------------------------------------------------------------------------------------------------- |
-| Microsoft Edge | 左右推中键能 `返回标签页` 和 `重做标签页`，也就是浏览器历史跳转；拇指上下键能 `重开标签页` 和 `关闭标签页` |
-|   Minecraft    | G Shift 键能间隔攻击，对于刷怪塔 AFK 很有帮助                                                              |
-|    VS Code     | G Shift 键映射为 F5，方便调试；拇指上下键能 `跳转至上个位置` 和 `跳转至下个位置`，也就是光标位置历史跳转   |
+|      App       | Configuration                                                                                                                                                                                  |
+| :------------: | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Microsoft Edge | Tilting the wheel left and right does `Go Back` and `Go Forward`, that is, moving through browser history; the thumb's up and down buttons do `Reopen Tab` and `Close Tab`                     |
+|   Minecraft    | The G Shift button attacks at intervals, which is very helpful for going AFK at mob farms                                                                                                      |
+|    VS Code     | The G Shift button is mapped to F5 for easy debugging; the thumb's up and down buttons do `Go to Previous Position` and `Go to Next Position`, that is, moving through cursor position history |
 
-玩法特别多，帮助也很大。
+There are lots and lots of ways to use it, and it's a big help.
 
-### 全局工具
+### Global Tools
 
-在 Windows 上推荐 [PowerToys](https://github.com/microsoft/PowerToys) 的 [PowerToys Run](https://learn.microsoft.com/zh-cn/windows/powertoys/run)，macOS 上推荐 [Raycast](https://www.raycast.com)。
+On Windows, I recommend [PowerToys Run](https://learn.microsoft.com/en-us/windows/powertoys/run) from [PowerToys](https://github.com/microsoft/PowerToys); on macOS, I recommend [Raycast](https://www.raycast.com).
 
-使用什么快捷键来呼出快捷栏呢？在 Windows 上我是 <KbdGroup><kbd>Ctrl</kbd><span>+</span><kbd>Win</kbd><span>+</span><kbd>Alt</kbd><span>+</span><kbd>␣</kbd></KbdGroup>，在 macOS 上……
+What shortcut do I use to bring up the launcher? On Windows it's <KbdGroup><kbd>Ctrl</kbd><span>+</span><kbd>Win</kbd><span>+</span><kbd>Alt</kbd><span>+</span><kbd>␣</kbd></KbdGroup>, and on macOS...
 
-我哪知道，macOS 的键位好奇怪，我键盘切换到 macOS 模式后把 <kbd>Win</kbd> 和 <kbd>Alt</kbd> 互调了，然后我又在 macOS 设置里将 <kbd>Command</kbd> 和 <kbd>Ctrl</kbd> 对调了，这样才使得 macOS 的键位和 Windows 一致。
+How should I know? The macOS key layout is so weird. After switching my keyboard to macOS mode, I swapped <kbd>Win</kbd> and <kbd>Alt</kbd>, and then in macOS settings I swapped <kbd>Command</kbd> and <kbd>Ctrl</kbd>, and only then did the macOS layout match Windows.
 
 ![macOS_shortcut](./image/macOS_shortcut.png)
 
-在此，macOS 上的要做的更好，扩展多 —— 翻译、词典、ChatGPT 对话等等，不过有些功能要订阅制付费 —— 能给每个功能自定义全局快捷键，界面还挺舒适 —— 相比之下 Windows 一开始的样式丑的我根本不想用 —— 补足了很多 macOS 本应该有的功能。
+Here, the macOS one is better done. It has lots of extensions - translation, dictionaries, ChatGPT chats, and so on, though some features require a paid subscription - lets you set a custom global shortcut for each feature, and has quite a pleasant interface - by comparison, the original look of the Windows one was so ugly that I didn't want to use it at all. It fills in many features macOS should've had in the first place.
 
-如：Windows 上 <KbdGroup><kbd>Win</kbd><span>+</span><kbd>V</kbd></KbdGroup> 的剪切板，QQ 提供的 <KbdGroup><kbd>Ctrl</kbd><span>+</span><kbd>Alt</kbd><span>+</span><kbd>A</kbd></KbdGroup> 截图功能，Windows 上的 Everything 全局搜索功能。
+Such as the clipboard on Windows with <KbdGroup><kbd>Win</kbd><span>+</span><kbd>V</kbd></KbdGroup>, the screenshot feature QQ provides with <KbdGroup><kbd>Ctrl</kbd><span>+</span><kbd>Alt</kbd><span>+</span><kbd>A</kbd></KbdGroup>, and global search like Everything on Windows.
 
-对了，讲讲 [Everything](https://www.voidtools.com/support/everything)，这是 Windows 上很强力的一款全局搜索软件，能秒搜出结果，还支持正则表达式。
+Oh right, let me talk about [Everything](https://www.voidtools.com/support/everything). It's a very powerful global search tool for Windows that finds results in an instant, and even supports regular expressions.
 
-在它的最新版本 `1.5a (1.5.0.1366a)` 还支持了暗色模式，纯属鉴作！
+Its latest version, `1.5a (1.5.0.1366a)`, also supports dark mode. An absolute masterpiece!
 
-### 更好的 Windows 11
+### A Better Windows 11
 
-更好的 Windows 11 就是 Windows 10，Windows 11 有些地方真的不如 Windows 10，那么 [ExplorerPatcher](https://github.com/valinet/ExplorerPatcher) 就是把 Windows 11 改造的更像 Windows 10 的一个工具，部分功能如下：
+A better Windows 11 is Windows 10. Windows 11 really is worse than Windows 10 in some places, and [ExplorerPatcher](https://github.com/valinet/ExplorerPatcher) is a tool that makes Windows 11 more like Windows 10. Some of its features:
 
-- 自由切换 Win 10 和 Win 11 任务栏，支持设置标签合并、功能显示等。
-- 恢复 Win 10 右键菜单和文件管理器命令栏。
-- 切换开始菜单版本、禁用推荐、自动打开所有应用页面。
-- 自定义应用切换器，可选 Win 11、Win 10、Win NT 等风格。
+- Switch freely between the Win 10 and Win 11 taskbars, with settings for combining labels, showing features, etc.
+- Restore the Win 10 context menu and File Explorer command bar.
+- Switch Start menu versions, disable recommendations, and open the All apps page automatically.
+- Customize the app switcher, with Win 11, Win 10, Win NT, and other styles to choose from.
 
-😤 微软，你好好看开发者怎么教你做事 😤
+😤 Microsoft, take a good look at how developers are teaching you to do your job 😤
 
-### 其他
+### Others
 
-更多的见 [此 GitHub 仓库](https://github.com/Cierra-Runis/desktop_modified)，里面分享了更多自定义工具。
+For more, see [this GitHub repository](https://github.com/Cierra-Runis/desktop_modified), where I share more customization tools.
 
-## 拓扑图
+## Topology
 
 ```mermaid
 flowchart TD
     P("Redmi K70")
     T("iPad Pro 11-inch (M5)")
-    L("拯救者 R7000P 2021")
+    L("Legion R7000P 2021")
     M4("Mac mini M4")
 
     A("AirPods Pro II")
-    D("泰坦军团 P2SA2V 4K@144")
-    K("狼蛛客制化旗舰 F99")
-    M("罗技 G502 HERO")
+    D("Titan Army P2SA2V 4K@144")
+    K("AULA customized flagship F99")
+    M("Logitech G502 HERO")
 
-    L -- "USB-C 转 DP" --> D
-    L -- "USB-C 转 USB-B" --> D
+    L -- "USB-C to DP" --> D
+    L -- "USB-C to USB-B" --> D
 
     M4 -- "HDMI 2.1" --> D
     M4 -- "USB-C" --> D
 
-    D -. "USB-A 2.4G 接收器" .-> K
+    D -. "USB-A 2.4G receiver" .-> K
     D -- "USB-A" --> M
 
-    P & T & L & M4 -. "蓝牙" .-> A
+    P & T & L & M4 -. "Bluetooth" .-> A
 ```

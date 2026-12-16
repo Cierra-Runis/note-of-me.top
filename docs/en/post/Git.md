@@ -5,31 +5,31 @@ id: TYHGCR
 
 # Git
 
-[Git](https://git-scm.com) 的基础安装不在此赘述，在此记叙些 Git 相关的其它知识。
+I won't go over the basic installation of [Git](https://git-scm.com) here; instead, I'll jot down some other Git-related knowledge.
 
-## 使用 GPG 签名
+## Signing with GPG
 
-在基础安装后，其实我们还能做一些有趣的事情 —— 对于我来说，是注意到 Git 提交记录中 `未验证` 的橙色 Badge 而感兴趣的 —— 就是使用 GPG 来给我们的提交签名 —— 从而使 Badge 变成绿色的 `已验证`。
+After the basic installation, there's actually something fun we can do - in my case, I got interested when I noticed the orange `Unverified` badge in the Git commit history - and that's signing our commits with GPG, which turns the badge into a green `Verified`.
 
-其实我在时间上是更早就在 Git 中使用了 GPG 签名，而 [SSH](./SSH) 是更晚接触的，照理，他们可以使用同一套 GPG 公私钥，我应该会在以后统一为一个密钥。
+I actually started using GPG signatures in Git earlier, and only got into [SSH](./SSH) later. In theory they can share the same GPG key pair, so I'll probably unify them into one key at some point.
 
-配置方法略，还请自行搜索。
+I'll skip the configuration steps; please search for them yourself.
 
-## 使用简洁、明确的标题与约定俗成的提交类型
+## Use Concise, Clear Titles and Conventional Commit Types
 
-- 每个提交信息应以一个简短的动词（通常是过去式）开始，描述这次提交的主要修改
-- 标题应简洁明了，尽量不超过 50 个字符
-- 标题后不要加句号 `.`
+- Each commit message should start with a short verb (usually in the past tense) describing the main change in the commit
+- Keep the title concise and clear, preferably within 50 characters
+- Don't put a period `.` at the end of the title
 
-示例：
+Examples:
 
-- `feat`: 新功能
-- `fix`: 修复 bug
-- `docs`: 文档更新
-- `style`: 代码格式
-- `refactor`: 代码重构
-- `test`: 测试
-- `chore`: 杂项
+- `feat`: New features
+- `fix`: Bug fixes
+- `docs`: Documentation updates
+- `style`: Code formatting
+- `refactor`: Code refactoring
+- `test`: Tests
+- `chore`: Miscellaneous
 
 - `fix: Fix Login Button Alignment`
 - `feat: Add User Model`
@@ -41,42 +41,42 @@ This makes the authentication logic reusable across multiple routes
 and reduces duplication of code.
 ```
 
-标题大小写的主要规则如下：
+The main rules for title capitalization are as follows:
 
-- 首字母大写：标题的第一个和最后一个单词必须大写，无论词性
-- 实词大写：名词、代词、动词、形容词、副词等都大写
-- 虚词小写：冠词（a, an, the）、连词（and, or, but）、介词（in, on, at, etc.）等通常小写，除非它是标题的第一个或最后一个单词
+- Capitalize the first and last words: the first and last words of the title must be capitalized, regardless of part of speech
+- Capitalize content words: nouns, pronouns, verbs, adjectives, adverbs, etc. are all capitalized
+- Lowercase function words: articles (a, an, the), conjunctions (and, or, but), prepositions (in, on, at, etc.) and so on are usually lowercase, unless they are the first or last word of the title
 
-## 使用小而频繁的提交
+## Make Small, Frequent Commits
 
-避免一次写很多功能，专注于一处，每个提交解决一个问题或完成一个功能。这有助于代码的审查、回滚和后期维护。
+Avoid writing lots of features in one go. Focus on one thing, and have each commit solve one problem or complete one feature. This helps with code review, rollbacks, and later maintenance.
 
-## 避免 WIP 提交
+## Avoid WIP Commits
 
-如果提交不完整，应该避免推送到主分支。可以使用 `git commit --amend` 来修改最后一次提交，其用法和注意事项如下：
+If a commit is incomplete, avoid pushing it to the main branch. You can use `git commit --amend` to modify the last commit. Its usage and caveats are as follows:
 
-1. 修改提交消息
+1. Modify the commit message
 
    ```Bash
    git commit --amend
    ```
 
-2. 添加忘提交的文件
+2. Add a file you forgot to commit
 
    ```Bash
    git add <missing_file>
    git commit --amend
    ```
 
-3. 移除误提交的文件
+3. Remove a file committed by mistake
 
    ```Bash
    git rm --cached <wrong_file>
    git commit --amend
    ```
 
-> [!WARNING] 影响提交历史
+> [!WARNING] This affects the commit history
 >
-> 使用 `--amend` 会改变提交的哈希值，若提交已经被推送到远程仓库，则修改提交后需要强制推送
+> Using `--amend` changes the commit's hash. If the commit has already been pushed to the remote repository, you'll need to force push after amending it
 >
-> 这可能影响其他协作者的工作，需要慎用
+> This may affect other collaborators' work, so use it with caution

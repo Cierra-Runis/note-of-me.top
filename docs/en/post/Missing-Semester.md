@@ -5,7 +5,7 @@ id: XGMTLY
 
 # The Missing Semester of Your CS Education
 
-This blog post is some notes and personal insights I wrote for the MIT course "The Missing Semester of Your CS Education", and is not intended as a substitute for the course.
+This post consists of some notes and personal insights I wrote for the MIT course "The Missing Semester of Your CS Education", and is not intended as a substitute for the course.
 
 Here are the [Chinese lecture notes](https://missing-semester-cn.github.io) and the [bilibili video with Chinese subtitles](https://www.bilibili.com/video/BV1b2421M7v3).
 
@@ -19,25 +19,25 @@ However, Windows and Unix systems use different path separators: Windows uses `\
 >
 > Python's `os.path` is gradually being recommended to be replaced by `pathlib`, which is more modern and easier to read.
 
-One thing that impressed me was [LeetCode problem 71](https://leetcode.com/problems/simplify-path), which requires simplifying a Unix-style path. I highly recommend everyone to give it a try.
+One that left quite an impression on me is [LeetCode problem 71](https://leetcode.com/problems/simplify-path), which requires simplifying a Unix-style path. I highly recommend everyone to give it a try.
 
 ## Shell and Bash
 
-This section was actually mentioned in [SSH](./SSH), but I'll add some more here.
+I actually already touched on this in [SSH](./SSH), so here I'll just add a bit more.
 
-Actually, I used to write scripts in Python, like the script for building APKs and Windows ZIPs for Mercurius and moving them to the `out` folder, which required anyone using the script to have Python installed, which is obviously not a good choice.
+Actually, I used to write scripts in Python, like the script for building APKs and Windows ZIPs for Mercurius and moving them to the `out` folder, which actually required anyone using the script to have Python installed, which is obviously not a good choice.
 
-Bash is the default shell for Unix systems, and its script files end with `.sh`. On Windows, we can use WSL to run Bash scripts - although I think PowerShell should be used on Windows, whose script files end with `.ps1`, and of course there are also the older `.bat` and `.cmd` batch files.
+Bash is the default shell for Unix systems, and its script files end with `.sh`. On Windows, we can use WSL to run Bash scripts - although I think on Windows it should still be PowerShell, whose script files end with `.ps1`, and of course there are also the older `.bat` and `.cmd` batch files.
 
 > You can't expect everyone using the script to go install Python.
 >
 > First of all, Windows already has PowerShell built-in, and Linux and macOS have bash built-in, so using the system's existing tools can reduce a dependency. Of course, the downside is that you have to prepare two script files, `.ps1` and `.sh` (and indeed many repositories do this).
 >
-> Secondly, Python scripts require a specific version of Python to be installed, which may conflict with the existing version on the system, and some dependencies may also pollute the existing environment. Of course, using uv is an option, but uv also requires you to download and use it, so it depends on whether the project can or is willing to push this tool.
+> Secondly, Python scripts require a specific version of Python to be installed, which **may** conflict with the version already on the system, and some dependencies **may** also pollute the existing environment. Of course, use uv, meow; please use uv, thank you, meow. But uv is also something you have to download, so it comes down to whether the project is able, or willing, to push this tool.
 >
-> Finally, if the project itself is multi-language development and includes Python, then it's understandable.
+> Finally, if the project itself is multi-language development and includes Python, then there's nothing wrong with it.
 
-While watching this section, I also used Termux. Since GitHub has been acting up recently and I can't see which repositories have new releases, I wrote a script that combines `GitHub CLI` and `jq` commands to get the latest releases, but I won't show it here to avoid embarrassment.
+While watching this lecture, I was also using Termux. Since GitHub has been acting up recently and I can't see which repositories have new releases, I wrote a script that combines `GitHub CLI` and `jq` commands to get the latest releases, but I'll spare myself the embarrassment of showing it here.
 
 ## Regex
 
@@ -70,18 +70,16 @@ public void match(String input) {
 
 If we use regular expressions, this program could be more concise - of course, for command-line programs like this, there are corresponding libraries such as [Picocli](https://github.com/remkop/picocli), [JCommander](https://github.com/cbeust/jcommander), and Kotlin-only [Clikt](https://ajalt.github.io/clikt), etc.
 
-<!-- 后来发现，VS Code 也支持正则表达式，自己也在写 Python 爬虫时用正则表达式来清洗出想要的内容，到现在 [Mercurius](https://github.com/Cierra-Runis/mercurius) 也支持使用正则表达式搜索日记内容，不得不说正则表达式非常强大。 -->
+I later found that VS Code also supports regular expressions, and I used them to extract the content I wanted when writing Python web scrapers. Now, [Mercurius](https://github.com/Cierra-Runis/mercurius) also supports using regular expressions to search diary content. I have to say that regular expressions are very powerful.
 
-I later found that VS Code also supports regular expressions, and I used regular expressions to clean up the content I wanted when writing Python web scrapers. Now, [Mercurius](https://github.com/Cierra-Runis/mercurius) also supports using regular expressions to search diary content. I have to say that regular expressions are very powerful.
-
-But regular expressions can also have some pitfalls. For example, in the video [「熟肉」非常慢代码来自 Cloudflare, 使整个公司瘫痪](https://www.bilibili.com/video/av1350874531), a small regular expression `.*.*=.*` caused the entire Cloudflare to crash.
+But regular expressions can also have some pitfalls. For example, see [this video](https://www.bilibili.com/video/av1350874531) (with Chinese subtitles) about very slow code from Cloudflare that paralyzed the whole company: one tiny regular expression, `.*.*=.*`, wrecked all of Cloudflare.
 
 ## Vim
 
-I'm still using VS Code for now, and it's quite difficult for me to fully switch to Vim:
+I'm still on VS Code for now, and it'd be quite difficult for me to fully switch to Vim:
 
 1. Vim has a steep learning curve.
-2. Vim runs in the shell, so how would I operate some of my real-time preview content, such as PDFs, web pages, and apps?
+2. Vim runs in the shell, so what do I do about things I preview in real time, such as PDFs, web pages, and apps?
 
 Giving up the mouse is still not very realistic, but I do want to speed up my programming, so maybe the Vim plugin for VS Code can help?
 
@@ -105,10 +103,10 @@ In addition, the latter also requires the user to have execution permissions, wh
 
 ## Personal Thoughts
 
-If this is "the missing semester of computer education", then I have more than one missing semester.
+If this is "the missing semester of CS education", then I'm missing a lot more than one.
 
-I can say that this course includes most of the knowledge I've learned outside of class in recent years, and this knowledge is more practical compared to the four big subjects of 408 - although they are also important and cannot be ignored. I won't be doing data structures, computer organization, computer networks, or operating systems all day long.
+I can say that this course includes most of the knowledge I've learned outside of class in recent years, and it's much closer to practice than the big four of 408 (China's unified CS exam for graduate admissions) - although those can't be neglected either. I, for one, am not going to spend all day on data structures, computer organization, computer networks, and operating systems.
 
-I think interest is also very important. The teaching mode of those four big subjects is completely theoretical and makes people lose interest - but when I was learning about some principles of the GFW recently, wasn't it quite enjoyable?
+I think interest is also very important. The way those big four are taught is a complete castle in the air and kills all interest - and yet, when I was reading up on some of the principles behind the GFW a while ago, didn't I have a great time?
 
-At the same time, I also found that I have learned too little, and even though my knowledge is relatively broad, its depth is not satisfactory. So while I still have half a year before graduation, I will read more of these kinds of open courses.
+At the same time, I still find that I've learned far too little. Even if my knowledge is fairly broad, its depth isn't satisfying yet. So while I still have half a year before graduation, I'll watch more open courses like this.

@@ -3,56 +3,56 @@ date: '2026-01-12T06:28:45+09:00'
 id: FDPJMN
 ---
 
-# 爱好
+# Hobbies
 
-## 音乐
+## Music
 
-听歌列表见我的 [bilibili 音乐收藏夹](https://space.bilibili.com/174892451/favlist?fid=305067251)。
+For what I listen to, see my [bilibili music favorites](https://space.bilibili.com/174892451/favlist?fid=305067251).
 
-## 游戏
+## Games
 
-主要还是看类别，下面只列出一部分，更多游戏见 [我的 Steam 库](https://steamcommunity.com/profiles/76561199185279596/games?tab=all)（加我好友喵，好友代码：1225013868）。
+It mainly depends on the genre. Only some are listed below; for more games, see [my Steam library](https://steamcommunity.com/profiles/76561199185279596/games?tab=all) (add me as a friend, meow; friend code: 1225013868).
 
-::: details 点击这里查看游戏列表
+::: details Click here to see the list of games
 
-|       类别        |          游戏名          |   游玩平台    |
-| :---------------: | :----------------------: | :-----------: |
-|       音游        |         [Arcaea]         |     iPad      |
-|                   |        [AstroDX]         |     iPad      |
-|                   |         [Cytoid]         |     iPad      |
-|                   |        [Cytus II]        |     iPad      |
-|                   |          [D4DJ]          |     iPad      |
-|                   |        [Dynamix]         |     iPad      |
-|                   |        [GROOVE 2]        |     iPad      |
-|                   |     [Hexa Hysteria]      |     iPad      |
-|                   |         [KALPA]          |     iPad      |
-|                   |         [Lanota]         |     iPad      |
-|                   |       [MUSE DASH]        |     iPad      |
-|                   |         [maimai]         |     街机      |
-|                   |        [Malody V]        |     iPad      |
-|                   |         [Milthm]         |     iPad      |
-|                   |         [Orzmic]         |     iPad      |
-|                   |       [OverRapid]        |     iPad      |
-|                   |    [Paradigm: Reboot]    |     iPad      |
-|                   |        [Phigros]         |     iPad      |
-|                   |         [Phira]          |     iPad      |
-|                   |        [プロセカ]        |     iPad      |
-|                   |         [RAVON]          |     iPad      |
-|                   |         [RYCEAM]         |     iPad      |
-|                   |        [Rizline]         |     iPad      |
-|                   |        [Rotaeno]         |     iPad      |
-|                   |        [TAKUMI³]         |     iPad      |
-|                   |          [osu!]          | Windows、iPad |
-|                   |       [osu!droid]        |    Android    |
-|                   |        [polytone]        |     iPad      |
-|                   |         [舞立方]         |     街机      |
-| 文字冒险/视觉小说 |  [Minecraft Story Mode]  |    Windows    |
-|                   |        [丰裕之角]        |    Windows    |
-|                   |       [完美的一天]       |    Windows    |
-|                   |      [STEINS;GATE]       |    Windows    |
-|                   |         [OMORI]          |    Windows    |
-|                   |      [Stellar Code]      |    Windows    |
-|       其他        | [Minecraft Java Edition] |    Windows    |
+|             Genre             |           Game           |   Platform    |
+| :---------------------------: | :----------------------: | :-----------: |
+|         Rhythm games          |         [Arcaea]         |     iPad      |
+|                               |        [AstroDX]         |     iPad      |
+|                               |         [Cytoid]         |     iPad      |
+|                               |        [Cytus II]        |     iPad      |
+|                               |          [D4DJ]          |     iPad      |
+|                               |        [Dynamix]         |     iPad      |
+|                               |        [GROOVE 2]        |     iPad      |
+|                               |     [Hexa Hysteria]      |     iPad      |
+|                               |         [KALPA]          |     iPad      |
+|                               |         [Lanota]         |     iPad      |
+|                               |       [MUSE DASH]        |     iPad      |
+|                               |         [maimai]         |    Arcade     |
+|                               |        [Malody V]        |     iPad      |
+|                               |         [Milthm]         |     iPad      |
+|                               |         [Orzmic]         |     iPad      |
+|                               |       [OverRapid]        |     iPad      |
+|                               |    [Paradigm: Reboot]    |     iPad      |
+|                               |        [Phigros]         |     iPad      |
+|                               |         [Phira]          |     iPad      |
+|                               |     [Project SEKAI]      |     iPad      |
+|                               |         [RAVON]          |     iPad      |
+|                               |         [RYCEAM]         |     iPad      |
+|                               |        [Rizline]         |     iPad      |
+|                               |        [Rotaeno]         |     iPad      |
+|                               |        [TAKUMI³]         |     iPad      |
+|                               |          [osu!]          | Windows, iPad |
+|                               |       [osu!droid]        |    Android    |
+|                               |        [polytone]        |     iPad      |
+|                               |       [DanceCube]        |    Arcade     |
+| Text adventure / visual novel |  [Minecraft Story Mode]  |    Windows    |
+|                               |        [丰裕之角]        |    Windows    |
+|                               |     [A Perfect Day]      |    Windows    |
+|                               |      [STEINS;GATE]       |    Windows    |
+|                               |         [OMORI]          |    Windows    |
+|                               |      [Stellar Code]      |    Windows    |
+|             Other             | [Minecraft Java Edition] |    Windows    |
 
 :::
 
@@ -75,7 +75,7 @@ id: FDPJMN
 [Paradigm: Reboot]: https://paradigm.tunergames.com
 [Phigros]: https://x.com/Phigros_PGS
 [Phira]: https://phira.moe
-[プロセカ]: https://pjsekai.sega.jp
+[Project SEKAI]: https://pjsekai.sega.jp
 [RAVON]: https://synthnova.app
 [RYCEAM]: https://x.com/RYCEAM_Official
 [Rizline]: https://x.com/RizlineGlobal
@@ -84,53 +84,53 @@ id: FDPJMN
 [osu!]: https://osu.ppy.sh
 [osu!droid]: https://osudroid.moe
 [polytone]: https://x.com/polytone_jp
-[舞立方]: https://space.bilibili.com/1324894801
+[DanceCube]: https://space.bilibili.com/1324894801
 [Minecraft Story Mode]: https://minecraft.wiki/w/Story_Mode:Wiki
 [丰裕之角]: https://store.steampowered.com/app/816600
-[完美的一天]: https://store.steampowered.com/app/843810
+[A Perfect Day]: https://store.steampowered.com/app/843810
 [STEINS;GATE]: https://store.steampowered.com/app/412830
 [OMORI]: https://store.steampowered.com/app/1150690
 [Stellar Code]: https://store.steampowered.com/app/3411510
 [Minecraft Java Edition]: https://minecraft.wiki/w/Story_Mode:Wiki
 
-我能一下子想起来的游戏大致也就这三个类别，先来介绍一下音游吧。
+The games I can think of off the top of my head roughly fall into these three genres. Let me start with rhythm games.
 
-### 音游
+### Rhythm Games
 
-第一款玩的音游应该是 [节奏大师](https://da.qq.com/) 吧，在那之后也玩过 [Piano Tiles 2](https://play.google.com/store/apps/details?id=com.kooapps.pianotiles2gp)，但这些都还只是娱乐向的，还算比较大众的游戏。
+The first rhythm game I played was probably [节奏大师](https://da.qq.com/) (Rhythm Master). After that I also played [Piano Tiles 2](https://play.google.com/store/apps/details?id=com.kooapps.pianotiles2gp), but these were all still just casual games with fairly mainstream appeal.
 
-根据自己写的日记，
+According to the diary I kept,
 
-## 科技
+## Technology
 
-## 编程
+## Programming
 
 ![Most Used Languages](https://github-stats-extended-cierra-runis.vercel.app/api/top-langs/?username=Cierra-Runis&show_icons=true&title_color=ad80ff&icon_color=ff8000&text_color=9f9f9f&bg_color=22272E00&layout=compact&langs_count=10&border_radius=16&size_weight=1&count_weight=0&hide=cmake,c%2B%2B&exclude_repo=github-readme-stats,LiteLoaderQQNT,qweather_icons)
 
-## 字体、语言、排版、Unicode
+## Fonts, Languages, Typography, Unicode
 
-## 学科
+## Academic Subjects
 
-### 数学
+### Mathematics
 
-### 物理
+### Physics
 
-## 交通
+## Transportation
 
-### 地铁
+### Subways
 
-### 飞机
+### Airplanes
 
-## 亚文化
+## Subcultures
 
-::: details 🤔 好像不是很建议阅读这段？
+::: details 🤔 Maybe reading this section isn't such a good idea?
 
-### 二次元
+### Anime, Manga, and Games
 
-### 说的道理
+### 说的道理 (Otto memes)
 
-### 東方プロジェクト、Cookie☆、淫梦
+### Touhou Project, Cookie☆, Inmu
 
-### VoiceVox、VoiceRoid
+### VoiceVox, VoiceRoid
 
 :::

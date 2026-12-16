@@ -3,68 +3,68 @@ date: '2024-03-28T13:41:56+08:00'
 id: YRJEQM
 ---
 
-# React Native 使用报告（二）
+# React Native Usage Report (2)
 
-被恶心到了，我要狠狠的吐槽。
+It disgusted me, and I'm going to rant my heart out.
 
-最近在恶补 React、Next.js、React Native，我先谈谈这个 React Native。
+Lately I've been cramming React, Next.js, and React Native. Let me start with React Native.
 
-## 语言不行？
+## The Language Won't Do?
 
-几个月下来，对 [TypeScript](https://www.typescriptlang.org) 的了解更深了，能基本使用 TypeScript 了，像是它的解构，挺有趣的。自己也用 TypeScript 开发了一个 [VS Code 插件](https://github.com/Cierra-Runis/based_vscode_extension)，可以说是这个项目后才对 TypeScript 有了好感。
+Over the past few months, I've come to know [TypeScript](https://www.typescriptlang.org) better and can basically use it now. Its destructuring, for one, is pretty fun. I also built a [VS Code extension](https://github.com/Cierra-Runis/based_vscode_extension) with TypeScript, and you could say it was only after this project that I warmed up to TypeScript.
 
-有关它的类型，我还是不太能看懂，特别是我想要知道一个类型到底是怎样的时候，也就是翻源码的时候，要在很多联合类型直接跳转，这挺麻烦的。而之前也谈过，[Dart](https://dart.dev) 很直观，没有这么绕 —— 但我也确实想要 Dart 加入联合类型就是了。
+As for its types, I still can't quite read them, especially when I want to know what a type really looks like, that is, when I'm digging through the source and have to jump around between lots of union types, which is quite a hassle. And as I've said before, [Dart](https://dart.dev) is very intuitive and not this convoluted - though I do actually want Dart to add union types.
 
-对了，补充一点，之前说到 Java 没有空安全检查，这不太对，因为后面较新版本的 Java 有空安全，我也看到有的 Java 使用了 `@Nullable` 注释。
+Oh, one correction: I said earlier that Java has no null safety checks. That's not quite right, because newer versions of Java do have null safety, and I've also seen some Java code using the `@Nullable` annotation.
 
-我不确定现在公司里都用的什么版本的 Java，不会还是 Java 8 吧？我是建议一直跟最新的，不管是语言还是框架，它们为什么要更新呢？因为它们加入了一些新东西，这些东西肯定是被好好讨论后才加入的，而被 deprecate 的那些东西，终将是会被删掉的，不升级还不行。新版本一般也会修复一些 bug、提升些性能，向后兼容的版本范围也可能变小，总之更新是好事。
+I'm not sure which Java version companies are using these days. Surely it's not still Java 8? My advice is to always keep up with the latest, whether it's a language or a framework. Why do they release updates? Because they've added new things, and those things were surely only added after proper discussion. And the things that get deprecated will be removed in the end, so not upgrading isn't an option. New versions also generally fix some bugs and improve performance, and the range of backward-compatible versions may shrink too. In short, updating is a good thing.
 
-但也要求这个过程是渐进的，不然出 bug 会很难受，比如说 Windows 升级，我甚至不想让它自动更新。
+But the process also needs to be gradual, or it'll be painful when bugs appear. Take Windows upgrades: I don't even want it to update automatically.
 
-## 框架不行？
+## The Framework Won't Do?
 
-### 组件设计
+### Component Design
 
-这个我还是要批评的，基础组件太少，布局写起来很麻烦。
+I still have to criticize this: there are too few basic components, and writing layouts is a pain.
 
-这时候我就去找组件库，找到个 [React Native Paper](https://reactnativepaper.com) 库，用的是 [Material Design 3](https://m3.material.io) 的设计，但也没有像 Flutter 里 `Scaffold` 的存在，凑合凑合还算过得去。
+So I went looking for a component library and found [React Native Paper](https://reactnativepaper.com), which uses the [Material Design 3](https://m3.material.io) design. It doesn't have anything like Flutter's `Scaffold` either, but it's passable if you make do.
 
-### 组件修改
+### Modifying Components
 
-样式确实可以不放在另一个文件夹里，能写内联的，在 React Native 里经常使用 `style` 属性修改，在谈 Next.js 我还会再说个 Tailwind CSS。
+Styles indeed don't have to live in a separate folder; you can write them inline, and in React Native you often modify them through the `style` property. I'll bring up Tailwind CSS when I talk about Next.js.
 
-Lint 提示确实还是不太好，有些属性名和原来的 CSS 属性名还有区别，我可不想被累死。
+Lint hints are indeed still not great, and some property names differ from the original CSS ones. I don't want to be worked to death.
 
-### 组件在多平台下的表现
+### How Components Behave Across Platforms
 
-这个我就不多谈了，React Native 表现挺差的，但我现在只搞 Android 这边的，随他去吧。
+I won't say much about this one. React Native does pretty badly here, but I'm only working on the Android side for now, so whatever.
 
-### Navigation 导航
+### Navigation
 
-我草死你的妈啊 😅，难用一匹 —— 我现在使用的是 [@react-navigation](https://reactnavigation.org/docs/getting-started) 这个包。
+Fuck your dead mother 😅, this is unusable as hell - I'm currently using the [@react-navigation](https://reactnavigation.org/docs/getting-started) package.
 
-首先，我还是不喜欢命名路由，对 Flutter 来说一样。第一这意味着路由名称是硬编码的字符串，一旦重构会很麻烦；第二传参变得毫无类型可言，我该怎么判断它有没有我要的参数，我难道要每个需要传参的页面（路由、提示框）里都写 `as`？而且我如果修改了参数类型，在 `navigation.navigate` 这边是不会有任何提示的。
+First, I still don't like named routes, and the same goes for Flutter. For one, it means route names are hardcoded strings, which makes refactoring a pain. For another, passing parameters loses any semblance of typing. How am I supposed to tell whether it has the parameter I want? Do I have to write `as` in every page (route, dialog) that takes parameters? And if I change a parameter's type, there won't be any hint at all on the `navigation.navigate` side.
 
-对了，这个 `navigate` 函数本身的类型好像有问题，不知道为什么它要求的是 `never`，而我需要传入字符串和给页面的传参，但是它也只是有个 lint 报错在那，用还是能用。
+Oh, and the type of this `navigate` function itself seems to be off. For some reason it asks for `never`, while I need to pass in a string and the parameters for the page. But it's only a lint error sitting there; it still works.
 
-再就是这个在 Flutter 里称作 `AppBar` 的东西 —— 谁要你自动给我每个路由里的界面都带上了？但这样我人又懵了，对哦，那我自己要写 `AppBar` 对吧，嗯，React Native Paper 里有个叫 `Appbar` 的东西，挺好的…… 等一下，返回按钮不是自动 implement 的，因为这两个包直接没有关系。也就是说我还要自己写一个 `AppBar` 组件，自己看看这个组件上级有没有路由，有就像 Flutter 那样自动 implement。
+Then there's the thing that Flutter calls an `AppBar` - who asked you to automatically slap one onto the screen of every route? But then I got confused again: oh right, so I have to write the `AppBar` myself, yeah? Well, React Native Paper has something called `Appbar`, nice... wait, the back button isn't implemented automatically, because the two packages have nothing to do with each other. In other words, I'd also have to write my own `AppBar` component that checks whether there's a route above it and, if so, implements the button automatically the way Flutter does.
 
-唯一一点好处就是，这个页面间跳转动画挺好看，因为跳转动画是 Android 自带的，因为跳转是使用了原生的。
+The only upside is that the transition animation between pages looks quite nice, because the animation is Android's own, since navigation uses the native one.
 
-## Debug 工具不方便
+## Debugging Tools Are Inconvenient
 
-对，今天开个第三节继续吐槽 React Native。
+Yes, today I'm opening a third section to keep ranting about React Native.
 
-我是使用 VS Code 和 React Native Cli 进行开发的，还使用了 Microsoft 开发的一个插件。
+I develop with VS Code and React Native Cli, along with an extension developed by Microsoft.
 
-首先恶心人的地方是启动，不能 <kbd>F5</kbd> 启动（或者说我不知道怎么配置），要 <KbdGroup><kbd>Ctrl</kbd><span>+</span><kbd>Shift</kbd><span>+</span><kbd>P</kbd></KbdGroup> 在面板里选择。这还行，但接下来我人晕了，VS Code 没有进入调试模式 —— 就是底下状态条没黄，这说明它没有 VS Code Debugger，这？（刚找到篇 [文章](https://blog.logrocket.com/debugging-react-native-vs-code) 说有插件能，等我用了之后再补充）
+The first disgusting part is launching. You can't launch with <kbd>F5</kbd> (or rather, I don't know how to configure it); you have to press <KbdGroup><kbd>Ctrl</kbd><span>+</span><kbd>Shift</kbd><span>+</span><kbd>P</kbd></KbdGroup> and pick it from the palette. That's tolerable, but what came next left me dizzy: VS Code doesn't enter debug mode - the status bar at the bottom doesn't turn yellow, which means it has no VS Code Debugger. Seriously? (I just found an [article](https://blog.logrocket.com/debugging-react-native-vs-code) that says there's an extension for it. I'll add to this after I've tried it)
 
-我出错了不知道具体错误在哪，鼠标不会自动跳到出问题的代码去，
+When something goes wrong, I don't know where exactly the error is, and the cursor doesn't automatically jump to the offending code,
 
-而且我这玩意不能热重启，我只能重载 VS Code 再启动 —— 而热更新也是，很多时候我都不知道它有没有更新，特别是在出 bug 后，保持黑屏，还得自己重启。
+And I can't hot restart this thing; I can only reload VS Code and launch again - the same goes for hot reload: a lot of the time I don't even know whether it has updated, especially after a bug, when the screen just stays black and I have to restart it myself.
 
-## 结尾
+## Closing
 
-总之写起来很累，相比较 Flutter，无论是布局、导航、编程语言、调试工具，React Native 都没有很大的优势 —— 它最大的优势可能就是沾了 React 的光，“熟悉 Web 前端开发的技术人员只需很少的学习就可以进入移动应用开发领域”，但 React 嘛，还是让它好好搞网页开发吧，移动应用真不适合。
+In short, it's exhausting to write. Compared with Flutter, React Native has no great advantage in layout, navigation, programming language, or debugging tools - its biggest advantage may be riding on React's coattails: "developers familiar with web frontend development can enter mobile app development with very little learning". But React, well, let it stick to web development. It really isn't suited to mobile apps.
 
-PS：本报告可能会有第三期。
+PS: There may be a third installment of this report.

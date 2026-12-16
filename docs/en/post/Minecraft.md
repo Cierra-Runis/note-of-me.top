@@ -5,42 +5,42 @@ id: KXZIVN
 
 # Minecraft
 
-最近在折腾 Minecraft 服务器，有了想写的东西，也就一并写在这里。
+I've been tinkering with a Minecraft server lately and found things I wanted to write about, so I'll put them all down here.
 
 ## Minecraft Java Edition
 
-这真的是对我影响最大的游戏，没有之一了。可惜的是，我已经完全没有自己接触的这款游戏时的任何记忆了，想讲的事情很多。
+This really is the game that has influenced me the most, bar none. Sadly, I no longer have any memory at all of when I first came across it. There's a lot I want to talk about.
 
-当时玩的最多的单人版本还是 `1.7.2`，其他的比如 `1.6.4`、`1.7.10`、`1.8`、`1.10.2` 这几个比较有记忆点的版本相比之下玩得比较少。而服务器的话，就看服务器是用的哪个版本。
+The single-player version I played most back then was `1.7.2`. Others that stand out in my memory, such as `1.6.4`, `1.7.10`, `1.8`, and `1.10.2`, I played less by comparison. As for servers, it depended on which version the server used.
 
-电脑上用的是一款名为“麦块我的世界盒子”的软件，当时我完全没学过 Java，只知道 Minecraft 是用 Java 编写的，不知道 Minecraft 本身不能像 EXE 程序一样双击启动，而是需要启动器启动。启动器也就是包了一层 GUI，方便配置一些启动参数，最后也是一条命令行启动 —— 也是，EXE 是 Windows 系统的可执行文件，而 Minecraft Java Edition 又不是只支持 Windows 的，macOS 和 Linux 都行。~~真的有人会在 Linux 玩游戏吗？~~
+On the computer, I used a piece of software called "麦块我的世界盒子" (MaiKuai Minecraft Box). Back then I hadn't learned any Java at all. I only knew that Minecraft was written in Java, not that Minecraft itself can't be started by double-clicking like an EXE program and needs a launcher instead. A launcher is just a GUI wrapped around it that makes it easy to configure some launch parameters, and in the end it's still started with a single command line - which makes sense: EXE is the executable format for Windows, and Minecraft Java Edition doesn't only support Windows; macOS and Linux work too. ~~Does anyone really play games on Linux?~~
 
-现在比较流行的有 [HMCL](https://github.com/HMCL-dev/HMCL) 和 [PCL2](https://github.com/Hex-Dragon/PCL2) 两款启动器，和麦块一样，只是麦块还带有一些论坛性质，记得还能在上面看相关视频来着。
+The popular launchers nowadays are [HMCL](https://github.com/HMCL-dev/HMCL) and [PCL2](https://github.com/Hex-Dragon/PCL2). They're the same kind of thing as MaiKuai, except that MaiKuai was also something of a forum, and I seem to remember you could even watch related videos on it.
 
-实际上 Minecraft 是付费游戏，但官方对于盗版的态度很平和，没有进行打压，这也让不少像我这样没有钱买游戏的小朋友玩到它。对于盗版行为，我在以后会写篇文章议论一下。我当时确实很想获取正版账号，因为盗版账号是没有皮肤的，默认为 Steve；以及部分服务器开启了“正版验证”，即只允许有正版账号的玩家加入。
+Minecraft is actually a paid game, but the developers have taken a very relaxed attitude toward piracy and haven't cracked down on it, which let many kids like me, without the money to buy games, play it. I'll write an article discussing piracy at some point. Back then I really did want a legitimate account, because pirated accounts had no skin and defaulted to Steve, and some servers had "online mode" turned on, which only lets players with legitimate accounts join.
 
-当时的价格为 165 人民币，我是实在都不可能搞到这么多钱，更何况网购还卡脖子，直到初三后才有了网购能力。而 2022 年 5 月 13 日，鉴于 Minecraft 买基岩版送 Java 且价格非常实惠，也就终于入正了，作为这么多年来陪伴的感谢。
+The price at the time was CNY 165. There was just no way I could come up with that much money, not to mention that online shopping was another hurdle: I wasn't able to shop online until after my third year of middle school. Then on May 13, 2022, seeing that buying Minecraft Bedrock Edition came with Java Edition, and at a very good price, I finally bought a legitimate copy, as thanks for its company over all these years.
 
-在没有正版账号的时候，皮肤可以用皮肤站进行修改，像是现在都还在运营的 [LittleSkin](https://littleskin.cn)，而具体的皮肤文件，则可以到 [McBBS](https://www.mcbbs.co) 或是 [我的世界中文下载站](http://www.minecraftxz.com) 找喜欢的，当然也可以自己制作。我自己是不会画的，我找了一个自己喜欢的皮肤，浅浅的修改一下，便有了使用至今的这个皮肤。
+Without a legitimate account, you could change your skin through a skin station, such as [LittleSkin](https://littleskin.cn), which is still running today. As for the skin files themselves, you could look for ones you liked on [McBBS](https://www.mcbbs.co) or [我的世界中文下载站](http://www.minecraftxz.com) (a Chinese Minecraft download site), and of course you could also make your own. I can't draw, so I found a skin I liked, modified it ever so slightly, and that became the skin I still use today.
 
-[在铁路上](https://zh.minecraft.wiki/w/Tutorial:%E6%88%90%E5%B0%B1%E6%8C%87%E5%8D%97#-{zh-cn:%E5%9C%A8%E9%93%81%E8%B7%AF%E4%B8%8A;zh-tw:%E6%9A%A2%E8%A1%8C%E7%84%A1%E9%98%BB;zh-hk:%E6%9A%A2%E8%A1%8C%E7%84%A1%E9%98%BB;}-) 是 Minecraft 中的一个 [成就](https://zh.minecraft.wiki/w/%E6%88%90%E5%B0%B1%EF%BC%88%E6%B6%88%E6%AD%A7%E4%B9%89%EF%BC%89)，它要求玩家“通过矿车旅行，移动到至少离出发点 500 米的位置”，然而不知道为什么，我就是无法获得这个成就 —— 为此还铺设了很长很长的一条轨道，消失在无穷远点的那种 —— 现在想想，可能是创造模式不能获取成就吧。
+[On A Rail](https://minecraft.wiki/w/Tutorial:Achievement_guide) is one of the [achievements](https://minecraft.wiki/w/Achievement) in Minecraft. It requires the player to "travel by minecart to a point at least 500 meters away from where you started". Yet for some reason, I just couldn't get this achievement - I even laid a very, very long track for it, the kind that vanishes into a point at infinity - and thinking about it now, maybe it's that you can't earn achievements in creative mode.
 
 ## Minecraft Bedrock Edition
 
-手机上用的就是“多玩我的世界盒子”啦，当时里面的很多视频都是转载自 Youtube 的，像是粉红羊、钻石哥啥的。
+On my phone I used "多玩我的世界盒子" (Duowan Minecraft Box). Many of the videos in it back then were reposted from YouTube, with the likes of Pink Sheep and DanTDM.
 
-这里提两个视频。第一个严谨来说是系列视频，官方名称叫 [Minecraft for Noobs](https://youtube.com/playlist?list=PLjxIP-vsTvu3Xg6zWYVNB_urX6dXoI3nY)，是个动画视频，推荐看看。第 10 集用到了 [OMFG-Hello](https://www.youtube.com/watch?v=ih2xubMaZWI) 这首歌，总之挺好听的（现在觉得有点土就是了）。
+I'll mention two videos here. The first is, strictly speaking, a series, officially called [Minecraft for Noobs](https://youtube.com/playlist?list=PLjxIP-vsTvu3Xg6zWYVNB_urX6dXoI3nY). It's animated, and I recommend checking it out. Episode 10 uses the song [OMFG-Hello](https://www.youtube.com/watch?v=ih2xubMaZWI), which is quite nice anyway (though it feels a little tacky now).
 
-其次是
+The second is
 
-## 服务器
+## Servers
 
-/// TODO: 玩服务器
+/// TODO: Playing on servers
 
-后面开始自己搭建服务器。第一次写 `bat` 文件，面对黑窟窟的 `cmd` 和一堆 log，着实让我头大。
+Later I started setting up servers myself. Writing a `bat` file for the first time, facing a pitch-black `cmd` and a pile of logs, really gave me a headache.
 
-当初选的是 [Sponge](https://spongepowered.org) 端 —— 官网说今年 10 周年，看来这是 2014 年之后的事 —— 教程按 McBBS 来的，现在看来 Sponge 端不温不火的，我现在应该是不会再选这个端了 —— 不一定呢，或许哪天起兴致了会把所有端都体验一次呢。
+What I chose at the time was [Sponge](https://spongepowered.org) - its website says this year is its 10th anniversary, so this must have been after 2014 - and I followed a tutorial on McBBS. Looking at it now, Sponge is neither hot nor cold, and I probably wouldn't choose it again - though who knows, maybe one day I'll get the urge to try every server platform out there.
 
-Sponge 端用的是 plugin 而不是传统的 mod，当初应该是放在 `mods` 文件夹下就是了，现在是 `plugins` 文件夹。这也使得 Sponge 成为了一个比较特殊的端。
+Sponge uses plugins rather than traditional mods. Back then I think they went in the `mods` folder; now it's the `plugins` folder. This also makes Sponge a rather special server platform.
 
-## 再出发
+## Setting Out Again

@@ -3,265 +3,265 @@ date: '2025-03-25T23:34:26+08:00'
 id: PFVARR
 ---
 
-# 网络
+# Networking
 
-计算机网络很有意思，然而曾经的教学方式让我对它产生了厌恶感，这是令人悲哀的，我喜欢从现实出发，而不是从书本出发。
+Computer networking is fascinating, yet the way I was once taught made me loathe it, which is a sad thing. I like to start from reality, not from books.
 
-让我们先列个表，看看自己所拥有的设备都支持哪些网络连接方式。
+Let's start with a table to see which network connections my devices support.
 
-## 设备清单
+## Device List
 
-|      设备      |             型号             |         有线         |      Wi-Fi 世代       |                          简要备注                          |
-| :------------: | :--------------------------: | :------------------: | :-------------------: | :--------------------------------------------------------: |
-|      手机      |         [Redmi K70]          |          -           | Wi-Fi 7[^1]、Wi-Fi 6E |                 MLO；MIMO 2×2；[同步双频]                  |
-|      手机      |     [iPhone 16 Pro Max]      |          -           |        Wi-Fi 7        |                          MIMO 2×2                          |
-|    ~~平板~~    | ~~[iPad Pro 11-inch (3rd)]~~ |        ~~-~~         |     ~~Wi-Fi 6E~~      |            ~~2.4G、5G [同步双频]；MIMO 80 MHz~~            |
-|      平板      |   [iPad Pro 11-inch (M5)]    |          -           |        Wi-Fi 7        |                          MIMO 2×2                          |
-|      Mac       |        [Mac mini M4]         |    RJ45 千兆网口     |       Wi-Fi 6E        |                             -                              |
-| ~~笔记本电脑~~ |   ~~[拯救者 R7000P 2021]~~   |  ~~RJ45 千兆网口~~   |      ~~Wi-Fi 6~~      |                             -                              |
-|    台式电脑    |             DIY              |  单 RJ45 2.5 G 网口  |        Wi-Fi 7        |                             -                              |
-|      光猫      |          H3-2sLite           | 四 RJ45 千兆 LAN 口  |      不需要在意       |                             -                              |
-|  ~~主路由器~~  |     ~~[锐捷 RG-MA3063]~~     | ~~四 RJ45 千兆网口~~ |      ~~Wi-Fi 6~~      |     ~~最高 3000 Mb/s；MIMO 2×2；四网口任一作 WAN 口~~      |
-|    主路由器    |        [小米 AX3000T]        |   四 RJ45 千兆网口   |        Wi-Fi 6        | 最高 574 + 2402 ≈ 3000 Mb/s；MIMO 2×2；四网口任一作 WAN 口 |
-|    副路由器    |          [斐讯 K2]           |   五 RJ45 百兆网口   |        Wi-Fi 5        |           最高 1200 Mb/s；五网口其一固定 WAN 口            |
+|      Device      |            Model             |           Wired           |   Wi-Fi Generation    |                               Brief Notes                                |
+| :--------------: | :--------------------------: | :-----------------------: | :-------------------: | :----------------------------------------------------------------------: |
+|      Phone       |         [Redmi K70]          |             -             | Wi-Fi 7[^1], Wi-Fi 6E |                 MLO; MIMO 2×2; [Simultaneous dual-band]                  |
+|      Phone       |     [iPhone 16 Pro Max]      |             -             |        Wi-Fi 7        |                                 MIMO 2×2                                 |
+|    ~~Tablet~~    | ~~[iPad Pro 11-inch (3rd)]~~ |           ~~-~~           |     ~~Wi-Fi 6E~~      |            ~~2.4G, 5G [Simultaneous dual-band]; MIMO 80 MHz~~            |
+|      Tablet      |   [iPad Pro 11-inch (M5)]    |             -             |        Wi-Fi 7        |                                 MIMO 2×2                                 |
+|       Mac        |        [Mac mini M4]         |     RJ45 gigabit port     |       Wi-Fi 6E        |                                    -                                     |
+|    ~~Laptop~~    |   ~~[Legion R7000P 2021]~~   |   ~~RJ45 gigabit port~~   |      ~~Wi-Fi 6~~      |                                    -                                     |
+|     Desktop      |             DIY              |    1× RJ45 2.5 G port     |        Wi-Fi 7        |                                    -                                     |
+|  Optical modem   |          H3-2sLite           | 4× RJ45 gigabit LAN ports |      Don't care       |                                    -                                     |
+| ~~Main router~~  |    ~~[Ruijie RG-MA3063]~~    | ~~4× RJ45 gigabit ports~~ |      ~~Wi-Fi 6~~      |     ~~Up to 3000 Mb/s; MIMO 2×2; any of the four ports can be WAN~~      |
+|   Main router    |       [Xiaomi AX3000T]       |   4× RJ45 gigabit ports   |        Wi-Fi 6        | Up to 574 + 2402 ≈ 3000 Mb/s; MIMO 2×2; any of the four ports can be WAN |
+| Secondary router |         [Phicomm K2]         |  5× RJ45 100 Mb/s ports   |        Wi-Fi 5        |          Up to 1200 Mb/s; one of the five ports is fixed as WAN          |
 
-[^1]: Wi-Fi 7 相关功能需 OTA 升级后开放，具体时间需待有关监管部门批准后推送
+[^1]: Wi-Fi 7 features will be enabled after an OTA update, to be pushed once approved by the relevant regulators
 
 [Redmi K70]: https://www.mi.com/redmi-k70/specs
-[iPhone 16 Pro Max]: https://support.apple.com/zh-cn/121032
-[iPad Pro 11-inch (3rd)]: https://support.apple.com/zh-cn/111897
-[iPad Pro 11-inch (M5)]: https://support.apple.com/zh-cn/125406
-[Mac mini M4]: https://support.apple.com/zh-cn/121555
-[拯救者 R7000P 2021]: https://item.lenovo.com.cn/product/1013207.html
-[锐捷 RG-MA3063]: https://www.acwifi.net/21472.html
-[小米 AX3000T]: https://www.mi.com/xiaomi-ax3000t
-[斐讯 K2]: https://product.yesky.com/product/977/977854/param.shtml
-[同步双频]: #双频合一与同步双频
+[iPhone 16 Pro Max]: https://support.apple.com/en-us/121032
+[iPad Pro 11-inch (3rd)]: https://support.apple.com/en-us/111897
+[iPad Pro 11-inch (M5)]: https://support.apple.com/en-us/125406
+[Mac mini M4]: https://support.apple.com/en-us/121555
+[Legion R7000P 2021]: https://item.lenovo.com.cn/product/1013207.html
+[Ruijie RG-MA3063]: https://www.acwifi.net/21472.html
+[Xiaomi AX3000T]: https://www.mi.com/xiaomi-ax3000t
+[Phicomm K2]: https://product.yesky.com/product/977/977854/param.shtml
+[Simultaneous dual-band]: #band-steering-and-simultaneous-dual-band
 
-## 参考信息
+## Reference Information
 
-提前声明：本文内容仅供参考，请以信息来源为准。
+A disclaimer up front: this article is for reference only. Please defer to the original sources.
 
-### 有关比特、字节、速率的换算
+### Converting Between Bits, Bytes, and Rates
 
-- 换算关系
+- Conversions
   - 1 Byte = 8 bit
-  - 通信等领域
+  - Telecommunications and similar fields
     - 1 KB = 1000 Byte
     - 1 MB = 1000 KB
     - 1 GB = 1000 MB
-  - 计算机储存
+  - Computer storage
     - 1 KiB = 1024 Byte
     - 1 MiB = 1024 KiB
     - 1 GiB = 1024 MiB
-- 常见速率
+- Common rates
   - 100 Mb/s = 12.5 MB/s = 11.921 MiB/s
   - 1000 Mb/s = 125 MB/s = 119.21 MiB/s
   - 10000 Mb/s = 1.25 GB/s = 1.164 GiB/s
 
-个人很讨厌使用 bit 而不是 Byte 来表示速率，一点都不直观，也讨厌千进制。
+Personally, I hate using bits instead of bytes to express rates. It's not intuitive at all. I hate the base-1000 system too.
 
-### Wi-Fi 世代
+### Wi-Fi Generations
 
-下表来自 [维基百科](https://zh.wikipedia.org/wiki/Wi-Fi#%E4%B8%96%E4%BB%A3)：
+The table below is from [Wikipedia](https://zh.wikipedia.org/wiki/Wi-Fi#%E4%B8%96%E4%BB%A3) (in Chinese):
 
-| Wi-Fi 世代 | IEEE 标准  |   年份   |   最大速率    | 频段 GHz  |
-| :--------: | :--------: | :------: | :-----------: | :-------: |
-|  Wi-Fi 4   | [802.11n]  |   2009   |    75 MB/s    |  2.4、5   |
-|  Wi-Fi 5   | [802.11ac] |   2013   |   867 MB/s    |   5[^2]   |
-|  Wi-Fi 6   | [802.11ax] |   2021   |   1.2 GB/s    |  2.4、5   |
-|  Wi-Fi 6E  | [802.11ax] |   2021   |   1.2 GB/s    |   6[^3]   |
-|  Wi-Fi 7   | [802.11be] | 2024[^4] | 2.88 GB/s[^5] | 2.4、5、6 |
-|  Wi-Fi 8   | [802.11bn] | ~~2028~~ |   12.5 GB/s   | 2.4、5、6 |
+| Wi-Fi Generation | IEEE Standard |   Year   |   Max Rate    | Bands GHz |
+| :--------------: | :-----------: | :------: | :-----------: | :-------: |
+|     Wi-Fi 4      |   [802.11n]   |   2009   |    75 MB/s    |  2.4, 5   |
+|     Wi-Fi 5      |  [802.11ac]   |   2013   |   867 MB/s    |   5[^2]   |
+|     Wi-Fi 6      |  [802.11ax]   |   2021   |   1.2 GB/s    |  2.4, 5   |
+|     Wi-Fi 6E     |  [802.11ax]   |   2021   |   1.2 GB/s    |   6[^3]   |
+|     Wi-Fi 7      |  [802.11be]   | 2024[^4] | 2.88 GB/s[^5] | 2.4, 5, 6 |
+|     Wi-Fi 8      |  [802.11bn]   | ~~2028~~ |   12.5 GB/s   | 2.4, 5, 6 |
 
-[^2]: Wi-Fi 5 仅指定在 5 GHz 频段的操作，2.4 GHz 频段的操作由 Wi-Fi 4 指定
+[^2]: Wi-Fi 5 only specifies operation in the 5 GHz band; operation in the 2.4 GHz band is specified by Wi-Fi 4
 
-[^3]: Wi-Fi 6E 是指在 6 GHz 频段运行的 Wi-Fi 设备的行业名称，其提供了 Wi-Fi 6 的功能和特性并扩展到 6 GHz 频段
+[^3]: Wi-Fi 6E is the industry name for Wi-Fi devices that operate in the 6 GHz band. It offers the features and capabilities of Wi-Fi 6, extended to the 6 GHz band
 
-[^4]: Wi-Fi 联盟在 2024 年开始认证 Wi-Fi 7 设备，但截至 2025 年 1 月，Wi-Fi 7 尚未被正式批准
+[^4]: The Wi-Fi Alliance began certifying Wi-Fi 7 devices in 2024, but as of January 2025, Wi-Fi 7 had not been officially ratified
 
-[^5]: 中文维基百科给出的数值已经过时，以英文维基百科为准
+[^5]: The value given by Chinese Wikipedia is out of date; English Wikipedia's is used instead
 
-[802.11n]: https://zh.wikipedia.org/wiki/IEEE_802.11n
-[802.11ac]: https://zh.wikipedia.org/wiki/IEEE_802.11ac
-[802.11ax]: https://zh.wikipedia.org/wiki/Wi-Fi_6
-[802.11be]: https://zh.wikipedia.org/wiki/Wi-Fi_7
-[802.11bn]: https://zh.wikipedia.org/wiki/IEEE_802.11bn
+[802.11n]: https://en.wikipedia.org/wiki/IEEE_802.11n-2009
+[802.11ac]: https://en.wikipedia.org/wiki/IEEE_802.11ac-2013
+[802.11ax]: https://en.wikipedia.org/wiki/Wi-Fi_6
+[802.11be]: https://en.wikipedia.org/wiki/Wi-Fi_7
+[802.11bn]: https://en.wikipedia.org/wiki/IEEE_802.11bn
 
-- 在此注意 Wi-Fi 6 即我们目前最常用的 Wi-Fi 世代即可，而 Wi-Fi 7 的就属于战未来的了
-- 且在中国大陆，6 GHz 的频段尚未开放 —— 也有可能永远不会开放 🤗
+- All you need to note here is Wi-Fi 6, the generation we most commonly use today; Wi-Fi 7 belongs to fighting the wars of the future
+- Besides, the 6 GHz band isn't open yet in mainland China - and possibly never will be 🤗
 
-### Wi-Fi 速率
+### Wi-Fi Rates
 
-参见 [此视频](https://www.bilibili.com/video/av787776505)：
+See [this video](https://www.bilibili.com/video/av787776505):
 
-Wi-Fi 最大速率 = 编码方式 × 码率 × 最大信道有效子载波数量 × 单位时间符号传输数量 × 空间流数量
+Max Wi-Fi rate = coding bits × code rate × number of effective subcarriers in the widest channel × symbols transmitted per unit time × number of spatial streams
 
-以 Wi-Fi 6 与 Wi-Fi 7 为例，其最大速率计算如下：
+Taking Wi-Fi 6 and Wi-Fi 7 as examples, their max rates are calculated as follows:
 
-| Wi-Fi 世代 | 调制方式 | 编码方式 | 码率  |  带宽   | 单位时间符号传输数量 | 空间流数量 | 最大速率  |
-| :--------: | :------: | :------: | :---: | :-----: | :------------------: | :--------: | :-------: |
-|  Wi-Fi 6   | 1024-QAM |    10    |  5/6  | 160 MHz |        73529         |  MIMO 8×8  | 1.2 GB/s  |
-|  Wi-Fi 7   | 4096-QAM |    12    |  5/6  | 320 MHz |        73529         |  MIMO 8×8  | 2.88 GB/s |
+| Wi-Fi Generation | Modulation | Coding Bits | Code Rate | Bandwidth | Symbols per Unit Time | Spatial Streams | Max Rate  |
+| :--------------: | :--------: | :---------: | :-------: | :-------: | :-------------------: | :-------------: | :-------: |
+|     Wi-Fi 6      |  1024-QAM  |     10      |    5/6    |  160 MHz  |         73529         |    MIMO 8×8     | 1.2 GB/s  |
+|     Wi-Fi 7      |  4096-QAM  |     12      |    5/6    |  320 MHz  |         73529         |    MIMO 8×8     | 2.88 GB/s |
 
-- 大多数设备为 MIMO 2×2，也即对应 300 MB/s 和 720 MB/s
-- 有关调制方式参见 [此视频](https://www.bilibili.com/video/av113683137041105)
+- Most devices are MIMO 2×2, which corresponds to 300 MB/s and 720 MB/s
+- For modulation, see [this video](https://www.bilibili.com/video/av113683137041105)
 
-其实 [Wi-Fi 6 英文维基百科](https://en.wikipedia.org/wiki/Wi-Fi_6#Rate_set) 给出了单空间流最大速率表格，其相比于中文维基百科的更为简洁。
+Actually, [the English Wikipedia article on Wi-Fi 6](https://en.wikipedia.org/wiki/Wi-Fi_6#Rate_set) has a table of max rates for a single spatial stream, which is more concise than the one on Chinese Wikipedia.
 
-### 双频合一与同步双频
+### Band Steering and Simultaneous Dual-Band
 
-双频合一，又称双频优选，需要支持~~即时~~同步双频 RSDB 或并发双频 SDB 的设备，指路由器同时开启 2.4 GHz 和 5 GHz 两个频段，让设备自行选择连接的频段。
+Band steering, also known as Smart Connect, requires devices that support ~~real-time~~ real simultaneous dual-band (RSDB) or simultaneous dual-band (SDB). It means the router turns on both the 2.4 GHz and 5 GHz bands at the same time and lets devices choose which band to connect to.
 
-总之是狗屎，不要用，而且它们的措辞还总是混合在一起，具体看看这个 [知乎回答](https://www.zhihu.com/question/355416265/answer/891769324)，不懂也没关系。
+Anyway, it's dogshit, don't use it. And the terms are always getting mixed up with each other too. See this [Zhihu answer](https://www.zhihu.com/question/355416265/answer/891769324) for details; it's fine if you don't get it.
 
-### 以太网 Ethernet
+### Ethernet
 
-|   速度   |  非正式名称   | IEEE 标准 | 线缆类型 | 最大传输距离 |
-| :------: | :-----------: | :-------: | :------: | :----------: |
-| 10 Mb/s  |  [10BASE-T]   |   802.3   |  双绞线  |    100 m     |
-| 100 Mb/s |   100BASE-T   |  802.3u   |  双绞线  |    100 m     |
-|  1 Gb/s  | [1000BASE-LX] |  802.3z   |   光纤   |    5000 m    |
-|  1 Gb/s  | [1000BASE-T]  |  802.3ab  |  双绞线  |    100 m     |
-| 2.5 Gb/s | [2.5GBASE-T]  |  802.3bz  |  双绞线  |    100 m     |
-|  5 Gb/s  |  [5GBASE-T]   |  802.3bz  |  双绞线  |    100 m     |
-| 10 Gb/s  |  [10GBASE-T]  |  802.3an  |  双绞线  |    100 m     |
+|  Speed   | Informal Name | IEEE Standard |  Cable Type   | Max Distance |
+| :------: | :-----------: | :-----------: | :-----------: | :----------: |
+| 10 Mb/s  |  [10BASE-T]   |     802.3     | Twisted pair  |    100 m     |
+| 100 Mb/s |   100BASE-T   |    802.3u     | Twisted pair  |    100 m     |
+|  1 Gb/s  | [1000BASE-LX] |    802.3z     | Optical fiber |    5000 m    |
+|  1 Gb/s  | [1000BASE-T]  |    802.3ab    | Twisted pair  |    100 m     |
+| 2.5 Gb/s | [2.5GBASE-T]  |    802.3bz    | Twisted pair  |    100 m     |
+|  5 Gb/s  |  [5GBASE-T]   |    802.3bz    | Twisted pair  |    100 m     |
+| 10 Gb/s  |  [10GBASE-T]  |    802.3an    | Twisted pair  |    100 m     |
 
-[10BASE-T]: https://zh.wikipedia.org/wiki/10BASE-T
-[1000BASE-LX]: https://zh.wikipedia.org/wiki/吉比特以太网#1000BASE-LX
-[1000BASE-T]: https://zh.wikipedia.org/wiki/吉比特以太网#1000BASE-T
-[2.5GBASE-T]: https://zh.wikipedia.org/zh-cn/2.5GBASE-T與5GBASE-T
-[5GBASE-T]: https://zh.wikipedia.org/zh-cn/2.5GBASE-T與5GBASE-T
-[10GBASE-T]: https://zh.wikipedia.org/wiki/10吉比特乙太網路#10GBASE-T
+[10BASE-T]: https://en.wikipedia.org/wiki/10BASE-T
+[1000BASE-LX]: https://en.wikipedia.org/wiki/Gigabit_Ethernet#1000BASE-LX
+[1000BASE-T]: https://en.wikipedia.org/wiki/Gigabit_Ethernet#1000BASE-T
+[2.5GBASE-T]: https://en.wikipedia.org/wiki/2.5GBASE-T_and_5GBASE-T
+[5GBASE-T]: https://en.wikipedia.org/wiki/2.5GBASE-T_and_5GBASE-T
+[10GBASE-T]: https://en.wikipedia.org/wiki/10_Gigabit_Ethernet#10GBASE-T
 
-### 双绞线 CAT
+### Twisted Pair CAT
 
-下表来自 [此视频](https://www.bilibili.com/video/av459211809)：
+The table below is from [this video](https://www.bilibili.com/video/av459211809):
 
-|   规格   | 常规屏蔽模式 | 常规线规 AWG | 带宽 MHz | 100 Mb/s | 1 Gb/s | 2.5 Gb/s | 5 Gb/s | 10 Gb/s |
-| :------: | :----------: | :----------: | :------: | :------: | :----: | :------: | :----: | :-----: |
-| [CAT-5]  |     UTP      |      24      |   100    |    🉑     |        |          |        |         |
-| [CAT-5e] |     UTP      |      24      |   125    |    🉑     |   🉑    |  不稳定  | 不稳定 |         |
-| [CAT-6]  |  UTP 或 STP  |      23      |   250    |    🉑     |   🉑    |    🉑     | 不稳定 |  55 m   |
-| [CAT-6A] |     STP      |      23      |   500    |    🉑     |   🉑    |    🉑     |   🉑    |    🉑    |
-| [CAT-7]  |    S/FTP     |      23      |   600    |    🉑     |   🉑    |    🉑     |   🉑    |    🉑    |
-| [CAT-7A] |    S/FTP     |      22      |   1000   |    🉑     |   🉑    |    🉑     |   🉑    |    🉑    |
+|   Spec   | Usual Shielding | Usual Gauge AWG | Bandwidth MHz | 100 Mb/s | 1 Gb/s | 2.5 Gb/s |  5 Gb/s  | 10 Gb/s |
+| :------: | :-------------: | :-------------: | :-----------: | :------: | :----: | :------: | :------: | :-----: |
+| [CAT-5]  |       UTP       |       24        |      100      |    🉑    |        |          |          |         |
+| [CAT-5e] |       UTP       |       24        |      125      |    🉑    |   🉑   | Unstable | Unstable |         |
+| [CAT-6]  |   UTP or STP    |       23        |      250      |    🉑    |   🉑   |    🉑    | Unstable |  55 m   |
+| [CAT-6A] |       STP       |       23        |      500      |    🉑    |   🉑   |    🉑    |    🉑    |   🉑    |
+| [CAT-7]  |      S/FTP      |       23        |      600      |    🉑    |   🉑   |    🉑    |    🉑    |   🉑    |
+| [CAT-7A] |      S/FTP      |       22        |     1000      |    🉑    |   🉑   |    🉑    |    🉑    |   🉑    |
 
-[CAT-5]: https://zh.wikipedia.org/wiki/CAT-5
-[CAT-5e]: https://zh.wikipedia.org/wiki/CAT-5#Category_5e
-[CAT-6]: https://zh.wikipedia.org/wiki/CAT-6
-[CAT-6A]: https://zh.wikipedia.org/wiki/CAT-6#Category_6A
-[CAT-7]: https://zh.wikipedia.org/wiki/CAT-7
-[CAT-7A]: https://zh.wikipedia.org/wiki/CAT-7#Class_FA
+[CAT-5]: https://en.wikipedia.org/wiki/Category_5_cable
+[CAT-5e]: https://en.wikipedia.org/wiki/Category_5_cable#Variants_and_comparisons
+[CAT-6]: https://en.wikipedia.org/wiki/Category_6_cable
+[CAT-6A]: https://en.wikipedia.org/wiki/Category_6_cable#Category_6A
+[CAT-7]: https://en.wikipedia.org/wiki/Category_7_cable
+[CAT-7A]: https://en.wikipedia.org/wiki/Category_7_cable#Category_7A
 
-- 超过 CAT-6A 线请考虑光纤
+- Beyond CAT-6A, consider optical fiber
 
-自己找到一根双绞线，上面写着 `AMPHENGKE CAT5E UTP 24AWG 4PAIR AWM 2835 60°C FT4 VERIFIED MADE IN CHINA 063 M`，其中 AMPHENGKE 为~~某不知名~~品牌，规格为 CAT-5e，线规为 24 AWG，最高温度为 60 °C，FT4 为 CSA 防火等级，VERIFIED 表示已验证，MADE IN CHINA 为产地，063 M 为长度标定以方便切割。
+I found a twisted pair cable of my own with `AMPHENGKE CAT5E UTP 24AWG 4PAIR AWM 2835 60°C FT4 VERIFIED MADE IN CHINA 063 M` written on it. AMPHENGKE is the ~~obscure~~ brand, the spec is CAT-5e, the gauge is 24 AWG, the maximum temperature is 60 °C, FT4 is the CSA fire rating, VERIFIED means it has been verified, MADE IN CHINA is the place of origin, and 063 M is a length mark to make cutting easier.
 
-## 网络互联
+## Interconnecting the Network
 
-这里先提前说明一点，网络配置属实困难，光是我们上面的参考信息就占了很多篇幅，一些相关的计算机网络知识也并未在此列出，以及想法很多时候都只是想法，真要实际操作起来，还是会遇到很多问题的。就目前我家的网络配置来说，这并未是一个经过深思熟虑的结果，一些难以解决的问题 —— 比如墙内预埋线的规格问题 —— 也只能暂时搁置，等以后有能力、有财力再来解决。
+Let me say up front that network configuration is genuinely hard. The reference information above alone takes up a lot of space, and some related networking knowledge isn't even listed here. Besides, ideas are often just ideas, and when you actually try them out you'll still run into plenty of problems. My current home network isn't the result of careful deliberation, and some hard-to-solve problems - such as the spec of the cables embedded in the walls - can only be shelved for now, until I have the ability and the money to deal with them.
 
-我现在家里办理的是 1000 Mb/s 的光纤宽带，屋外的光纤线熔接与尾纤后接入光猫，光猫再通过 CAT-5e 网线连接主路由器的 LAN1 口自动作为 WAN 口，主路由器的 LAN2 口连接副路由器的 WAN 口，主路由器的 LAN3 口连接 [Mac mini M4](#设备清单) 的 RJ45 网口。
+At home I currently have 1000 Mb/s fiber broadband. The fiber from outside is spliced to a pigtail and goes into the optical modem. The modem connects via a CAT-5e cable to the main router's LAN1 port, which automatically serves as the WAN port. The main router's LAN2 port connects to the secondary router's WAN port, and its LAN3 port connects to the RJ45 port of the [Mac mini M4](#device-list).
 
-## 本地域名
+## Local Domain Names
 
-首先要注意的一点是，在使用域名连接到本地时，请使用 `localhost`，几乎所有设备都会将其自动与 IPv4 下的 `127.0.0.1` 或 IPv6 下的 `::1` 绑定。
+The first thing to note is that when using a domain name to connect to your own machine, use `localhost`. Almost every device automatically binds it to `127.0.0.1` in IPv4 or `::1` in IPv6.
 
-在 [多设备协同与自定义](./Multi-Device-Collaboration-And-Customize#文件传输) 中也有提到，IP 的变化是会令人难受的，固定 IP 虽然能解决该问题，但一是这要求你对路由器有管理权，二是路由器要具备能固定 IP 的功能，再就是一旦换到另一个局域网，就又得重新设置。而本地域名则不会有这些问题。
+As mentioned in [Multi-Device Collaboration and Customization](./Multi-Device-Collaboration-And-Customize#file-transfer), changing IPs are a pain. A static IP solves this, but first, it requires you to have admin rights over the router; second, the router has to support static IPs; and then, once you move to another local network, you have to set it all up again. Local domain names don't have these problems.
 
-本地域名怎么获取呢？macOS 和 Windows 均使用 `hostname` 命令即可，结果分别是 `Mac-mini.local` 和 `Cierra_Runis`。
+How do you get the local domain name? On both macOS and Windows, just use the `hostname` command. The results are `Mac-mini.local` and `Cierra_Runis` respectively.
 
-当然，这里给一下 [保留 IP 地址](https://zh.wikipedia.org/zh-cn/%E4%BF%9D%E7%95%99IP%E5%9C%B0%E5%9D%80) 和 [IPv6 地址分配情况](http://comeround.cn/article/ipv6-address.html) 的链接，请自行查阅。为 [安全起见](http://hello.fe80.cn/pages/ipv6/i6.html) 请不要把保留 IP 地址外的地址公布 —— 由于 IPv6 的分配被严格管理，可以查到你设备的位置，我自己查能精确到县级。
+Of course, here are links on [reserved IP addresses](https://en.wikipedia.org/wiki/Reserved_IP_addresses) and [how IPv6 addresses are allocated](http://comeround.cn/article/ipv6-address.html); please look them up yourself. For [safety's sake](http://hello.fe80.cn/pages/ipv6/i6.html), don't publish any address other than reserved ones - since IPv6 allocation is strictly managed, your device's location can be looked up. When I checked my own, it was accurate down to the county level.
 
-下表来自 `ifconfig` 和 `ipconfig /all` 命令：
+The table below comes from the `ifconfig` and `ipconfig /all` commands:
 
-|        设备        |                IP                |        类型        |
-| :----------------: | :------------------------------: | :----------------: |
-|      Mac mini      |         ☀️192.168.2.69/24         | IPv4 局域网私有 IP |
-|      Mac mini      | 🌞fe80::8bc:15d5:9bc3:9771%en1/64 | IPv6 链路本地地址  |
-| 拯救者 R7000P 2021 |         🌕192.168.2.75/24         | IPv4 局域网私有 IP |
-| 拯救者 R7000P 2021 | 🌝fe80::98b4:7a27:b5c0:d12f%18/64 | IPv6 链路本地地址  |
+|       Device       |                IP                 |          Type           |
+| :----------------: | :-------------------------------: | :---------------------: |
+|      Mac mini      |         ☀️192.168.2.69/24          |   IPv4 LAN private IP   |
+|      Mac mini      | 🌞fe80::8bc:15d5:9bc3:9771%en1/64 | IPv6 link-local address |
+| Legion R7000P 2021 |         🌕192.168.2.75/24         |   IPv4 LAN private IP   |
+| Legion R7000P 2021 | 🌝fe80::98b4:7a27:b5c0:d12f%18/64 | IPv6 link-local address |
 
-- 这里不知道为什么是 %en1 而下面是 %9，根据 [维基百科](https://zh.wikipedia.org/wiki/IPv6#cite_ref-rfc4007_7-0) 和 [RFC 4007](https://datatracker.ietf.org/doc/html/rfc4007#section-11.2)，不同的操作系统有着不同的命名。
+- I don't know why it's %en1 here but %9 below. According to [Wikipedia](https://en.wikipedia.org/wiki/IPv6_address#Scoped_literal_IPv6_addresses_%28with_zone_index%29) and [RFC 4007](https://datatracker.ietf.org/doc/html/rfc4007#section-11.2), different operating systems use different naming.
 
-就我自己，在 Mac mini 和拯救者 R7000P 2021 搭配 Clash Verge 虚拟网卡开启及关闭时，使用 `ping` 命令得到以下结果：
+For my own part, using the `ping` command on the Mac mini and the Legion R7000P 2021, with Clash Verge's virtual network adapter turned on and off, I got the following results:
 
-|  操作系统   |        测试域名        |   ping 显示域名    | 双方皆关闭  |   双方皆打开    | 结果  |
-| :---------: | :--------------------: | :----------------: | :---------: | :-------------: | :---: |
-|    macOS    |         _Mac_          |      mac.lan       | 198.18.1.87 |   198.18.1.87   |   💢   |
-|    macOS    |       _Mac.lan_        |      mac.lan       | 198.18.1.87 |   198.18.1.87   |   💢   |
-|    macOS    |      _Mac.local_       |         -          |      -      |        -        |   💩   |
-|   Windows   |         _Mac_          |      Mac.lan       |      ☀️      |        ☀️        |   💔   |
-|   Windows   |       _Mac.lan_        |      Mac.lan       |      ☀️      | 198.18.0.69[^6] |  💢💢   |
-|   Windows   |      _Mac.local_       |     Mac.local      |      -      | 198.18.0.70[^6] |  💢💢   |
-|    macOS    |      ~~Mac-mini~~      |    mac-mini.lan    | 198.18.1.83 |   198.18.1.83   |   💢   |
-|    macOS    |    ~~Mac-mini.lan~~    |    mac-mini.lan    | 198.18.1.83 |   198.18.1.83   |   💢   |
-|    macOS    |   ~~Mac-mini.local~~   |   mac-mini.local   |  127.0.0.1  |    127.0.0.1    |   😄   |
-|   Windows   |      **Mac-mini**      |   Mac-mini.local   |     🌞%9     |       🌞%9       |   🚀   |
-|   Windows   |    **Mac-mini.lan**    |    Mac-mini.lan    |      -      | 198.18.0.71[^6] |  💢💢   |
-| **Windows** |   **Mac-mini.local**   |   Mac-mini.local   |     🌞%9     | 198.18.0.72[^6] |  💢💢   |
-|  **macOS**  |    **Cierra_Runis**    |  cierra_runis.lan  | 198.18.1.82 |   198.18.1.82   |   💢   |
-|    macOS    |  **Cierra_Runis.lan**  |  cierra_runis.lan  | 198.18.1.82 |   198.18.1.82   |   💢   |
-|    macOS    | **Cierra_Runis.local** | cierra_runis.local |      🌕      |        🌕        |   🚀   |
-|   Windows   |    ~~Cierra_Runis~~    |    Cierra_Runis    |    🌝%18     |      🌝%18       |   😄   |
-|   Windows   |  ~~Cierra_Runis.lan~~  |  Cierra_Runis.lan  |      🌕      | 198.18.0.73[^6] |  💢💢   |
-|   Windows   | ~~Cierra_Runis.local~~ |    Cierra_Runis    |    🌝%18     |      🌝%18       |   😄   |
+|     OS      |     Domain Tested      | Domain Shown by ping |  Both Off   |     Both On     | Result |
+| :---------: | :--------------------: | :------------------: | :---------: | :-------------: | :----: |
+|    macOS    |         _Mac_          |       mac.lan        | 198.18.1.87 |   198.18.1.87   |   💢   |
+|    macOS    |       _Mac.lan_        |       mac.lan        | 198.18.1.87 |   198.18.1.87   |   💢   |
+|    macOS    |      _Mac.local_       |          -           |      -      |        -        |   💩   |
+|   Windows   |         _Mac_          |       Mac.lan        |      ☀️      |        ☀️        |   💔   |
+|   Windows   |       _Mac.lan_        |       Mac.lan        |      ☀️      | 198.18.0.69[^6] |  💢💢  |
+|   Windows   |      _Mac.local_       |      Mac.local       |      -      | 198.18.0.70[^6] |  💢💢  |
+|    macOS    |      ~~Mac-mini~~      |     mac-mini.lan     | 198.18.1.83 |   198.18.1.83   |   💢   |
+|    macOS    |    ~~Mac-mini.lan~~    |     mac-mini.lan     | 198.18.1.83 |   198.18.1.83   |   💢   |
+|    macOS    |   ~~Mac-mini.local~~   |    mac-mini.local    |  127.0.0.1  |    127.0.0.1    |   😄   |
+|   Windows   |      **Mac-mini**      |    Mac-mini.local    |    🌞%9     |      🌞%9       |   🚀   |
+|   Windows   |    **Mac-mini.lan**    |     Mac-mini.lan     |      -      | 198.18.0.71[^6] |  💢💢  |
+| **Windows** |   **Mac-mini.local**   |    Mac-mini.local    |    🌞%9     | 198.18.0.72[^6] |  💢💢  |
+|  **macOS**  |    **Cierra_Runis**    |   cierra_runis.lan   | 198.18.1.82 |   198.18.1.82   |   💢   |
+|    macOS    |  **Cierra_Runis.lan**  |   cierra_runis.lan   | 198.18.1.82 |   198.18.1.82   |   💢   |
+|    macOS    | **Cierra_Runis.local** |  cierra_runis.local  |     🌕      |       🌕        |   🚀   |
+|   Windows   |    ~~Cierra_Runis~~    |     Cierra_Runis     |    🌝%18    |      🌝%18      |   😄   |
+|   Windows   |  ~~Cierra_Runis.lan~~  |   Cierra_Runis.lan   |     🌕      | 198.18.0.73[^6] |  💢💢  |
+|   Windows   | ~~Cierra_Runis.local~~ |     Cierra_Runis     |    🌝%18    |      🌝%18      |   😄   |
 
-[^6]: Clash Verge 导致连续的 IP 地址变化
+[^6]: Clash Verge causes the IP address to keep changing consecutively
 
-- 删除线部分为不需要的测试，请使用 `localhost` 代替
-- 加粗部分为重要测试
-- 斜线部分为不确定是否能在其他局域网复现的测试
-- 💢: 不可用的 198.18.x.x 网段
-- 💩: 完全不通
-- 💔：此域名为路由器后台设备列表名称
-- 💢💢：不可用的 198.18.x.x 网段且两次结果不一样
-- 😄：“你老惦记你那本地域名干什么？那我缺的这个 `localhost` 谁给我补啊？”
+- Strikethrough marks unnecessary tests; use `localhost` instead
+- Bold marks important tests
+- Italics mark tests that may not be reproducible on other local networks
+- 💢: unusable 198.18.x.x range
+- 💩: no connection whatsoever
+- 💔: this domain name is the name shown in the router admin page's device list
+- 💢💢: unusable 198.18.x.x range, and the two results differ
+- 😄: "Why do you keep fussing over that local domain name of yours? So who's going to make up for this `localhost` I'm missing?"
 
-总结下来，两个最重要的测试，四个结果只有一个可用，有点尴尬了。
+To sum up, of the four results from the two most important tests, only one is usable. A bit awkward.
 
-而最后的结果很明显，Mac mini 给出的域名要去掉 `.local` 给 Windows 使用，而 Windows 反过来 —— 什么极限换家？
+And the final result is clear: the domain name given by the Mac mini has to drop `.local` for Windows to use it, and for Windows it's the other way around - what is this, an extreme base trade?
 
-### Windows 与 macOS 在本地域名上的差异
+### Differences in Local Domain Names Between Windows and macOS
 
-在 Windows 上，使用 `hostname` 命令得到的结果是设备名称，这可以通过 `设置 > 系统` 查看并修改 —— 在此我修改为 `Laptop`。
+On Windows, the `hostname` command gives the device name, which you can view and change under `Settings > System` - here I changed it to `Laptop`.
 
-更新 Mac 版本后 `hostname` 给出 `Mac.lan`。据查，有下表：
+After a macOS update, `hostname` gives `Mac.lan`. From what I looked up, here's a table:
 
-|             命令             |        输出         |                           备注                            |
-| :--------------------------: | :-----------------: | :-------------------------------------------------------: |
-|          `hostname`          |       Mac.lan       |               使用 `fastfetch` 会看到 `Mac`               |
-|   `scutil --get HostName`    |  HostName: not set  |                             -                             |
-| `scutil --get LocalHostName` |      Mac-mini       | 在 `系统设置 > 共享` 能看到，接续的 `.local` 是无法更改的 |
-| `scutil --get ComputerName`  | 某不科学の Mac mini |              在 `系统设置 > 关于本机` 能看到              |
+|           Command            |       Output        |                                      Notes                                       |
+| :--------------------------: | :-----------------: | :------------------------------------------------------------------------------: |
+|          `hostname`          |       Mac.lan       |                             `fastfetch` shows `Mac`                              |
+|   `scutil --get HostName`    |  HostName: not set  |                                        -                                         |
+| `scutil --get LocalHostName` |      Mac-mini       | Shown in `System Settings > Sharing`; the `.local` that follows can't be changed |
+| `scutil --get ComputerName`  | 某不科学の Mac mini |                        Shown in `System Settings > About`                        |
 
-我们测试最终结果是：
+Our final test results are:
 
-| 操作系统 |    测试域名    | ping 显示域名  |    双方皆打开    |
-| :------: | :------------: | :------------: | :--------------: |
-|  macOS   |     Laptop     |   laptop.lan   |        🌕         |
-|  macOS   |   Laptop.lan   |   laptop.lan   |        🌕         |
-|  macOS   |  Laptop.local  |  laptop.local  |        🌕         |
-| Windows  |    Mac-mini    | Mac-mini.local |       🌞%9        |
-| Windows  |  Mac-mini.lan  |  Mac-mini.lan  | 198.18.0.127[^6] |
-| Windows  | Mac-mini.local | Mac-mini.local | 198.18.0.129[^6] |
+|   OS    | Domain Tested  | Domain Shown by ping |     Both On      |
+| :-----: | :------------: | :------------------: | :--------------: |
+|  macOS  |     Laptop     |      laptop.lan      |        🌕        |
+|  macOS  |   Laptop.lan   |      laptop.lan      |        🌕        |
+|  macOS  |  Laptop.local  |     laptop.local     |        🌕        |
+| Windows |    Mac-mini    |    Mac-mini.local    |       🌞%9       |
+| Windows |  Mac-mini.lan  |     Mac-mini.lan     | 198.18.0.127[^6] |
+| Windows | Mac-mini.local |    Mac-mini.local    | 198.18.0.129[^6] |
 
-因而我们在 [本地域名](#本地域名) 一节中给出的结论仍然适用。
+So the conclusion in the [Local Domain Names](#local-domain-names) section still holds.
 
-补充一下，在路由器后台能看到设备列表中，Windows 设备的名称变为了 `Laptop`，而 Mac mini 的名称是 `Mac`。
+One more note: in the device list on the router's admin page, the Windows device's name has become `Laptop`, while the Mac mini's is `Mac`.
 
-尝试使用 `sudo scutil --set HostName 'Mac-mini.local'` 并重启机器看看结果又会如何 —— 答案是测试结果毫无变化，而前一张表前两个输出都变为了 `Mac-mini.local` —— 记得使用 `sudo scutil --set HostName ''` 重新清空。
+Let's try `sudo scutil --set HostName 'Mac-mini.local'`, reboot the machine, and see what happens - the answer is that the test results don't change at all, while the first two outputs in the previous table both become `Mac-mini.local` - remember to clear it again with `sudo scutil --set HostName ''`.
 
 ## DDNS
 
-所以为什么要局限于本地域名呢？大家好啊，我是 DDNS，今天来点大家想看的东西啊。
+So why limit ourselves to local domain names? Hello everyone, I'm DDNS, and today here's something you all want to see.
 
-IPv6 的解决了 IPv4 的问题，这种屁话略，首先保证光猫、路由器、设备都支持并开启 IPv6，保证能获取到 IPv6 地址。
+IPv6 solves the problems of IPv4, I'll skip that sort of bullshit. First, make sure your optical modem, router, and devices all support IPv6 and have it enabled, and that you can get an IPv6 address.
 
-本网站 `note-of-me.top` 的域名解析服务商是 [阿里云](https://www.aliyun.com)，阿里云会附赠一个免费的域名解析服务，我们可以使用它来实现 DDNS。
+The DNS provider for this site, `note-of-me.top`, is [Alibaba Cloud](https://www.aliyun.com), which throws in a free DNS service that we can use to implement DDNS.
 
-首先我们得先获取到阿里云的 AccessKey ID 和 AccessKey Secret，具体操作略，总之要配置完 [阿里云 CLI](https://www.alibabacloud.com/help/zh/cli/installation-guide/) 工具。
+First we need to get an AccessKey ID and AccessKey Secret from Alibaba Cloud. I'll skip the specifics; in short, you need to finish setting up the [Alibaba Cloud CLI](https://www.alibabacloud.com/help/en/cli/installation-guide/).
 
 ::: code-group
 
@@ -333,15 +333,15 @@ fi
 <AccordionContent> -->
 
 ```PowerShell [$HOME/.local/bin/ddns.ps1]
-# Requires: aliyun CLI 已配置好账号
-# 修改以下参数
+# Requires: aliyun CLI with an account already configured
+# Modify the following parameters
 $DomainName = "note-of-me.top"
-$RR = $env:COMPUTERNAME  # 或 [System.Net.Dns]::GetHostName()
+$RR = $env:COMPUTERNAME  # or [System.Net.Dns]::GetHostName()
 $RecordType = "AAAA"
 
-# 获取 IPv6 地址
+# Get the IPv6 address
 function Get-PreferredIPv6Address {
-    # 获取所有候选 IPv6 地址
+    # Get all candidate IPv6 addresses
     $candidates = Get-NetIPAddress -AddressFamily IPv6 |
         Where-Object {
             $_.AddressState -eq "Preferred" -and
@@ -349,29 +349,29 @@ function Get-PreferredIPv6Address {
             ([System.Net.IPAddress]::Parse($_.IPAddress).GetAddressBytes()[0] -band 0b11100000) -eq 0b00100000
         }
 
-    # 优先选择 DHCP 分配的地址
+    # Prefer addresses assigned by DHCP
     $target = $candidates |
         Where-Object { $_.PrefixOrigin -eq "Dhcp" -and $_.SuffixOrigin -eq "Dhcp" } |
         Select-Object -First 1
 
     if (-not $target) {
-        # 其次选择 RouterAdvertisement 分配但不是随机后缀的地址
+        # Otherwise pick an address assigned by RouterAdvertisement without a random suffix
         $target = $candidates |
             Where-Object { $_.PrefixOrigin -eq "RouterAdvertisement" -and $_.SuffixOrigin -ne "Random" } |
             Select-Object -First 1
     }
 
     if (-not $target) {
-        Write-Host "[$(Get-Date -Format 'yyyy-MM-dd HH:mm:ss')] ❌ 未找到合适的 IPv6 地址"
+        Write-Host "[$(Get-Date -Format 'yyyy-MM-dd HH:mm:ss')] ❌ No suitable IPv6 address found"
         return $null
     }
 
-    Write-Host "[$(Get-Date -Format 'yyyy-MM-dd HH:mm:ss')] ✅ 使用 IPv6 地址: $($target.IPAddress)"
+    Write-Host "[$(Get-Date -Format 'yyyy-MM-dd HH:mm:ss')] ✅ Using IPv6 address: $($target.IPAddress)"
     return $target.IPAddress
 }
 
 
-# 获取当前记录
+# Get the current record
 $ipv6Addr = Get-PreferredIPv6Address
 
 $recordInfoRaw = & aliyun alidns DescribeSubDomainRecords `
@@ -417,40 +417,40 @@ if ($recordId) {
 
 :::
 
-## 回到过去
+## Back to the Past
 
-两台设备直接使用网线连接，这就是最简单的局域网 —— 教程可参考 [此视频](https://www.bilibili.com/video/av424790900)：
+Connect two devices directly with a network cable, and you have the simplest local network - for a tutorial, see [this video](https://www.bilibili.com/video/av424790900):
 
-为了防止 Wi-Fi 影响我们这次实验，先关闭笔记本电脑和 Mac mini 的 Wi-Fi，然后使用一根 CAT-5e 的网线将它们连接起来，接着我们做一下简单的配置：
+To keep Wi-Fi from affecting this experiment, first turn off Wi-Fi on the laptop and the Mac mini, then connect them with a CAT-5e cable. Then do some simple configuration:
 
-|         笔记本电脑          |          Mac mini           |
-| :-------------------------: | :-------------------------: |
-|        Windows 设置         |          系统设置           |
-|       网络和 Internet       |            网络             |
-|           以太网            |           以太网            |
-|            编辑             |          详细信息           |
-|          选择手动           |          配置 IPv4          |
-|          打开 IPv4          |          选择手动           |
-| IP 地址填入 192.168.1.**1** | IP 地址填入 192.168.1.**2** |
-| 子网掩码填入 255.255.255.0  | 子网掩码填入 255.255.255.0  |
+|              Laptop               |             Mac mini              |
+| :-------------------------------: | :-------------------------------: |
+|         Windows Settings          |          System Settings          |
+|        Network & internet         |              Network              |
+|             Ethernet              |             Ethernet              |
+|               Edit                |              Details              |
+|           Select Manual           |          Configure IPv4           |
+|           Turn on IPv4            |          Select Manually          |
+| Set IP address to 192.168.1.**1** | Set IP address to 192.168.1.**2** |
+| Set subnet mask to 255.255.255.0  | Set subnet mask to 255.255.255.0  |
 
-这样我们就有了以下的局域网拓扑图：
+This gives us the following local network topology:
 
 ```mermaid
 graph LR
-    L(拯救者 R7000P 2021<br/>IPv4 192.168.1.1)
+    L(Legion R7000P 2021<br/>IPv4 192.168.1.1)
     M4(Mac mini M4<br/>IPv4 192.168.1.2)
 
     L <-- "CAT-5e" --> M4
 ```
 
-由于两个设备的 RJ45 接口和 CAT-5e 网线都支持 1000 Mb/s，我们可以使用 [iperf3](https://github.com/esnet/iperf) 来测试两台设备之间的最大传输速率：
+Since both devices' RJ45 ports and the CAT-5e cable support 1000 Mb/s, we can use [iperf3](https://github.com/esnet/iperf) to test the maximum transfer rate between them:
 
-在 Mac mini 使用 `iperf3 -s` 开启服务器，在笔记本电脑上使用 `iperf3 -c 192.168.1.2` 连接服务器，测试结果如下：
+Start the server on the Mac mini with `iperf3 -s`, and connect to it from the laptop with `iperf3 -c 192.168.1.2`. The results are as follows:
 
 <Accordion type='single' collapsible>
 <AccordionItem value='iperf3-test'>
-<AccordionTrigger>正向测试</AccordionTrigger>
+<AccordionTrigger>Forward test</AccordionTrigger>
 <AccordionContent>
 
 ```PowerShell
@@ -479,7 +479,7 @@ iperf Done.
 </AccordionContent>
 </AccordionItem>
 <AccordionItem value='iperf3-reverse-test'>
-<AccordionTrigger>反向测试</AccordionTrigger>
+<AccordionTrigger>Reverse test</AccordionTrigger>
 <AccordionContent>
 
 ```PowerShell
@@ -512,35 +512,35 @@ iperf Done.
 </AccordionItem>
 </Accordion>
 
-双向网速都在 936 Mb/s = 117 MB/s 以上，非常完美 🥵，而且不得不说，Wi-Fi 比双绞线复杂太多了，双绞线一插就能近乎满速，Wi-Fi 就……
+Speeds in both directions are above 936 Mb/s = 117 MB/s, absolutely perfect 🥵. And I have to say, Wi-Fi is so much more complicated than twisted pair. Plug in a twisted pair cable and you get nearly full speed, whereas Wi-Fi...
 
-## 推荐软件
+## Recommended Software
 
 - [WiFiman Desktop](https://ui.com/download/app/wifiman-desktop)
 
-## 注意事项
+## Notes
 
-- 路由器不要开 [双频合一](#双频合一与同步双频)，前面提到了
-- 代理会影响最高速率，例如我代理套餐最高是 25 MB/s，一旦走代理，就会限定在其以下
+- Don't turn on [band steering](#band-steering-and-simultaneous-dual-band) on your router, as mentioned earlier
+- A proxy affects the maximum speed. For example, my proxy plan tops out at 25 MB/s, so as soon as traffic goes through the proxy, it's capped below that
 
-## 拓扑图
+## Topology
 
 ```mermaid
 graph TD
     P(Redmi K70)
     T("iPad Pro 11-inch (M5)")
-    L(拯救者 R7000P 2021)
+    L(Legion R7000P 2021)
     M4(Mac mini M4)
 
     C(H3-2sLite)
-    X(小米 AX3000T)
-    F(斐讯 K2)
-    CCTV(摄像头)
-    G((千兆网络))
+    X(Xiaomi AX3000T)
+    F(Phicomm K2)
+    CCTV(Security camera)
+    G((Gigabit network))
 
-    G -- "光纤" --> C
+    G -- "Optical fiber" --> C
     C -- "CAT-5e" --> X
     X -. "Wi-Fi" .-> P & T & L
     X -- "CAT-5e" --> F & M4
-    X -- "CAT-5e + POE 供电" --> CCTV
+    X -- "CAT-5e + POE power" --> CCTV
 ```
