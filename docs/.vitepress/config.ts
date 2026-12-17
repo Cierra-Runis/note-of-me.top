@@ -18,10 +18,8 @@ export default withSidebar({
   titleTemplate: ':title - ノート of 我',
   description: '一个简单的笔记',
   head: [
-    [
-      'link',
-      { rel: 'icon', href: 'https://avatars.githubusercontent.com/u/29329988' },
-    ],
+    ['link', { rel: 'icon', type: 'image/png', href: '/favicon.png' }],
+    ['link', { rel: 'apple-touch-icon', href: '/apple-touch-icon.png' }],
   ],
   lang: 'zh-CN',
   lastUpdated: true,
