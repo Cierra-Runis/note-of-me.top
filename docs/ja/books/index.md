@@ -30,6 +30,9 @@ seriesTables: auto
 | ちいかわ　四字熟語　なんか使いたくなっちゃうやつ               |           講談社            |  C9979   |   漫画   | [978-4-06-530748-9] |
 | 天国大魔境 1 {data-corner=連}                                  |           講談社            |  C9979   |   漫画   | [978-4-06-511976-1] |
 | Still You 1 {data-corner=連}                                   |           講談社            |  C9979   |   漫画   | [978-4-06-545897-6] |
+| ナースの取扱説明書 1                                           |           講談社            |  C9979   |   漫画   | [978-4-06-542684-5] |
+| ナースの取扱説明書 2                                           |           講談社            |  C9979   |   漫画   | [978-4-06-543744-5] |
+| ナースの取扱説明書 3 {data-corner=連}                          |           講談社            |  C9979   |   漫画   | [978-4-06-544455-9] |
 | ガンバレ！中村くん‼ 1                                          |            HEROs            |  C9979   |   漫画   | [978-4-86468-283-1] |
 | ガンバレ！中村くん‼ 2 {data-corner=止}                         |            HEROs            |  C9979   |   漫画   | [978-4-86468-284-8] |
 | 星間ブリッジ 1                                                 |           小学館            |  C9979   |   漫画   | [978-4-09-127377-2] |
@@ -110,6 +113,7 @@ seriesTables: auto
 | マインクラフト　さいはての村 [^The-Village]                    |   竹書房 {data-series=mc}   |  C8097   | 外国小説 | [978-4-8019-4281-3] |
 | マインクラフト　よそ者ぼくとはずれ者のきみ [^The-Outsider]     |   竹書房 {data-series=mc}   |  C8097   | 外国小説 | [978-4-8019-4559-3] |
 | マインクラフト　はるかなる光の柱 [^The-Tournament]             |   竹書房 {data-series=mc}   |  C8097   | 外国小説 | [978-4-8019-4871-6] |
+| マインクラフト　古代都市への旅 [^Journey-to-the-Ancient-City]  |   竹書房 {data-series=mc}   |  C8097   | 外国小説 | [978-4-8019-9584-0] |
 
 {lang=ja}
 
@@ -134,6 +138,9 @@ seriesTables: auto
 [978-4-06-530748-9]: https://www.kodansha.co.jp/comic/products/0000373904
 [978-4-06-511976-1]: https://www.kodansha.co.jp/comic/products/0000311498
 [978-4-06-545897-6]: https://www.kodansha.co.jp/comic/products/0000433607
+[978-4-06-542684-5]: https://www.kodansha.co.jp/comic/products/0000424362
+[978-4-06-543744-5]: https://www.kodansha.co.jp/comic/products/0000427464
+[978-4-06-544455-9]: https://www.kodansha.co.jp/comic/products/0000429527
 [978-4-86468-283-1]: https://heros-pub.co.jp/book/b10087178.html
 [978-4-86468-284-8]: https://heros-pub.co.jp/book/b10087179.html
 [978-4-09-127377-2]: https://shogakukan.co.jp/books/09127377
@@ -202,6 +209,7 @@ seriesTables: auto
 [978-4-8019-4281-3]: https://takeshobo.co.jp/book/b10089503.html
 [978-4-8019-4559-3]: https://takeshobo.co.jp/book/b10134242.html
 [978-4-8019-4871-6]: https://takeshobo.co.jp/book/b10155102.html
+[978-4-8019-9584-0]: https://takeshobo.co.jp/book/b10203865.html
 
 [^The-Island]: [Minecraft Novels No.01](https://minecraft.wiki/w/Minecraft:_The_Island)
 
@@ -224,6 +232,8 @@ seriesTables: auto
 [^The-Outsider]: [Minecraft Novels No.17](https://minecraft.wiki/w/Minecraft:_The_Outsider)
 
 [^The-Tournament]: [Minecraft Novels No.18](https://minecraft.wiki/w/Minecraft:_The_Tournament)
+
+[^Journey-to-the-Ancient-City]: [Minecraft Novels No.20](https://minecraft.wiki/w/Minecraft:_Journey_to_the_Ancient_City)
 
 <!-- #endregion table -->
 
