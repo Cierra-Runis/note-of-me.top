@@ -15,6 +15,7 @@ seriesTables: auto
 | きみの人生はきみのもの　子どもが知っておきたい「権利」の話     |          NHK 出版           |  C8032   |   法律   | [978-4-14-081930-2] |
 | 実用数学技能検定　要点整理　数学検定準 1 級                    |      日本数学検定協会       |  C0041   |   数学   | [978-4-86765-004-2] |
 | 実用数学技能検定　過去問題集　数学検定準 1 級                  |      日本数学検定協会       |  C0041   |   数学   | [978-4-86765-007-3] |
+| 数学検定問題集 1 級                                            |            創育             |  C2041   |   数学   | [978-4-88229-940-0] |
 | ZERRO [ゼロ] 増補新装版                                        |        Book & Design        |  C0070   |   芸術   | [978-4-909718-13-6] |
 | 欧文書体　基礎知識と使い方                                     |        Book & Design        |  C0070   |   芸術   | [978-4-909718-14-3] |
 | 本のつくりかた　企画・仕様設計・内容構成・デザイン・編集・校正 |             MdN             |  C2070   |   芸術   | [978-4-295-20797-9] |
@@ -27,6 +28,14 @@ seriesTables: auto
 | 本なら売るほど 1                                               |          KADOKAWA           |  C0979   |   漫画   | [978-4-04-738107-0] |
 | 本なら売るほど 2                                               |          KADOKAWA           |  C0979   |   漫画   | [978-4-04-738374-6] |
 | 本なら売るほど 3 {data-corner=連}                              |          KADOKAWA           |  C0979   |   漫画   | [978-4-04-500009-6] |
+| 煙たい話 1                                                     |           光文社            |  C0979   |   漫画   | [978-4-334-98064-1] |
+| ~~煙たい話 2~~ {data-corner=补}                                |           光文社            |  C0979   |   漫画   | [978-4-334-98068-9] |
+| 煙たい話 3                                                     |           光文社            |  C0979   |   漫画   | [978-4-334-10048-3] |
+| 煙たい話 4                                                     |           光文社            |  C0979   |   漫画   | [978-4-334-10254-8] |
+| 煙たい話 5                                                     |           光文社            |  C0979   |   漫画   | [978-4-334-10483-2] |
+| 煙たい話 6                                                     |           光文社            |  C0979   |   漫画   | [978-4-334-10684-3] |
+| 煙たい話 7                                                     |           光文社            |  C0979   |   漫画   | [978-4-334-10856-4] |
+| 煙たい話 8 {data-corner=連}                                    |           光文社            |  C0979   |   漫画   | [978-4-334-11116-8] |
 | ちいかわ　四字熟語　なんか使いたくなっちゃうやつ               |           講談社            |  C9979   |   漫画   | [978-4-06-530748-9] |
 | 天国大魔境 1 {data-corner=連}                                  |           講談社            |  C9979   |   漫画   | [978-4-06-511976-1] |
 | Still You 1 {data-corner=連}                                   |           講談社            |  C9979   |   漫画   | [978-4-06-545897-6] |
@@ -123,6 +132,7 @@ seriesTables: auto
 [978-4-14-081930-2]: https://nhk-book.co.jp/detail/000000819302023.html
 [978-4-86765-004-2]: https://www.su-gaku.net/suken/support/book/youten_j1q
 [978-4-86765-007-3]: https://www.su-gaku.net/suken/support/book/kakomon_j1q
+[978-4-88229-940-0]: https://books.or.jp/book-details/9784882299400
 [978-4-909718-13-6]: https://book-design.jp/works/660
 [978-4-909718-14-3]: https://book-design.jp/works/693
 [978-4-297-15688-6]: https://gihyo.jp/book/2026/978-4-297-15688-6
@@ -135,6 +145,14 @@ seriesTables: auto
 [978-4-04-738107-0]: https://www.kadokawa.co.jp/product/322405000881
 [978-4-04-738374-6]: https://www.kadokawa.co.jp/product/322501000879
 [978-4-04-500009-6]: https://www.kadokawa.co.jp/product/322512000156
+[978-4-334-98064-1]: https://books.kobunsha.com/book/b10130799.html
+[978-4-334-98068-9]: https://books.kobunsha.com/book/b10130803.html
+[978-4-334-10048-3]: https://books.kobunsha.com/book/b10125275.html
+[978-4-334-10254-8]: https://books.kobunsha.com/book/b10125474.html
+[978-4-334-10483-2]: https://books.kobunsha.com/book/b10125694.html
+[978-4-334-10684-3]: https://books.kobunsha.com/book/b10137096.html
+[978-4-334-10856-4]: https://books.kobunsha.com/book/b10158631.html
+[978-4-334-11116-8]: https://books.kobunsha.com/book/b10194220.html
 [978-4-06-530748-9]: https://www.kodansha.co.jp/comic/products/0000373904
 [978-4-06-511976-1]: https://www.kodansha.co.jp/comic/products/0000311498
 [978-4-06-545897-6]: https://www.kodansha.co.jp/comic/products/0000433607
