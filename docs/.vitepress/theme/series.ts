@@ -32,7 +32,10 @@ interface Group {
  *   trailing volume number (`<title> <n>` or `<title> #<n>`). Volume numbers
  *   must rise within a group, so a drop starts a new one.
  * Only the first row of a group stays visible. A toggle button hangs left of
- * it, and while folded the title shows the volume range (`<first> ~ <last>`).
+ * it, and while folded the title shows the volume range (`<first> ~ <last>`),
+ * broken at missing volumes (`<first> ~ <n>, <m> ~ <last>`).
+ * If volumes are numbered by a link after the title instead, the range goes
+ * there, and the head's title shrinks to the part all titles share.
  * The head's title cell toggles the group; while open, any title in it folds
  * the group, and a guide line runs down to the last row. The header row gets
  * a toggle for every group of the table, and its title cell acts as one too.
@@ -111,7 +114,8 @@ function foldGroup(
   button.className = 'vp-series-toggle';
   button.setAttribute('aria-labelledby', cell.id);
   button.innerHTML = CHEVRON;
-  addRange(cell, tail.cells[0]);
+  addRange(cell, rest.map((tr) => tr.cells[0]));
+  shortenTitle(cell, rest.map((tr) => tr.cells[0]));
 
   // While open, a line from the head down to the last row.
   const guide = document.createElement('span');
@@ -248,17 +252,84 @@ function titleOf(cell: HTMLTableCellElement) {
   return title.textContent?.trim() ?? '';
 }
 
-/** Append ` ~ <last volume>` to the head's title; shown only while folded. */
-function addRange(head: HTMLTableCellElement, last: HTMLTableCellElement) {
-  const to = titleOf(last).match(VOLUME)?.[0];
-  const text = [...head.childNodes].find(
-    (node) => node.nodeType === Node.TEXT_NODE && VOLUME.test(node.textContent!.trim()),
+/** Append the volumes that follow the head's number; shown only while folded. */
+function addRange(head: HTMLTableCellElement, others: HTMLTableCellElement[]) {
+  const following = volumeRuns([head, ...others]);
+  const number = [...head.childNodes].find(
+    (node) =>
+      (node.nodeType === Node.TEXT_NODE || node === numberLink(head)) &&
+      VOLUME.test(node.textContent!.trim()),
   );
-  if (!to || !text) return;
+  if (!following || !number) return;
   const range = document.createElement('span');
   range.className = 'vp-series-range';
-  range.textContent = ` ~ ${to}`;
-  text.after(range);
+  range.textContent = following;
+  range.style.setProperty('--length', `${following.length}ch`);
+  number.after(range);
+  if (number.nodeType === Node.TEXT_NODE) return;
+  // Keep the link and its range together when the number is aligned right.
+  const wrapper = document.createElement('span');
+  wrapper.className = 'vp-series-number';
+  number.before(wrapper);
+  wrapper.append(number, range);
+}
+
+/**
+ * The volumes of a group as text, without the first one: ` ~ <last>` for an
+ * unbroken run, ` ~ <n>, <m> ~ <last>` when volumes are missing in between.
+ */
+function volumeRuns(cells: HTMLTableCellElement[]) {
+  const runs: { first: string; last: string }[] = [];
+  let previous = NaN;
+  for (const cell of cells) {
+    const label = titleOf(cell).match(VOLUME)?.[0];
+    if (!label) continue;
+    const volume = Number(label.replace('#', ''));
+    // Parts of one volume share its number.
+    if (volume === previous) continue;
+    if (volume === previous + 1) runs[runs.length - 1].last = label;
+    else runs.push({ first: label, last: label });
+    previous = volume;
+  }
+  return runs
+    .map(({ first, last }) => (first === last ? first : `${first} ~ ${last}`))
+    .join(', ')
+    .slice(runs[0]?.first.length);
+}
+
+/** The link that ends a title and carries its volume number, if any. */
+function numberLink(cell: HTMLTableCellElement) {
+  const link = cell.querySelector('a:last-child');
+  return link && VOLUME.test(link.textContent!.trim()) ? link : undefined;
+}
+
+/**
+ * Wrap what follows the title part shared by the whole group, so it can hide
+ * while folded. Parts are separated by full-width spaces. Titles that hold
+ * their own volume number are left alone.
+ */
+function shortenTitle(
+  head: HTMLTableCellElement,
+  others: HTMLTableCellElement[],
+) {
+  const text = head.firstChild;
+  if (
+    text?.nodeType !== Node.TEXT_NODE ||
+    !head.querySelector('.vp-series-number')
+  )
+    return;
+  const title = text.textContent!;
+  const titles = others.map(titleOf);
+  let end = title.lastIndexOf('\u3000');
+  while (end > 0 && !titles.every((t) => t.startsWith(title.slice(0, end + 1))))
+    end = title.lastIndexOf('\u3000', end - 1);
+  if (end <= 0) return;
+  const subtitle = document.createElement('span');
+  subtitle.className = 'vp-series-subtitle';
+  subtitle.textContent = title.slice(end).trimEnd();
+  subtitle.style.setProperty('--length', `${subtitle.textContent.length}em`);
+  text.textContent = title.slice(0, end);
+  text.after(subtitle);
 }
 
 function continues(last: SeriesKey | undefined, key: SeriesKey | undefined) {

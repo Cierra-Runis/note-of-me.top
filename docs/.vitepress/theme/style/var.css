@@ -217,11 +217,28 @@ kbd {
   cursor: pointer;
 }
 
-/* The volume range on the head collapses while the group is open. */
-.vp-doc .vp-series-range {
+/* A link that ends the title of a tagged row holds its number: align it right. */
+.vp-doc
+  tr:has(> [data-series])
+  > td:first-child
+  :is(a:last-child, .vp-series-number) {
+  float: right;
+  margin-left: 1em;
+}
+
+.vp-doc tr:has(> [data-series]) > td:first-child .vp-series-number > a {
+  float: none;
+  margin-left: 0;
+}
+
+/*
+ * The volume range on the head collapses while the group is open, and the
+ * subtitle of its first volume while it is folded.
+ */
+.vp-doc :is(.vp-series-range, .vp-series-subtitle) {
   display: inline-block;
   overflow: hidden;
-  max-width: 5em;
+  max-width: var(--length);
   white-space: pre;
   vertical-align: bottom;
   transition:
@@ -230,6 +247,11 @@ kbd {
 }
 
 .vp-doc tr.vp-series-head:not(.vp-series-closed) .vp-series-range {
+  max-width: 0;
+  opacity: 0;
+}
+
+.vp-doc tr.vp-series-closed .vp-series-subtitle {
   max-width: 0;
   opacity: 0;
 }
@@ -305,6 +327,7 @@ kbd {
   .vp-doc .vp-series-guide,
   .vp-doc .vp-series-guide::before,
   .vp-doc .vp-series-range,
+  .vp-doc .vp-series-subtitle,
   .vp-doc .vp-series-animate :is(.vp-series-head, .vp-series-row),
   .vp-doc .vp-series-animate :is(.vp-series-head, .vp-series-row) td,
   .vp-doc .vp-series-animate .vp-series-row td::after,
