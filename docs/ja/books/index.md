@@ -54,6 +54,16 @@ seriesTables: auto
 | ドラゴン養ってください 4                                       |           小学館            |  C9979   |   漫画   | [978-4-09-854136-2] |
 | ドラゴン養ってください 5                                       |           小学館            |  C9979   |   漫画   | [978-4-09-854307-6] |
 | ドラゴン養ってください 6 {data-corner=連}                      |           小学館            |  C9979   |   漫画   | [978-4-09-854728-9] |
+| ひらやすみ 1                                                   |           小学館            |  C9979   |   漫画   | [978-4-09-861118-8] |
+| ひらやすみ 2                                                   |           小学館            |  C9979   |   漫画   | [978-4-09-861204-8] |
+| ひらやすみ 3                                                   |           小学館            |  C9979   |   漫画   | [978-4-09-861299-4] |
+| ひらやすみ 4                                                   |           小学館            |  C9979   |   漫画   | [978-4-09-861408-0] |
+| ひらやすみ 5                                                   |           小学館            |  C9979   |   漫画   | [978-4-09-861604-6] |
+| ひらやすみ 6                                                   |           小学館            |  C9979   |   漫画   | [978-4-09-862522-2] |
+| ひらやすみ 7                                                   |           小学館            |  C9979   |   漫画   | [978-4-09-862690-8] |
+| ひらやすみ 8                                                   |           小学館            |  C9979   |   漫画   | [978-4-09-863106-3] |
+| ひらやすみ 9                                                   |           小学館            |  C9979   |   漫画   | [978-4-09-863519-1] |
+| ひらやすみ 10 {data-corner=連}                                 |           小学館            |  C9979   |   漫画   | [978-4-09-863887-1] |
 | 幼稚園 WARS 1                                                  |           集英社            |  C9979   |   漫画   |  978-4-08-883486-3  |
 | 幼稚園 WARS 2                                                  |           集英社            |  C9979   |   漫画   |  978-4-08-883488-7  |
 | 幼稚園 WARS 3                                                  |           集英社            |  C9979   |   漫画   |  978-4-08-883506-8  |
@@ -131,6 +141,7 @@ seriesTables: auto
 | Minecraft　はるかなる光の柱 [No.18]                            |   竹書房 {data-series=mc}   |  C8097   | 外国小説 | [978-4-8019-4871-6] |
 | Minecraft　古代都市への旅 [No.20]                              |   竹書房 {data-series=mc}   |  C8097   | 外国小説 | [978-4-8019-9584-0] |
 | Minecraft Dungeons　邪悪な村人の王、誕生！[One-off 01]         | 竹書房 {data-series=mc-one} |  C8097   | 外国小説 | [978-4-8019-2741-4] |
+| Minecraft Legends　ピグリン来襲！[One-off 02]                  | 竹書房 {data-series=mc-one} |  C8097   | 外国小説 | [978-4-8019-4383-4] |
 
 {lang=ja}
 
@@ -179,6 +190,16 @@ seriesTables: auto
 [978-4-09-854136-2]: https://shogakukan.co.jp/books/09854136
 [978-4-09-854307-6]: https://shogakukan.co.jp/books/09854307
 [978-4-09-854728-9]: https://shogakukan.co.jp/books/09854728
+[978-4-09-861118-8]: https://shogakukan.co.jp/books/09861118
+[978-4-09-861204-8]: https://shogakukan.co.jp/books/09861204
+[978-4-09-861299-4]: https://shogakukan.co.jp/books/09861299
+[978-4-09-861408-0]: https://shogakukan.co.jp/books/09861408
+[978-4-09-861604-6]: https://shogakukan.co.jp/books/09861604
+[978-4-09-862522-2]: https://shogakukan.co.jp/books/09862522
+[978-4-09-862690-8]: https://shogakukan.co.jp/books/09862690
+[978-4-09-863106-3]: https://shogakukan.co.jp/books/09863106
+[978-4-09-863519-1]: https://shogakukan.co.jp/books/09863519
+[978-4-09-863887-1]: https://shogakukan.co.jp/books/09863887
 [978-4-592-14187-7]: https://www.hakusensha.co.jp/comicslist/42935
 [978-4-592-14188-4]: https://www.hakusensha.co.jp/comicslist/48843
 [978-4-592-14189-1]: https://www.hakusensha.co.jp/comicslist/49714
@@ -244,6 +265,7 @@ seriesTables: auto
 [978-4-8019-4871-6]: https://takeshobo.co.jp/book/b10155102.html
 [978-4-8019-9584-0]: https://takeshobo.co.jp/book/b10203865.html
 [978-4-8019-2741-4]: https://takeshobo.co.jp/book/b10074550.html
+[978-4-8019-4383-4]: https://takeshobo.co.jp/book/b10107356.html
 
 [No.01]: https://minecraft.wiki/w/Minecraft:_The_Island
 [No.02]: https://minecraft.wiki/w/Minecraft:_The_Crash
@@ -264,6 +286,7 @@ seriesTables: auto
 [No.18]: https://minecraft.wiki/w/Minecraft:_The_Tournament
 [No.20]: https://minecraft.wiki/w/Minecraft:_Journey_to_the_Ancient_City
 [One-off 01]: https://minecraft.wiki/w/Minecraft_Dungeons:_The_Rise_of_the_Arch-Illager
+[One-off 02]: https://minecraft.wiki/w/Minecraft_Legends:_Return_of_the_Piglins
 
 <!-- #endregion table -->
 
