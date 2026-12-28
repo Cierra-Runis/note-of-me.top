@@ -7,8 +7,8 @@ description: Register newly bought books (given as ISBNs, often with C-CODEs) in
 
 Each table lives in the page of its own language:
 
-- Chinese books (978-7), in `docs/zh-CN/books/index.md`: columns 书名 / 官方 / 编著 / 分类 / ISBN-13.
-- Japanese books (978-4), in `docs/ja/books/index.md`: columns 書名 / [公式] / [C-CODE] / 内容 / ISBN-13, followed by `{lang=ja}`.
+- Chinese books (978-7), in `docs/zh-CN/books/index.md`: columns 书名 / 官方 / 编著 / 分类 / ISBN-13 / 已读.
+- Japanese books (978-4), in `docs/ja/books/index.md`: columns 書名 / [公式] / [C-CODE] / 内容 / ISBN-13 / 読了, followed by `{lang=ja}`.
 
 The zh-CN, en and ja pages pull in the tables they don't own with `<!-- @include: …#table -->`, so add a book only once, in the file above. Keep everything that belongs to a table (rows, link definitions, footnotes) between its `<!-- #region table -->` and `<!-- #endregion table -->` comments, or it won't show up in the other languages.
 
@@ -77,6 +77,7 @@ Test each link with curl to see whether `www` and any trailing `/` can be droppe
   | 32 | 法律 | 57 | 採鉱・冶金 | 85 | フランス語 |
   | 33 | 経済・財政・統計 | 58 | その他の工業 | 87 | 各国語 |
   |  |  | 60 | 産業総記 | 90–98 | 文学 (90 総記, 91 日本文学総記, 92 詩歌, 93 小説・物語, 95 評論・随筆, 97 外国文学小説, 98 外国文学その他) |
+- Read or not (已读 / 読了, the last column): `[x]` for read, `[ ]` for unread. Use `[ ]` for a new book unless the user says they have read it, and never leave the cell empty.
 - Position: order rows roughly by C-CODE category and put each new book next to similar ones. Keep a series in volume order.
 - Long series: on the books pages, 3 or more adjacent rows whose titles match except for a trailing volume number (`… 1`, `… #01`) fold into their first row automatically (`docs/.vitepress/theme/series.ts`), so keep a series contiguous and end each title with its volume number. Only a series without volume numbers (e.g. the Minecraft novels) needs `{data-series=key}`: put it on the publisher cell (公式 / 官方), which has room for it, keep the key short enough not to widen that column (e.g. `mc`), and tag every volume. If such a series has official numbers, end each title with the number as a link (`Minecraft　はじまりの島 [No.01]`, with `[No.01]: <wiki page>` among the link definitions), not a footnote: the number is aligned right, and the folded row shows the shared title and the number range, broken at missing volumes, so keep the rows in number order. Minecraft titles start with `Minecraft`, not `マインクラフト`.
 - **Don't widen any column.** Before inserting, compute the display width of each cell (full-width characters count as 2). If a cell would be wider than the widest existing cell in that column, shorten it first: drop filler words from the title, or use the publisher's short or brand name. Tell the user when you do this.

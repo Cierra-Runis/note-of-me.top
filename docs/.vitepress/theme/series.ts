@@ -116,6 +116,7 @@ function foldGroup(
   button.innerHTML = CHEVRON;
   addRange(cell, rest.map((tr) => tr.cells[0]));
   shortenTitle(cell, rest.map((tr) => tr.cells[0]));
+  countUnchecked([head, ...rest]);
 
   // While open, a line from the head down to the last row.
   const guide = document.createElement('span');
@@ -330,6 +331,25 @@ function shortenTitle(
   subtitle.style.setProperty('--length', `${subtitle.textContent.length}em`);
   text.textContent = title.slice(0, end);
   text.after(subtitle);
+}
+
+/**
+ * Where a column holds checkboxes (see check-cell.ts), count the unchecked ones
+ * of the group on its head; shown instead of the head's own box while folded.
+ */
+function countUnchecked(rows: HTMLTableRowElement[]) {
+  const box = 'input[type="checkbox"]';
+  [...rows[0].cells].forEach((cell, column) => {
+    if (!cell.querySelector(box)) return;
+    const unchecked = rows.filter((tr) =>
+      tr.cells[column]?.querySelector(`${box}:not(:checked)`),
+    ).length;
+    if (unchecked === 0) return;
+    const count = document.createElement('span');
+    count.className = 'vp-series-count';
+    count.textContent = String(unchecked);
+    cell.append(count);
+  });
 }
 
 function continues(last: SeriesKey | undefined, key: SeriesKey | undefined) {

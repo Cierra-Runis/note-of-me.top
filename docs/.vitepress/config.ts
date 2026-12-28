@@ -10,6 +10,7 @@ import {
     groupIconVitePlugin,
 } from 'vitepress-plugin-group-icons';
 
+import { checkCellPlugin } from './check-cell';
 import { inlineHighlightPlugin } from './inline-highlight';
 
 // https://vitepress.dev/reference/site-config
@@ -58,7 +59,8 @@ export default withSidebar({
         .use(groupIconMdPlugin, {
           titleBar: { includeSnippet: true },
         })
-        .use(inlineHighlightPlugin);
+        .use(inlineHighlightPlugin)
+        .use(checkCellPlugin);
     },
     codeCopyButton: {
       tooltipText: '复制',
