@@ -15,3 +15,27 @@
     backdrop-filter: blur(10px);
   }
 }
+
+/*
+ * Since iOS 26 Safari tints its bars after the fixed or sticky element it finds
+ * at the viewport's edges, and keeps that color for as long as the element
+ * stays rendered and visible. `.Layout` outranks VitePress's scoped styles.
+ */
+@media (max-width: 59.99rem) {
+  /* `opacity: 0` alone leaves the closed sidebar's color on the bottom bar. */
+  .Layout .VPSidebar:not(.open) {
+    visibility: hidden;
+  }
+
+  /*
+   * Safari reads a background color off the element itself, not off `::before`,
+   * and otherwise reuses its first pixel sample even after a theme switch.
+   */
+  .Layout .VPLocalNav {
+    background-color: var(--vp-local-nav-bg-color);
+  }
+
+  .Layout .VPLocalNav::before {
+    background-color: transparent;
+  }
+}
