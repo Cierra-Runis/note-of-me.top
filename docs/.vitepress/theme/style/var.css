@@ -128,16 +128,40 @@ kbd {
 }
 
 /*
- * As the last column, they seem to stand right of the table: no borders but the
- * one shared with the column before, and the page's background. They stay in
- * view while the table scrolls sideways.
+ * As the last column, they stand right of the table: no borders but the one
+ * shared with the column before, and the page's background. The table reaches
+ * into the page's own right padding by the width of the column, so it takes no
+ * room from the others, and it stays there while the table scrolls sideways.
  */
+.vp-doc table:has(.vp-check:last-child) {
+  --check-gutter: 2rem;
+  margin-right: calc(-1 * var(--check-gutter));
+}
+
 .vp-doc .vp-check:last-child {
   position: sticky;
   right: 0;
-  padding-inline: 0.5rem;
+  box-sizing: border-box;
+  min-width: var(--check-gutter);
+  padding-inline: 0;
   border-style: hidden hidden hidden none;
   background-color: var(--vp-c-bg);
+  /* Cover the borders of the cells that scroll beneath. */
+  box-shadow:
+    0 -1px var(--vp-c-bg),
+    0 1px var(--vp-c-bg);
+}
+
+/* The header text only names the column for the source and screen readers. */
+.vp-doc th.vp-check:last-child {
+  font-size: 0;
+}
+
+/* Narrow screens leave only 24px of padding. */
+@media (max-width: 767px) {
+  .vp-doc table:has(.vp-check:last-child) {
+    --check-gutter: 1.5rem;
+  }
 }
 
 /* Collapsible series in tables: | text {data-series=key} |, see theme/series.ts */
@@ -325,9 +349,28 @@ kbd {
   background-color: var(--check-count);
 }
 
+/* The head's box and the number share one spot and swap as the group folds. */
+.vp-doc .vp-series-swap {
+  display: grid;
+  place-items: center;
+}
+
+.vp-doc .vp-series-swap > * {
+  grid-area: 1 / 1;
+}
+
 .vp-doc tr.vp-series-head:not(.vp-series-closed) .vp-series-count,
-.vp-doc tr.vp-series-closed .vp-check:has(.vp-series-count) input {
-  display: none;
+.vp-doc tr.vp-series-closed .vp-series-swap > input {
+  visibility: hidden;
+  opacity: 0;
+  scale: 0.4;
+}
+
+.vp-doc .vp-series-animate .vp-series-swap > * {
+  transition:
+    opacity 0.25s ease,
+    scale 0.25s ease,
+    visibility 0.25s;
 }
 
 .vp-doc .vp-series-fold {
@@ -401,6 +444,7 @@ kbd {
   .vp-doc .vp-series-guide,
   .vp-doc .vp-series-guide::before,
   .vp-doc .vp-series-range,
+  .vp-doc .vp-series-animate .vp-series-swap > *,
   .vp-doc .vp-series-subtitle,
   .vp-doc .vp-series-animate :is(.vp-series-head, .vp-series-row),
   .vp-doc .vp-series-animate :is(.vp-series-head, .vp-series-row) td,

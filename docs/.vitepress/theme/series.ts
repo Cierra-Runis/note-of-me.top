@@ -340,7 +340,8 @@ function shortenTitle(
 function countUnchecked(rows: HTMLTableRowElement[]) {
   const box = 'input[type="checkbox"]';
   [...rows[0].cells].forEach((cell, column) => {
-    if (!cell.querySelector(box)) return;
+    const own = cell.querySelector(box);
+    if (!own) return;
     const unchecked = rows.filter((tr) =>
       tr.cells[column]?.querySelector(`${box}:not(:checked)`),
     ).length;
@@ -348,7 +349,11 @@ function countUnchecked(rows: HTMLTableRowElement[]) {
     const count = document.createElement('span');
     count.className = 'vp-series-count';
     count.textContent = String(unchecked);
-    cell.append(count);
+    // Both share one spot, so CSS can cross-fade them.
+    const swap = document.createElement('span');
+    swap.className = 'vp-series-swap';
+    own.before(swap);
+    swap.append(own, count);
   });
 }
 
