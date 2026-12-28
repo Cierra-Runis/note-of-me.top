@@ -18,5 +18,5 @@ seriesTables: auto
 |  止  | Discontinued by the author                                        |
 |  断  | May still be coming out, but I won't buy any more                 |
 |  补  | To be filled in; out of stock for now (struck through: not owned) |
-| [x]  | Read                                                              |
-| [ ]  | Unread; a folded series shows how many volumes are                |
+| [x]  | Read; a ring shows the progress, its number the volumes read      |
+| [ ]  | Unread                                                            |

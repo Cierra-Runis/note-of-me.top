@@ -3,8 +3,8 @@ import type { MarkdownRenderer } from 'vitepress';
 /// Checkboxes in tables, in the syntax of task lists: a cell that holds only
 /// `[x]` or `[ ]` becomes a read-only checkbox. The cell and the header of its
 /// column get the class `vp-check` (styles in theme/style/var.css). If the
-/// column holds nothing else, the header also gets a ring that shows how many
-/// boxes are checked.
+/// column holds nothing else, the header also gets a ring with the number
+/// of checked boxes, as long as its two digits fit in.
 
 const CHECK_RE = /^\[([ xX])\]$/;
 
@@ -52,7 +52,7 @@ export function checkCellPlugin(md: MarkdownRenderer) {
           const label = `${done} / ${rows}`;
           inline.children?.push(
             html(
-              `<span class="vp-check-ring" role="img" aria-label="${label}" title="${label}" style="--done: ${done / rows}"></span>`,
+              `<span class="vp-check-ring" role="img" aria-label="${label}" title="${label}" style="--done: ${done / rows}">${done > 99 ? '' : done}</span>`,
             ),
           );
         }

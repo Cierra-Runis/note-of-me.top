@@ -116,7 +116,7 @@ function foldGroup(
   button.innerHTML = CHEVRON;
   addRange(cell, rest.map((tr) => tr.cells[0]));
   shortenTitle(cell, rest.map((tr) => tr.cells[0]));
-  countUnchecked([head, ...rest]);
+  showProgress([head, ...rest]);
 
   // While open, a line from the head down to the last row.
   const guide = document.createElement('span');
@@ -340,26 +340,30 @@ function shortenTitle(
 }
 
 /**
- * Where a column holds checkboxes (see check-cell.ts), count the unchecked ones
- * of the group on its head; shown instead of the head's own box while folded.
+ * Where a column holds checkboxes (see check-cell.ts) and only some of the
+ * group are checked, add a ring with their number to its head; shown instead of
+ * the head's own box while folded. Otherwise that box speaks for all of them.
  */
-function countUnchecked(rows: HTMLTableRowElement[]) {
+function showProgress(rows: HTMLTableRowElement[]) {
   const box = 'input[type="checkbox"]';
   [...rows[0].cells].forEach((cell, column) => {
     const own = cell.querySelector(box);
     if (!own) return;
-    const unchecked = rows.filter((tr) =>
-      tr.cells[column]?.querySelector(`${box}:not(:checked)`),
+    const done = rows.filter((tr) =>
+      tr.cells[column]?.querySelector(`${box}:checked`),
     ).length;
-    if (unchecked === 0) return;
-    const count = document.createElement('span');
-    count.className = 'vp-series-count';
-    count.textContent = String(unchecked);
+    if (done === 0 || done === rows.length) return;
+    const ring = document.createElement('span');
+    ring.className = 'vp-check-ring vp-series-ring';
+    ring.style.setProperty('--done', String(done / rows.length));
+    ring.textContent = String(done);
+    ring.role = 'img';
+    ring.title = ring.ariaLabel = `${done} / ${rows.length}`;
     // Both share one spot, so CSS can cross-fade them.
     const swap = document.createElement('span');
     swap.className = 'vp-series-swap';
     own.before(swap);
-    swap.append(own, count);
+    swap.append(own, ring);
   });
 }
 
