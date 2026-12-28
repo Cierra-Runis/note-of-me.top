@@ -219,6 +219,12 @@ function actAsButton(
     if (getSelection()?.toString()) return;
     toggle();
   });
+  // Quick clicks toggle repeatedly instead of selecting a word or the title.
+  // Dragging starts with a single press, so it still selects text.
+  cell.addEventListener('mousedown', (event) => {
+    if (event.detail > 1 && !(event.target as Element).closest('a, button'))
+      event.preventDefault();
+  });
   // Only a mouse hovers: a tap fires these too and would make the lights blink.
   cell.addEventListener('pointerenter', (event) => {
     if (event.pointerType !== 'mouse') return;
