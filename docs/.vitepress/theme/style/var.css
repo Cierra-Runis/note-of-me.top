@@ -152,9 +152,27 @@ kbd {
     0 1px var(--vp-c-bg);
 }
 
-/* The header text only names the column for the source and screen readers. */
+/* The ring stands in for the header text, which screen readers still get. */
 .vp-doc th.vp-check:last-child {
   font-size: 0;
+}
+
+/* The share of checked boxes in the column, clockwise from the top. */
+.vp-doc .vp-check-ring {
+  display: none;
+  width: 0.875rem;
+  height: 0.875rem;
+  margin: auto;
+  border-radius: 50%;
+  background: conic-gradient(
+    var(--check-on) calc(var(--done) * 1turn),
+    var(--vp-c-default-1) 0
+  );
+  mask: radial-gradient(closest-side, transparent 64%, #000 68%);
+}
+
+.vp-doc th.vp-check:last-child .vp-check-ring {
+  display: block;
 }
 
 /* Narrow screens leave only 24px of padding. */
